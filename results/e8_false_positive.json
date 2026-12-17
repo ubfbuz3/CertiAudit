@@ -1,0 +1,28 @@
+{
+ "n_negatives": 30,
+ "rule_verdicts": {
+  "INSUFFICIENT_EVIDENCE": 2677,
+  "COMPLIANT": 711,
+  "VIOLATING": 2
+ },
+ "fp_files": 2,
+ "oracle_fpr_file_pct": 6.67,
+ "oracle_fp_detail": [
+  {
+   "file": "controlplane\\apiserver-a.yaml",
+   "verdicts": {
+    "INSUFFICIENT_EVIDENCE": 75,
+    "COMPLIANT": 37,
+    "VIOLATING": 1
+   }
+  },
+  {
+   "file": "controlplane\\apiserver-b.yaml",
+   "verdicts": {
+    "INSUFFICIENT_EVIDENCE": 75,
+    "COMPLIANT": 37,
+    "VIOLATING": 1
+   }
+  }
+ ]
+}

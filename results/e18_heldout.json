@@ -1,0 +1,82 @@
+{
+ "protocol": "held-out negatives generated AFTER rule freeze (results/rules_freeze.json)",
+ "n_heldout": 224,
+ "rule_verdicts": {
+  "INSUFFICIENT_EVIDENCE": 24106,
+  "COMPLIANT": 1198,
+  "VIOLATING": 8
+ },
+ "fp_files": 8,
+ "fpr_pct": 3.57,
+ "wilson95": [
+  1.82,
+  6.89
+ ],
+ "fp_detail": [
+  {
+   "file": "apiserver/api-0.yaml",
+   "verdicts": {
+    "INSUFFICIENT_EVIDENCE": 75,
+    "COMPLIANT": 37,
+    "VIOLATING": 1
+   }
+  },
+  {
+   "file": "apiserver/api-1.yaml",
+   "verdicts": {
+    "INSUFFICIENT_EVIDENCE": 75,
+    "COMPLIANT": 37,
+    "VIOLATING": 1
+   }
+  },
+  {
+   "file": "apiserver/api-2.yaml",
+   "verdicts": {
+    "INSUFFICIENT_EVIDENCE": 75,
+    "COMPLIANT": 37,
+    "VIOLATING": 1
+   }
+  },
+  {
+   "file": "apiserver/api-3.yaml",
+   "verdicts": {
+    "INSUFFICIENT_EVIDENCE": 75,
+    "COMPLIANT": 37,
+    "VIOLATING": 1
+   }
+  },
+  {
+   "file": "apiserver/api-4.yaml",
+   "verdicts": {
+    "INSUFFICIENT_EVIDENCE": 75,
+    "COMPLIANT": 37,
+    "VIOLATING": 1
+   }
+  },
+  {
+   "file": "apiserver/api-5.yaml",
+   "verdicts": {
+    "INSUFFICIENT_EVIDENCE": 75,
+    "COMPLIANT": 37,
+    "VIOLATING": 1
+   }
+  },
+  {
+   "file": "apiserver/api-6.yaml",
+   "verdicts": {
+    "INSUFFICIENT_EVIDENCE": 75,
+    "COMPLIANT": 37,
+    "VIOLATING": 1
+   }
+  },
+  {
+   "file": "apiserver/api-7.yaml",
+   "verdicts": {
+    "INSUFFICIENT_EVIDENCE": 75,
+    "COMPLIANT": 37,
+    "VIOLATING": 1
+   }
+  }
+ ],
+ "elapsed_s": 1.1
+}

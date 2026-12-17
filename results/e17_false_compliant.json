@@ -1,0 +1,1791 @@
+{
+ "n_false_compliant": 147,
+ "n_dirs": 15,
+ "per_dir": {
+  "rule-credentials-configmap": {
+   "count": 48,
+   "kinds": [
+    "ConfigMap"
+   ],
+   "rules": [
+    "cred_configmap"
+   ]
+  },
+  "rule-credentials-in-env-var": {
+   "count": 38,
+   "kinds": [
+    "CronJob",
+    "DaemonSet",
+    "Deployment",
+    "Job",
+    "Pod",
+    "ReplicaSet",
+    "StatefulSet"
+   ],
+   "rules": [
+    "cred_env"
+   ]
+  },
+  "non-root-containers": {
+   "count": 14,
+   "kinds": [
+    "CronJob",
+    "DaemonSet",
+    "Deployment",
+    "Job",
+    "Pod",
+    "ReplicaSet",
+    "StatefulSet"
+   ],
+   "rules": [
+    "non_root"
+   ]
+  },
+  "rule-secrets-in-env-var": {
+   "count": 14,
+   "kinds": [
+    "CronJob",
+    "DaemonSet",
+    "Deployment",
+    "Job",
+    "Pod",
+    "ReplicaSet",
+    "StatefulSet"
+   ],
+   "rules": [
+    "cred_env"
+   ]
+  },
+  "containers-mounting-docker-socket": {
+   "count": 14,
+   "kinds": [
+    "CronJob",
+    "DaemonSet",
+    "Deployment",
+    "Job",
+    "Pod",
+    "ReplicaSet",
+    "StatefulSet"
+   ],
+   "rules": [
+    "sock_mount"
+   ]
+  },
+  "drop-capability-netraw": {
+   "count": 7,
+   "kinds": [
+    "CronJob",
+    "DaemonSet",
+    "Deployment",
+    "Job",
+    "Pod",
+    "ReplicaSet",
+    "StatefulSet"
+   ],
+   "rules": [
+    "drop_net_raw"
+   ]
+  },
+  "ensure-that-the-api-server-audit-log-maxbackup-argument-is-set-to-10-or-as-appropriate": {
+   "count": 2,
+   "kinds": [
+    "Pod"
+   ],
+   "rules": [
+    "cp_audit_maxbackup"
+   ]
+  },
+  "ensure-that-the-api-server-audit-log-maxsize-argument-is-set-to-100-or-as-appropriate": {
+   "count": 2,
+   "kinds": [
+    "Pod"
+   ],
+   "rules": [
+    "cp_audit_maxsize"
+   ]
+  },
+  "ensure-that-the-controller-manager-terminated-pod-gc-threshold-argument-is-set-as-appropriate": {
+   "count": 2,
+   "kinds": [
+    "Pod"
+   ],
+   "rules": [
+    "cp_podgc"
+   ]
+  },
+  "ensure-that-the-api-server-service-account-lookup-argument-is-set-to-true": {
+   "count": 1,
+   "kinds": [
+    "Pod"
+   ],
+   "rules": [
+    "cp_sa_lookup"
+   ]
+  },
+  "ensure-that-the-controller-manager-root-ca-file-argument-is-set-as-appropriate": {
+   "count": 1,
+   "kinds": [
+    "Pod"
+   ],
+   "rules": [
+    "cp_cm_root_ca"
+   ]
+  },
+  "ensure-that-the-controller-manager-service-account-private-key-file-argument-is-set-as-appropriate": {
+   "count": 1,
+   "kinds": [
+    "Pod"
+   ],
+   "rules": [
+    "cp_cm_sa_key"
+   ]
+  },
+  "etcd-peer-client-auth-cert": {
+   "count": 1,
+   "kinds": [
+    "Pod"
+   ],
+   "rules": [
+    "etcd_peer_client_auth"
+   ]
+  },
+  "etcd-unique-ca": {
+   "count": 1,
+   "kinds": [
+    "Pod"
+   ],
+   "rules": [
+    "etcd_trusted_ca"
+   ]
+  },
+  "ensure-that-the-api-server-audit-log-maxage-argument-is-set-to-30-or-as-appropriate": {
+   "count": 1,
+   "kinds": [
+    "Pod"
+   ],
+   "rules": [
+    "cp_audit_maxage"
+   ]
+  }
+ },
+ "pairs": [
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authentication/ensure-that-the-api-server-service-account-lookup-argument-is-set-to-true/output_3.yaml",
+   "dir": "ensure-that-the-api-server-service-account-lookup-argument-is-set-to-true",
+   "rule_verdicts": {
+    "cp_sa_lookup": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authentication/ensure-that-the-controller-manager-root-ca-file-argument-is-set-as-appropriate/output_2.yaml",
+   "dir": "ensure-that-the-controller-manager-root-ca-file-argument-is-set-as-appropriate",
+   "rule_verdicts": {
+    "cp_cm_root_ca": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authentication/ensure-that-the-controller-manager-service-account-private-key-file-argument-is-set-as-appropriate/output_2.yaml",
+   "dir": "ensure-that-the-controller-manager-service-account-private-key-file-argument-is-set-as-appropriate",
+   "rule_verdicts": {
+    "cp_cm_sa_key": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authentication/etcd-peer-client-auth-cert/output_3.yaml",
+   "dir": "etcd-peer-client-auth-cert",
+   "rule_verdicts": {
+    "etcd_peer_client_auth": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authentication/etcd-unique-ca/output_1.yaml",
+   "dir": "etcd-unique-ca",
+   "rule_verdicts": {
+    "etcd_trusted_ca": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod",
+    "Pod"
+   ],
+   "n_docs": 2
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/drop-capability-netraw/output_10.yaml",
+   "dir": "drop-capability-netraw",
+   "rule_verdicts": {
+    "drop_net_raw": "COMPLIANT"
+   },
+   "kinds": [
+    "ReplicaSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/drop-capability-netraw/output_12.yaml",
+   "dir": "drop-capability-netraw",
+   "rule_verdicts": {
+    "drop_net_raw": "COMPLIANT"
+   },
+   "kinds": [
+    "StatefulSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/drop-capability-netraw/output_14.yaml",
+   "dir": "drop-capability-netraw",
+   "rule_verdicts": {
+    "drop_net_raw": "COMPLIANT"
+   },
+   "kinds": [
+    "CronJob"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/drop-capability-netraw/output_2.yaml",
+   "dir": "drop-capability-netraw",
+   "rule_verdicts": {
+    "drop_net_raw": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/drop-capability-netraw/output_4.yaml",
+   "dir": "drop-capability-netraw",
+   "rule_verdicts": {
+    "drop_net_raw": "COMPLIANT"
+   },
+   "kinds": [
+    "DaemonSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/drop-capability-netraw/output_6.yaml",
+   "dir": "drop-capability-netraw",
+   "rule_verdicts": {
+    "drop_net_raw": "COMPLIANT"
+   },
+   "kinds": [
+    "Deployment"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/drop-capability-netraw/output_8.yaml",
+   "dir": "drop-capability-netraw",
+   "rule_verdicts": {
+    "drop_net_raw": "COMPLIANT"
+   },
+   "kinds": [
+    "Job"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/non-root-containers/output_12.yaml",
+   "dir": "non-root-containers",
+   "rule_verdicts": {
+    "non_root": "COMPLIANT"
+   },
+   "kinds": [
+    "DaemonSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/non-root-containers/output_15.yaml",
+   "dir": "non-root-containers",
+   "rule_verdicts": {
+    "non_root": "COMPLIANT"
+   },
+   "kinds": [
+    "Deployment"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/non-root-containers/output_18.yaml",
+   "dir": "non-root-containers",
+   "rule_verdicts": {
+    "non_root": "COMPLIANT"
+   },
+   "kinds": [
+    "Job"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/non-root-containers/output_21.yaml",
+   "dir": "non-root-containers",
+   "rule_verdicts": {
+    "non_root": "COMPLIANT"
+   },
+   "kinds": [
+    "CronJob"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/non-root-containers/output_23.yaml",
+   "dir": "non-root-containers",
+   "rule_verdicts": {
+    "non_root": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/non-root-containers/output_25.yaml",
+   "dir": "non-root-containers",
+   "rule_verdicts": {
+    "non_root": "COMPLIANT"
+   },
+   "kinds": [
+    "ReplicaSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/non-root-containers/output_27.yaml",
+   "dir": "non-root-containers",
+   "rule_verdicts": {
+    "non_root": "COMPLIANT"
+   },
+   "kinds": [
+    "StatefulSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/non-root-containers/output_29.yaml",
+   "dir": "non-root-containers",
+   "rule_verdicts": {
+    "non_root": "COMPLIANT"
+   },
+   "kinds": [
+    "DaemonSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/non-root-containers/output_3.yaml",
+   "dir": "non-root-containers",
+   "rule_verdicts": {
+    "non_root": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/non-root-containers/output_31.yaml",
+   "dir": "non-root-containers",
+   "rule_verdicts": {
+    "non_root": "COMPLIANT"
+   },
+   "kinds": [
+    "Deployment"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/non-root-containers/output_33.yaml",
+   "dir": "non-root-containers",
+   "rule_verdicts": {
+    "non_root": "COMPLIANT"
+   },
+   "kinds": [
+    "Job"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/non-root-containers/output_35.yaml",
+   "dir": "non-root-containers",
+   "rule_verdicts": {
+    "non_root": "COMPLIANT"
+   },
+   "kinds": [
+    "CronJob"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/non-root-containers/output_6.yaml",
+   "dir": "non-root-containers",
+   "rule_verdicts": {
+    "non_root": "COMPLIANT"
+   },
+   "kinds": [
+    "ReplicaSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/authorization/non-root-containers/output_9.yaml",
+   "dir": "non-root-containers",
+   "rule_verdicts": {
+    "non_root": "COMPLIANT"
+   },
+   "kinds": [
+    "StatefulSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_16.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_18.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_19.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_21.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_27.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_29.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_30.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_31.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_32.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_33.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_34.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_35.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_36.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_37.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_38.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_39.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_40.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_41.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_42.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_43.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_44.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_45.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_46.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_47.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_48.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_49.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_50.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_51.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_52.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_53.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_54.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_55.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_56.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_57.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_58.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_59.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_60.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_61.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_62.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_63.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_64.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_65.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_66.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_67.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_68.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_69.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_70.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-configmap/output_8.yaml",
+   "dir": "rule-credentials-configmap",
+   "rule_verdicts": {
+    "cred_configmap": "COMPLIANT"
+   },
+   "kinds": [
+    "ConfigMap"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_106.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Job"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_108.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Job"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_116.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "CronJob"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_124.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "CronJob"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_126.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "CronJob"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_127.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_128.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_129.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_130.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_131.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_132.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_133.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_134.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_135.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_136.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_137.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_138.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_139.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_140.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_141.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_142.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_143.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_16.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_18.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_26.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "ReplicaSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_34.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "ReplicaSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_36.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "ReplicaSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_44.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "StatefulSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_52.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "StatefulSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_54.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "StatefulSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_62.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "DaemonSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_70.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "DaemonSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_72.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "DaemonSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_8.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_80.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Deployment"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_88.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Deployment"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_90.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Deployment"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-credentials-in-env-var/output_98.yaml",
+   "dir": "rule-credentials-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Job"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-secrets-in-env-var/output_1.yaml",
+   "dir": "rule-secrets-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-secrets-in-env-var/output_10.yaml",
+   "dir": "rule-secrets-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Deployment"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-secrets-in-env-var/output_11.yaml",
+   "dir": "rule-secrets-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Job"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-secrets-in-env-var/output_12.yaml",
+   "dir": "rule-secrets-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "ReplicaSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-secrets-in-env-var/output_13.yaml",
+   "dir": "rule-secrets-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "StatefulSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-secrets-in-env-var/output_14.yaml",
+   "dir": "rule-secrets-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "CronJob"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-secrets-in-env-var/output_2.yaml",
+   "dir": "rule-secrets-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "DaemonSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-secrets-in-env-var/output_3.yaml",
+   "dir": "rule-secrets-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Deployment"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-secrets-in-env-var/output_4.yaml",
+   "dir": "rule-secrets-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Job"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-secrets-in-env-var/output_5.yaml",
+   "dir": "rule-secrets-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "ReplicaSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-secrets-in-env-var/output_6.yaml",
+   "dir": "rule-secrets-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "StatefulSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-secrets-in-env-var/output_7.yaml",
+   "dir": "rule-secrets-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "CronJob"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-secrets-in-env-var/output_8.yaml",
+   "dir": "rule-secrets-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/confidential/rule-secrets-in-env-var/output_9.yaml",
+   "dir": "rule-secrets-in-env-var",
+   "rule_verdicts": {
+    "cred_env": "COMPLIANT"
+   },
+   "kinds": [
+    "DaemonSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/isolation/containers-mounting-docker-socket/output_11.yaml",
+   "dir": "containers-mounting-docker-socket",
+   "rule_verdicts": {
+    "sock_mount": "COMPLIANT"
+   },
+   "kinds": [
+    "Deployment"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/isolation/containers-mounting-docker-socket/output_15.yaml",
+   "dir": "containers-mounting-docker-socket",
+   "rule_verdicts": {
+    "sock_mount": "COMPLIANT"
+   },
+   "kinds": [
+    "Job"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/isolation/containers-mounting-docker-socket/output_19.yaml",
+   "dir": "containers-mounting-docker-socket",
+   "rule_verdicts": {
+    "sock_mount": "COMPLIANT"
+   },
+   "kinds": [
+    "ReplicaSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/isolation/containers-mounting-docker-socket/output_23.yaml",
+   "dir": "containers-mounting-docker-socket",
+   "rule_verdicts": {
+    "sock_mount": "COMPLIANT"
+   },
+   "kinds": [
+    "StatefulSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/isolation/containers-mounting-docker-socket/output_27.yaml",
+   "dir": "containers-mounting-docker-socket",
+   "rule_verdicts": {
+    "sock_mount": "COMPLIANT"
+   },
+   "kinds": [
+    "CronJob"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/isolation/containers-mounting-docker-socket/output_3.yaml",
+   "dir": "containers-mounting-docker-socket",
+   "rule_verdicts": {
+    "sock_mount": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/isolation/containers-mounting-docker-socket/output_31.yaml",
+   "dir": "containers-mounting-docker-socket",
+   "rule_verdicts": {
+    "sock_mount": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/isolation/containers-mounting-docker-socket/output_35.yaml",
+   "dir": "containers-mounting-docker-socket",
+   "rule_verdicts": {
+    "sock_mount": "COMPLIANT"
+   },
+   "kinds": [
+    "DaemonSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/isolation/containers-mounting-docker-socket/output_39.yaml",
+   "dir": "containers-mounting-docker-socket",
+   "rule_verdicts": {
+    "sock_mount": "COMPLIANT"
+   },
+   "kinds": [
+    "Deployment"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/isolation/containers-mounting-docker-socket/output_43.yaml",
+   "dir": "containers-mounting-docker-socket",
+   "rule_verdicts": {
+    "sock_mount": "COMPLIANT"
+   },
+   "kinds": [
+    "Job"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/isolation/containers-mounting-docker-socket/output_47.yaml",
+   "dir": "containers-mounting-docker-socket",
+   "rule_verdicts": {
+    "sock_mount": "COMPLIANT"
+   },
+   "kinds": [
+    "ReplicaSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/isolation/containers-mounting-docker-socket/output_51.yaml",
+   "dir": "containers-mounting-docker-socket",
+   "rule_verdicts": {
+    "sock_mount": "COMPLIANT"
+   },
+   "kinds": [
+    "StatefulSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/isolation/containers-mounting-docker-socket/output_55.yaml",
+   "dir": "containers-mounting-docker-socket",
+   "rule_verdicts": {
+    "sock_mount": "COMPLIANT"
+   },
+   "kinds": [
+    "CronJob"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/isolation/containers-mounting-docker-socket/output_7.yaml",
+   "dir": "containers-mounting-docker-socket",
+   "rule_verdicts": {
+    "sock_mount": "COMPLIANT"
+   },
+   "kinds": [
+    "DaemonSet"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/logging/ensure-that-the-api-server-audit-log-maxage-argument-is-set-to-30-or-as-appropriate/output_2.yaml",
+   "dir": "ensure-that-the-api-server-audit-log-maxage-argument-is-set-to-30-or-as-appropriate",
+   "rule_verdicts": {
+    "cp_audit_maxage": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/logging/ensure-that-the-api-server-audit-log-maxbackup-argument-is-set-to-10-or-as-appropriate/output_2.yaml",
+   "dir": "ensure-that-the-api-server-audit-log-maxbackup-argument-is-set-to-10-or-as-appropriate",
+   "rule_verdicts": {
+    "cp_audit_maxbackup": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/logging/ensure-that-the-api-server-audit-log-maxbackup-argument-is-set-to-10-or-as-appropriate/output_4.yaml",
+   "dir": "ensure-that-the-api-server-audit-log-maxbackup-argument-is-set-to-10-or-as-appropriate",
+   "rule_verdicts": {
+    "cp_audit_maxbackup": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/logging/ensure-that-the-api-server-audit-log-maxsize-argument-is-set-to-100-or-as-appropriate/output_2.yaml",
+   "dir": "ensure-that-the-api-server-audit-log-maxsize-argument-is-set-to-100-or-as-appropriate",
+   "rule_verdicts": {
+    "cp_audit_maxsize": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/logging/ensure-that-the-api-server-audit-log-maxsize-argument-is-set-to-100-or-as-appropriate/output_4.yaml",
+   "dir": "ensure-that-the-api-server-audit-log-maxsize-argument-is-set-to-100-or-as-appropriate",
+   "rule_verdicts": {
+    "cp_audit_maxsize": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/operating/ensure-that-the-controller-manager-terminated-pod-gc-threshold-argument-is-set-as-appropriate/output_2.yaml",
+   "dir": "ensure-that-the-controller-manager-terminated-pod-gc-threshold-argument-is-set-as-appropriate",
+   "rule_verdicts": {
+    "cp_podgc": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  },
+  {
+   "file": "C:/Users/Administrator/WorkBuddy/论文/安全/aris-night/eom26-benchmark/manifest/operating/ensure-that-the-controller-manager-terminated-pod-gc-threshold-argument-is-set-as-appropriate/output_4.yaml",
+   "dir": "ensure-that-the-controller-manager-terminated-pod-gc-threshold-argument-is-set-as-appropriate",
+   "rule_verdicts": {
+    "cp_podgc": "COMPLIANT"
+   },
+   "kinds": [
+    "Pod"
+   ],
+   "n_docs": 1
+  }
+ ]
+}

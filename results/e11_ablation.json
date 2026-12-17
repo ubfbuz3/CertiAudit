@@ -1,0 +1,94 @@
+{
+ "configs": {
+  "full": {
+   "bench_file_verdicts": {
+    "VIOLATING": 931,
+    "COMPLIANT": 147,
+    "INSUFFICIENT_EVIDENCE": 3031
+   },
+   "bench_recall_file_pct": 22.7,
+   "neg_fpr_file_pct": 2.02,
+   "false_assurance_files": 0
+  },
+  "A2_minus_C3_ben_IE_to_Compliant": {
+   "bench_file_verdicts": {
+    "VIOLATING": 931,
+    "COMPLIANT": 3178,
+    "INSUFFICIENT_EVIDENCE": 0
+   },
+   "bench_recall_file_pct": 22.7,
+   "neg_fpr_file_pct": 2.02,
+   "false_assurance_files": 3031
+  },
+  "A2a_IE_to_Compliant_envelope_only": {
+   "bench_file_verdicts": {
+    "VIOLATING": 931,
+    "COMPLIANT": 224,
+    "INSUFFICIENT_EVIDENCE": 0,
+    "OUT_OF_SCOPE_UNJUDGED": 2954
+   },
+   "false_clean_from_IE": 77,
+   "false_clean_from_out_of_scope": 0
+  },
+  "A2b_out_of_scope_to_Compliant": {
+   "bench_file_verdicts": {
+    "VIOLATING": 931,
+    "COMPLIANT": 3101,
+    "INSUFFICIENT_EVIDENCE": 77
+   },
+   "false_clean_from_IE": 0,
+   "false_clean_from_out_of_scope": 2954
+  },
+  "A3_minus_C3_con_IE_to_Violating": {
+   "bench_file_verdicts": {
+    "VIOLATING": 3962,
+    "COMPLIANT": 147,
+    "INSUFFICIENT_EVIDENCE": 0
+   },
+   "bench_recall_file_pct": 96.4,
+   "neg_fpr_file_pct": 100.0,
+   "false_assurance_files": 0
+  },
+  "A1_minus_C2_grounding": {
+   "bench_file_verdicts": {
+    "VIOLATING": 155,
+    "COMPLIANT": 75,
+    "INSUFFICIENT_EVIDENCE": 3879
+   },
+   "bench_recall_file_pct": 3.8,
+   "neg_fpr_file_pct": 0.0,
+   "false_assurance_files": 0
+  },
+  "A4a_minus_routing": {
+   "bench_file_verdicts": {
+    "VIOLATING": 2877,
+    "COMPLIANT": 0,
+    "INSUFFICIENT_EVIDENCE": 1232
+   },
+   "bench_recall_file_pct": 70.0,
+   "target_pair_recall_subset_pct": 80.6,
+   "attribution_in_policy_pct": 1.7,
+   "folded_from": "e9_blind.json + e14_blind_rescore.json"
+  },
+  "A4b_minus_certificate": {
+   "bench_file_verdicts": {
+    "VIOLATING": 931,
+    "COMPLIANT": 147,
+    "INSUFFICIENT_EVIDENCE": 3031
+   },
+   "bench_recall_file_pct": 22.7,
+   "false_assurance_at_k30_pct": 70.78,
+   "false_assurance_certified_pct": 0.0,
+   "note": "adjudication identical to full; the loss is unverifiable scope, not verdicts"
+  }
+ },
+ "notes": {},
+ "decomposition": {
+  "violating_in_envelope": 931,
+  "compliant_in_envelope": 147,
+  "insufficient_evidence_in_envelope": 77,
+  "out_of_scope": 2954,
+  "total": 4109
+ },
+ "elapsed_s": 21.2
+}

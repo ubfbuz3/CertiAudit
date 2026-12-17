@@ -1,0 +1,1152 @@
+[
+ {
+  "category": "authentication",
+  "policy_dir": "automount-default-service-account",
+  "n_files": 9
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "automount-service-account",
+  "n_files": 30
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "ensure-that-the-api-server-anonymous-auth-argument-is-set-to-false",
+  "n_files": 5
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "ensure-that-the-api-server-client-ca-file-argument-is-set-as-appropriate",
+  "n_files": 2
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "ensure-that-the-api-server-etcd-cafile-argument-is-set-as-appropriate",
+  "n_files": 2
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "ensure-that-the-api-server-kubelet-certificate-authority-argument-is-set-as-appropriate",
+  "n_files": 2
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "ensure-that-the-api-server-secure-port-argument-is-not-set-to-0",
+  "n_files": 2
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "ensure-that-the-api-server-service-account-key-file-argument-is-set-as-appropriate",
+  "n_files": 4
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "ensure-that-the-api-server-service-account-lookup-argument-is-set-to-true",
+  "n_files": 4
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "ensure-that-the-api-server-tls-cert-file-and-tls-private-key-file-arguments-are-set-as-appropriate",
+  "n_files": 6
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "ensure-that-the-api-server-token-auth-file-parameter-is-not-set",
+  "n_files": 2
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "ensure-that-the-apiserver-basic-auth-file-argument-is-not-set",
+  "n_files": 1
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "ensure-that-the-apiserver-insecure-bind-address-argument-is-not-set",
+  "n_files": 1
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "ensure-that-the-apiserver-insecure-port-argument-is-set-to-0",
+  "n_files": 1
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "ensure-that-the-controller-manager-RotateKubeletServerCertificate-argument-is-set-to-true",
+  "n_files": 2
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "ensure-that-the-controller-manager-bind-address-argument-is-set-to-127.0.0.1",
+  "n_files": 4
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "ensure-that-the-controller-manager-root-ca-file-argument-is-set-as-appropriate",
+  "n_files": 2
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "ensure-that-the-controller-manager-service-account-private-key-file-argument-is-set-as-appropriate",
+  "n_files": 2
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "ensure-that-the-controller-manager-use-service-account-credentials-argument-is-set-to-true",
+  "n_files": 4
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "ensure-that-the-scheduler-bind-address-argument-is-set-to-127.0.0.1",
+  "n_files": 2
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "etcd-auto-tls-disabled",
+  "n_files": 2
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "etcd-client-auth-cert",
+  "n_files": 4
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "etcd-peer-auto-tls-disabled",
+  "n_files": 2
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "etcd-peer-client-auth-cert",
+  "n_files": 4
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "etcd-unique-ca",
+  "n_files": 1
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "insecure-port-flag",
+  "n_files": 1
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "namespace-without-service-account",
+  "n_files": 2
+ },
+ {
+  "category": "authentication",
+  "policy_dir": "serviceaccount-token-mount",
+  "n_files": 210
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "access-container-service-account-v1",
+  "n_files": 4
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "allowing_users_rolebinding_add_other_users_rolebindings",
+  "n_files": 2
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "anonymous-access-enabled",
+  "n_files": 4
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "attaching_pod_view_logs_realtime",
+  "n_files": 2
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "cluster-admin-role",
+  "n_files": 9
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "default-service-account",
+  "n_files": 7
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "drop-capability-netraw",
+  "n_files": 14
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "drop-caps-add-bind-svc-and-allowed-secure-capabilities",
+  "n_files": 14
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "ensure-default-service-accounts-has-only-default-roles",
+  "n_files": 2
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "ensure-that-the-admission-control-plugin-AlwaysAdmit-is-not-set",
+  "n_files": 2
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "ensure-that-the-admission-control-plugin-NodeRestriction-is-set",
+  "n_files": 4
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "ensure-that-the-admission-control-plugin-PodSecurityPolicy-is-set",
+  "n_files": 2
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "ensure-that-the-admission-control-plugin-SecurityContextDeny-is-set-if-PodSecurityPolicy-is-not-used",
+  "n_files": 4
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "ensure-that-the-admission-control-plugin-ServiceAccount-is-set",
+  "n_files": 2
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "ensure-that-the-api-server-authorization-mode-argument-includes-Node",
+  "n_files": 4
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "ensure-that-the-api-server-authorization-mode-argument-includes-RBAC",
+  "n_files": 4
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "ensure-that-the-api-server-authorization-mode-argument-is-not-set-to-AlwaysAllow",
+  "n_files": 1
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "exec-into-container-v1",
+  "n_files": 47
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "hardening",
+  "n_files": 0
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "immutable-container-filesystem",
+  "n_files": 14
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "insecure-capabilities",
+  "n_files": 91
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "no-default-security-context",
+  "n_files": 8
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "no-delete-pod-logs",
+  "n_files": 6
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "no-hostprocess-containers",
+  "n_files": 14
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "no-manage-networking-resources",
+  "n_files": 70
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "no-manage-rbac-resources",
+  "n_files": 24
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "no-system-masters-group-bind",
+  "n_files": 2
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "non-root-containers",
+  "n_files": 35
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "pod-security-admission-applied-1",
+  "n_files": 2
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "pod-security-admission-baseline-applied-1",
+  "n_files": 4
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "pod-security-admission-restricted-applied-1",
+  "n_files": 6
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "psp-deny-allowed-capabilities",
+  "n_files": 1
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "psp-deny-allowprivilegeescalation",
+  "n_files": 2
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "psp-deny-hostipc",
+  "n_files": 1
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "psp-deny-hostnetwork",
+  "n_files": 1
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "psp-deny-hostpid",
+  "n_files": 1
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "psp-deny-privileged-container",
+  "n_files": 1
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "psp-deny-root-container",
+  "n_files": 3
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "psp-drop-capability-net-raw",
+  "n_files": 1
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "psp-required-drop-capabilities",
+  "n_files": 1
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "psp-set-seccompProfile",
+  "n_files": 1
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rolebinding-should-not-allow-privilege-escalation-to-a-ServiceAccount-or-Node-on-other-roleBinding",
+  "n_files": 8
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-access-dashboard-subject-v1",
+  "n_files": 5
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-access-dashboard-wl-v1",
+  "n_files": 35
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-allow-privilege-escalation",
+  "n_files": 42
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-can-access-proxy-subresource",
+  "n_files": 45
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-can-approve-cert-signing-request",
+  "n_files": 18
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-can-bind",
+  "n_files": 35
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-can-create-pod",
+  "n_files": 145
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-can-create-pv",
+  "n_files": 17
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-can-create-service-account-token",
+  "n_files": 17
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-can-delete-k8s-events-v1",
+  "n_files": 25
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-can-escalate",
+  "n_files": 27
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-can-impersonate-users-groups-v1",
+  "n_files": 59
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-can-list-get-secrets-v1",
+  "n_files": 85
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-can-modify-admission-webhooks",
+  "n_files": 77
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-can-portforward-v1",
+  "n_files": 25
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-can-update-configmap-v1",
+  "n_files": 63
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-excessive-delete-rights-v1",
+  "n_files": 121
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-list-all-cluster-admins-v1",
+  "n_files": 58
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "rule-privilege-escalation",
+  "n_files": 21
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "set-drop-any-capability",
+  "n_files": 7
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "set-fsgroup-value",
+  "n_files": 14
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "set-fsgroupchangepolicy-value",
+  "n_files": 7
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "set-procmount-default",
+  "n_files": 7
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "set-seLinuxOptions",
+  "n_files": 49
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "set-seccomp-profile",
+  "n_files": 56
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "set-seccomp-profile-RuntimeDefault",
+  "n_files": 35
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "set-supplementalgroups-values",
+  "n_files": 7
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "set-sysctls-params",
+  "n_files": 28
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "sudo-in-container-entrypoint",
+  "n_files": 7
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "system-authenticated-allowed-to-take-over-cluster",
+  "n_files": 24
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "use-high-gid",
+  "n_files": 14
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "use-high-uid",
+  "n_files": 14
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "workload-with-administrative-roles",
+  "n_files": 112
+ },
+ {
+  "category": "authorization",
+  "policy_dir": "workload-with-cluster-takeover-roles",
+  "n_files": 56
+ },
+ {
+  "category": "confidential",
+  "policy_dir": "Insecure-HTTP",
+  "n_files": 1
+ },
+ {
+  "category": "confidential",
+  "policy_dir": "apiserver-opt-kubelet-https",
+  "n_files": 1
+ },
+ {
+  "category": "confidential",
+  "policy_dir": "ensure-that-the-API-Server-only-makes-use-of-Strong-Cryptographic-Ciphers",
+  "n_files": 1
+ },
+ {
+  "category": "confidential",
+  "policy_dir": "ensure-that-the-api-server-encryption-provider-config-argument-is-set-as-appropriate",
+  "n_files": 2
+ },
+ {
+  "category": "confidential",
+  "policy_dir": "ensure-that-the-api-server-etcd-certfile-and-etcd-keyfile-arguments-are-set-as-appropriate",
+  "n_files": 6
+ },
+ {
+  "category": "confidential",
+  "policy_dir": "ensure-that-the-api-server-kubelet-client-certificate-and-kubelet-client-key-arguments-are-set-as-appropriate",
+  "n_files": 6
+ },
+ {
+  "category": "confidential",
+  "policy_dir": "ensure-that-the-api-server-profiling-argument-is-set-to-false",
+  "n_files": 4
+ },
+ {
+  "category": "confidential",
+  "policy_dir": "ensure-that-the-controller-manager-profiling-argument-is-set-to-false",
+  "n_files": 2
+ },
+ {
+  "category": "confidential",
+  "policy_dir": "ensure-that-the-scheduler-profiling-argument-is-set-to-false",
+  "n_files": 2
+ },
+ {
+  "category": "confidential",
+  "policy_dir": "etcd-peer-tls-enabled",
+  "n_files": 6
+ },
+ {
+  "category": "confidential",
+  "policy_dir": "etcd-tls-enabled",
+  "n_files": 6
+ },
+ {
+  "category": "confidential",
+  "policy_dir": "ingress-no-tls",
+  "n_files": 1
+ },
+ {
+  "category": "confidential",
+  "policy_dir": "rule-credentials-configmap",
+  "n_files": 77
+ },
+ {
+  "category": "confidential",
+  "policy_dir": "rule-credentials-in-env-var",
+  "n_files": 143
+ },
+ {
+  "category": "confidential",
+  "policy_dir": "rule-secrets-in-env-var",
+  "n_files": 14
+ },
+ {
+  "category": "confidential",
+  "policy_dir": "workload-mounted-configmap",
+  "n_files": 28
+ },
+ {
+  "category": "confidential",
+  "policy_dir": "workload-mounted-pvc",
+  "n_files": 28
+ },
+ {
+  "category": "confidential",
+  "policy_dir": "workload-mounted-secrets",
+  "n_files": 28
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "alert-any-hostpath",
+  "n_files": 7
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "alert-rw-hostpath",
+  "n_files": 14
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "container-hostPort",
+  "n_files": 8
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "containers-mounting-docker-socket",
+  "n_files": 56
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "ensure-that-the-api-server-DenyServiceExternalIPs-is-not-set",
+  "n_files": 2
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "ensure-that-the-api-server-DenyServiceExternalIPs-is-set",
+  "n_files": 2
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "ensure_network_policy_configured_in_labels",
+  "n_files": 56
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "exposed-sensitive-interfaces-v1",
+  "n_files": 84
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "exposure-to-internet",
+  "n_files": 88
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "host-ipc-privileges",
+  "n_files": 7
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "host-network-access",
+  "n_files": 7
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "host-pid-privileges",
+  "n_files": 7
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "ingress-and-egress-blocked",
+  "n_files": 35
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "internal-networking",
+  "n_files": 14
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "list-all-namespaces",
+  "n_files": 1
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "no-hostAliases",
+  "n_files": 7
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "no-k8s-with-disallowed-volumes",
+  "n_files": 97
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "no-non-ephemeral-volumes",
+  "n_files": 98
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "no-privilege-port-binding",
+  "n_files": 7
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "no_svc_with_extip",
+  "n_files": 2
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "protect_core_components_namespaces",
+  "n_files": 22
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "rule-can-ssh-to-pod-v1",
+  "n_files": 35
+ },
+ {
+  "category": "isolation",
+  "policy_dir": "used-default-namespace",
+  "n_files": 0
+ },
+ {
+  "category": "logging",
+  "policy_dir": "ensure-that-the-api-server-audit-log-maxage-argument-is-set-to-30-or-as-appropriate",
+  "n_files": 3
+ },
+ {
+  "category": "logging",
+  "policy_dir": "ensure-that-the-api-server-audit-log-maxbackup-argument-is-set-to-10-or-as-appropriate",
+  "n_files": 4
+ },
+ {
+  "category": "logging",
+  "policy_dir": "ensure-that-the-api-server-audit-log-maxsize-argument-is-set-to-100-or-as-appropriate",
+  "n_files": 4
+ },
+ {
+  "category": "logging",
+  "policy_dir": "ensure-that-the-api-server-audit-log-path-argument-is-set",
+  "n_files": 2
+ },
+ {
+  "category": "logging",
+  "policy_dir": "k8s-audit-logs-enabled-native-cis",
+  "n_files": 1
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-CronJob-has-a-configured-deadline",
+  "n_files": 1
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-CronJob-scheduler-is-valid",
+  "n_files": 1
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-Deployment-has-more-than-one-replica-configured",
+  "n_files": 3
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-HPA-has-maximum-replicas-configured",
+  "n_files": 1
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-HPA-has-minimum-replicas-configured",
+  "n_files": 2
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-container-cpu-and-memory-request-and-memory-limit-are-equal",
+  "n_files": 7
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-container-cpu-request-and-memory-limit-are-equal",
+  "n_files": 7
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-container-ephemeral-storage-request-and-memory-limit-are-equal",
+  "n_files": 7
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-container-memory-request-and-memory-limit-are-equal",
+  "n_files": 7
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-deployment-like-resource-is-using-a-valid-restart-policy",
+  "n_files": 16
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-each-container-fully-utilizes-CPU-with-no-limitations",
+  "n_files": 7
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-each-container-has-a-configured-pre-stop-hook",
+  "n_files": 7
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-each-container-probe-has-an-initial-delay-configured",
+  "n_files": 27
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-multiple-replicas-run-on-different-nodes",
+  "n_files": 50
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-resource-has-a-configured-failureThreshold",
+  "n_files": 54
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-resource-has-a-configured-frequency",
+  "n_files": 54
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-resource-has-a-configured-successthreshold",
+  "n_files": 54
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-resource-has-a-configured-timeout",
+  "n_files": 54
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-resource-has-a-valid-configured-name",
+  "n_files": 3
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Ensure-workload-has-valid-label-values",
+  "n_files": 14
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Prevent-Ingress-from-forwarding-all-traffic-to-a-single-container",
+  "n_files": 1
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Prevent-pods-from-becoming-unschedulable",
+  "n_files": 7
+ },
+ {
+  "category": "operating",
+  "policy_dir": "Selector-usage-in-networkPolicy",
+  "n_files": 4
+ },
+ {
+  "category": "operating",
+  "policy_dir": "configured-liveness-probe",
+  "n_files": 17
+ },
+ {
+  "category": "operating",
+  "policy_dir": "configured-readiness-probe",
+  "n_files": 17
+ },
+ {
+  "category": "operating",
+  "policy_dir": "container-ephemeral-storage-request-and-limit",
+  "n_files": 14
+ },
+ {
+  "category": "operating",
+  "policy_dir": "container-ports-check",
+  "n_files": 21
+ },
+ {
+  "category": "operating",
+  "policy_dir": "dangling-horizontalpodautoscaler",
+  "n_files": 2
+ },
+ {
+  "category": "operating",
+  "policy_dir": "dangling-ingress",
+  "n_files": 7
+ },
+ {
+  "category": "operating",
+  "policy_dir": "dangling-networkpolicy",
+  "n_files": 8
+ },
+ {
+  "category": "operating",
+  "policy_dir": "dangling-networkpolicypeer-podselector",
+  "n_files": 16
+ },
+ {
+  "category": "operating",
+  "policy_dir": "dangling-service",
+  "n_files": 8
+ },
+ {
+  "category": "operating",
+  "policy_dir": "deployment-targeted-by-hpa-does-not-have-replicas-configured",
+  "n_files": 1
+ },
+ {
+  "category": "operating",
+  "policy_dir": "deprecated-service-account-field",
+  "n_files": 7
+ },
+ {
+  "category": "operating",
+  "policy_dir": "dnsconfig-options",
+  "n_files": 21
+ },
+ {
+  "category": "operating",
+  "policy_dir": "duplicate-env-var",
+  "n_files": 7
+ },
+ {
+  "category": "operating",
+  "policy_dir": "ensure-that-the-admission-control-plugin-EventRateLimit-is-set",
+  "n_files": 4
+ },
+ {
+  "category": "operating",
+  "policy_dir": "ensure-that-the-admission-control-plugin-NamespaceLifecycle-is-set",
+  "n_files": 3
+ },
+ {
+  "category": "operating",
+  "policy_dir": "ensure-that-the-api-server-request-timeout-argument-is-set-as-appropriate",
+  "n_files": 1
+ },
+ {
+  "category": "operating",
+  "policy_dir": "ensure-that-the-controller-manager-terminated-pod-gc-threshold-argument-is-set-as-appropriate",
+  "n_files": 4
+ },
+ {
+  "category": "operating",
+  "policy_dir": "has-poddisruptionbudget",
+  "n_files": 0
+ },
+ {
+  "category": "operating",
+  "policy_dir": "horizontalpodautoscaler-replicas",
+  "n_files": 1
+ },
+ {
+  "category": "operating",
+  "policy_dir": "ingress-targets-service",
+  "n_files": 2
+ },
+ {
+  "category": "operating",
+  "policy_dir": "invalid-target-ports",
+  "n_files": 8
+ },
+ {
+  "category": "operating",
+  "policy_dir": "k8s-common-labels-usage",
+  "n_files": 34
+ },
+ {
+  "category": "operating",
+  "policy_dir": "label-usage-for-resources",
+  "n_files": 38
+ },
+ {
+  "category": "operating",
+  "policy_dir": "liveness-port",
+  "n_files": 14
+ },
+ {
+  "category": "operating",
+  "policy_dir": "minimum-three-replicas",
+  "n_files": 8
+ },
+ {
+  "category": "operating",
+  "policy_dir": "mismatching-selector",
+  "n_files": 0
+ },
+ {
+  "category": "operating",
+  "policy_dir": "naked-pods",
+  "n_files": 1
+ },
+ {
+  "category": "operating",
+  "policy_dir": "no-node-affinity",
+  "n_files": 14
+ },
+ {
+  "category": "operating",
+  "policy_dir": "no-rolling-update-strategy",
+  "n_files": 9
+ },
+ {
+  "category": "operating",
+  "policy_dir": "non-existent-service-account",
+  "n_files": 14
+ },
+ {
+  "category": "operating",
+  "policy_dir": "pdb-max-unavailable",
+  "n_files": 1
+ },
+ {
+  "category": "operating",
+  "policy_dir": "pdb-min-available",
+  "n_files": 1
+ },
+ {
+  "category": "operating",
+  "policy_dir": "pdb-unhealthy-pod-eviction-policy",
+  "n_files": 1
+ },
+ {
+  "category": "operating",
+  "policy_dir": "pod-probes-identical",
+  "n_files": 15
+ },
+ {
+  "category": "operating",
+  "policy_dir": "pod-topology-spread-constraints",
+  "n_files": 35
+ },
+ {
+  "category": "operating",
+  "policy_dir": "poddisruptionbudget-has-policy",
+  "n_files": 3
+ },
+ {
+  "category": "operating",
+  "policy_dir": "readiness-port",
+  "n_files": 14
+ },
+ {
+  "category": "operating",
+  "policy_dir": "required-annotation-email",
+  "n_files": 14
+ },
+ {
+  "category": "operating",
+  "policy_dir": "resources-cpu-limits",
+  "n_files": 9
+ },
+ {
+  "category": "operating",
+  "policy_dir": "resources-cpu-requests",
+  "n_files": 9
+ },
+ {
+  "category": "operating",
+  "policy_dir": "resources-memory-limits",
+  "n_files": 9
+ },
+ {
+  "category": "operating",
+  "policy_dir": "resources-memory-requests",
+  "n_files": 9
+ },
+ {
+  "category": "operating",
+  "policy_dir": "set-VolumeClaimAccessMode-ReadWriteOnce",
+  "n_files": 2
+ },
+ {
+  "category": "operating",
+  "policy_dir": "set-VolumeClaimRequestsStorage",
+  "n_files": 1
+ },
+ {
+  "category": "operating",
+  "policy_dir": "startup-port",
+  "n_files": 14
+ },
+ {
+  "category": "operating",
+  "policy_dir": "statefulset-has-servicename",
+  "n_files": 2
+ },
+ {
+  "category": "operating",
+  "policy_dir": "use_limit_range",
+  "n_files": 6
+ },
+ {
+  "category": "operating",
+  "policy_dir": "use_resource_quota",
+  "n_files": 5
+ },
+ {
+  "category": "validation",
+  "policy_dir": "ensure-that-the-admission-control-plugin-AlwaysPullImages-is-set",
+  "n_files": 4
+ },
+ {
+  "category": "validation",
+  "policy_dir": "evaluate-k8s-deprecated-removed-apis",
+  "n_files": 1
+ },
+ {
+  "category": "validation",
+  "policy_dir": "image-pull-policy-is-not-set-to-always",
+  "n_files": 42
+ },
+ {
+  "category": "validation",
+  "policy_dir": "list-all-mutating-webhooks",
+  "n_files": 1
+ },
+ {
+  "category": "validation",
+  "policy_dir": "list-all-validating-webhooks",
+  "n_files": 1
+ },
+ {
+  "category": "validation",
+  "policy_dir": "rule-deny-cronjobs",
+  "n_files": 1
+ },
+ {
+  "category": "validation",
+  "policy_dir": "rule-identify-old-k8s-registry",
+  "n_files": 7
+ },
+ {
+  "category": "validation",
+  "policy_dir": "use-image-digest",
+  "n_files": 7
+ },
+ {
+  "category": "validation",
+  "policy_dir": "used-unspecific-image-tags",
+  "n_files": 18
+ }
+]

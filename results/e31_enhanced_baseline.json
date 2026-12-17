@@ -1,0 +1,65 @@
+{
+ "corpus_files": 16,
+ "inventory_entries": 16,
+ "inventory_bytes": 6219,
+ "scenarios": {
+  "honest": {
+   "problems": 0
+  },
+  "D1_omitted_file": {
+   "detected": true,
+   "kinds": [
+    "omitted_file"
+   ]
+  },
+  "D2_flipped_verdict": {
+   "detected": false,
+   "kinds": []
+  },
+  "D3_tampered_input": {
+   "detected": true,
+   "kinds": [
+    "tampered_input"
+   ]
+  },
+  "D4_dead_rule": {
+   "detected": true,
+   "kinds": [
+    "dead_rule",
+    "missing_control"
+   ]
+  },
+  "D5_false_scope_claim": {
+   "detected": true,
+   "kinds": [
+    "false_scope"
+   ]
+  }
+ },
+ "summary": {
+  "D1_omitted_file": {
+   "enhanced_inventory": true,
+   "certiaudit": true
+  },
+  "D2_flipped_verdict": {
+   "enhanced_inventory": false,
+   "certiaudit": true
+  },
+  "D3_tampered_input": {
+   "enhanced_inventory": true,
+   "certiaudit": true
+  },
+  "D4_dead_rule": {
+   "enhanced_inventory": true,
+   "certiaudit": true
+  },
+  "D5_false_scope_claim": {
+   "enhanced_inventory": true,
+   "certiaudit": true
+  }
+ },
+ "timings": {
+  "checker_s": 0.0068
+ },
+ "note": "Enhanced baseline = ordinary verdict report + external inventory (file list, SHA-256 hashes, expected controls) + consistency checker WITHOUT re-execution. It matches the certificate on D1/D3/D4/D5 but cannot detect D2: a consistent-but-wrong verdict needs an independent verdict source, i.e. re-executable deterministic predicates bound to hashed evidence (V3). Re-running the scanner instead would produce another unaudited report -- the verification recursion the certificate breaks."
+}

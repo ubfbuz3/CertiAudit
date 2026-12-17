@@ -1,0 +1,43 @@
+{
+ "V1_coverage": {
+  "benchmark_files": 4109,
+  "certificates": 4109,
+  "n_catalog_rules": 113,
+  "rules_exercised": 113,
+  "checks_passed": [
+   "one_cert_per_file",
+   "no_cert_without_file",
+   "per_file_rule_set_equals_registry",
+   "all_rules_exercised",
+   "catalog_digest"
+  ],
+  "failures": [],
+  "pass": true
+ },
+ "V2_traceability": {
+  "records_checked": 1307,
+  "hashes_recomputed": 4109,
+  "checks_passed": [
+   "evidence_hash_unaltered",
+   "verdicts_in_domain",
+   "records_equal_certificate_verdicts",
+   "bundle_counts_match"
+  ],
+  "failures": [],
+  "pass": true
+ },
+ "V3_consistency": {
+  "sample_size": 557,
+  "stratification": {
+   "VIOLATING": 200,
+   "COMPLIANT": 200,
+   "INSUFFICIENT_EVIDENCE": 157
+  },
+  "agreement": 557,
+  "disagreement": 0,
+  "agreement_pct": 100.0,
+  "disagreement_examples": [],
+  "pass": true
+ },
+ "overall_pass": true
+}

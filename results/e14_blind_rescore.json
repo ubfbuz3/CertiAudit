@@ -1,0 +1,13 @@
+{
+ "n_pairs": 4109,
+ "n_envelope_pairs": 1155,
+ "n_out_of_scope_pairs": 2954,
+ "blind_any_hit_files": 2877,
+ "blind_any_hit_pct": 70.0,
+ "blind_target_pair_hits": 931,
+ "blind_target_pair_recall_pct": 22.7,
+ "blind_target_pair_recall_subset_pct": 80.6,
+ "routed_pair_recall_subset_pct": 80.6,
+ "blind_firing_decisions": 55515,
+ "elapsed_s": 11.3
+}

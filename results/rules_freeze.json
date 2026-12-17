@@ -1,0 +1,806 @@
+{
+ "frozen_at": "2026-12-17 11:26:30",
+ "canonical_rules_sha256": "d46d98ec8f845f20deb627eec71eabde8e3b906c8cc286f96b08928651a8faca",
+ "n_rules": 113,
+ "inventory": [
+  {
+   "id": "privileged",
+   "name": "privileged container",
+   "dirs": [
+    "psp-deny-privileged-container"
+   ]
+  },
+  {
+   "id": "host_pid",
+   "name": "hostPID",
+   "dirs": [
+    "host-pid-privileges"
+   ]
+  },
+  {
+   "id": "host_ipc",
+   "name": "hostIPC",
+   "dirs": [
+    "host-ipc-privileges"
+   ]
+  },
+  {
+   "id": "host_network",
+   "name": "hostNetwork",
+   "dirs": [
+    "host-network-access"
+   ]
+  },
+  {
+   "id": "allow_privilege_escalation",
+   "name": "allowPrivilegeEscalation not false",
+   "dirs": [
+    "rule-allow-privilege-escalation"
+   ]
+  },
+  {
+   "id": "non_root",
+   "name": "root user / runAsNonRoot unset",
+   "dirs": [
+    "non-root-containers"
+   ]
+  },
+  {
+   "id": "ro_rootfs",
+   "name": "readOnlyRootFilesystem not true",
+   "dirs": [
+    "immutable-container-filesystem"
+   ]
+  },
+  {
+   "id": "drop_net_raw",
+   "name": "NET_RAW not dropped",
+   "dirs": [
+    "drop-capability-netraw"
+   ]
+  },
+  {
+   "id": "caps_added",
+   "name": "any capability added",
+   "dirs": [
+    "insecure-capabilities",
+    "psp-deny-allowed-capabilities"
+   ]
+  },
+  {
+   "id": "no_caps_dropped",
+   "name": "no capabilities dropped",
+   "dirs": [
+    "set-drop-any-capability",
+    "psp-required-drop-capabilities"
+   ]
+  },
+  {
+   "id": "seccomp",
+   "name": "seccompProfile not RuntimeDefault/Localhost",
+   "dirs": [
+    "set-seccomp-profile",
+    "set-seccomp-profile-RuntimeDefault"
+   ]
+  },
+  {
+   "id": "selinux",
+   "name": "seLinuxOptions incomplete",
+   "dirs": [
+    "set-seLinuxOptions"
+   ]
+  },
+  {
+   "id": "fsgroup",
+   "name": "fsGroup unset",
+   "dirs": [
+    "set-fsgroup-value"
+   ]
+  },
+  {
+   "id": "fsgroupchangepolicy",
+   "name": "fsGroupChangePolicy unset",
+   "dirs": [
+    "set-fsgroupchangepolicy-value"
+   ]
+  },
+  {
+   "id": "supplemental_groups",
+   "name": "supplementalGroups unset",
+   "dirs": [
+    "set-supplementalgroups-values"
+   ]
+  },
+  {
+   "id": "sysctls",
+   "name": "sysctls unset",
+   "dirs": [
+    "set-sysctls-params"
+   ]
+  },
+  {
+   "id": "procmount",
+   "name": "procMount not Default",
+   "dirs": [
+    "set-procmount-default"
+   ]
+  },
+  {
+   "id": "hostpath",
+   "name": "hostPath volume",
+   "dirs": [
+    "alert-any-hostpath"
+   ]
+  },
+  {
+   "id": "hostpath_rw",
+   "name": "writable hostPath",
+   "dirs": [
+    "alert-rw-hostpath"
+   ]
+  },
+  {
+   "id": "sock_mount",
+   "name": "container runtime socket mounted",
+   "dirs": [
+    "containers-mounting-docker-socket"
+   ]
+  },
+  {
+   "id": "host_port",
+   "name": "hostPort set",
+   "dirs": [
+    "container-hostPort"
+   ]
+  },
+  {
+   "id": "priv_port",
+   "name": "privileged port binding",
+   "dirs": [
+    "no-privilege-port-binding"
+   ]
+  },
+  {
+   "id": "host_aliases",
+   "name": "hostAliases set",
+   "dirs": [
+    "no-hostAliases"
+   ]
+  },
+  {
+   "id": "hostprocess",
+   "name": "windows hostProcess",
+   "dirs": [
+    "no-hostprocess-containers"
+   ]
+  },
+  {
+   "id": "sudo_entrypoint",
+   "name": "sudo/su in entrypoint",
+   "dirs": [
+    "sudo-in-container-entrypoint"
+   ]
+  },
+  {
+   "id": "sa_token_pod",
+   "name": "serviceAccountToken automounted",
+   "dirs": [
+    "automount-default-service-account"
+   ]
+  },
+  {
+   "id": "sa_token_sa",
+   "name": "ServiceAccount automount not false",
+   "dirs": [
+    "automount-service-account"
+   ]
+  },
+  {
+   "id": "no_default_sa",
+   "name": "pod uses default service account",
+   "dirs": [
+    "default-service-account",
+    "namespace-without-service-account"
+   ]
+  },
+  {
+   "id": "cred_env",
+   "name": "credential literal in env",
+   "dirs": [
+    "rule-credentials-in-env-var",
+    "rule-secrets-in-env-var"
+   ]
+  },
+  {
+   "id": "cred_configmap",
+   "name": "credential material in ConfigMap",
+   "dirs": [
+    "rule-credentials-configmap"
+   ]
+  },
+  {
+   "id": "img_unspec",
+   "name": "unspecific image tag",
+   "dirs": [
+    "used-unspecific-image-tags"
+   ]
+  },
+  {
+   "id": "img_pull_policy",
+   "name": "imagePullPolicy not Always",
+   "dirs": [
+    "image-pull-policy-is-not-set-to-always"
+   ]
+  },
+  {
+   "id": "img_digest",
+   "name": "image without digest",
+   "dirs": [
+    "use-image-digest"
+   ]
+  },
+  {
+   "id": "img_old_registry",
+   "name": "deprecated registry",
+   "dirs": [
+    "rule-identify-old-k8s-registry"
+   ]
+  },
+  {
+   "id": "no_liveness",
+   "name": "livenessProbe missing",
+   "dirs": [
+    "configured-liveness-probe"
+   ]
+  },
+  {
+   "id": "no_readiness",
+   "name": "readinessProbe missing",
+   "dirs": [
+    "configured-readiness-probe"
+   ]
+  },
+  {
+   "id": "no_cpu_limit",
+   "name": "cpu limit missing",
+   "dirs": [
+    "resources-cpu-limits"
+   ]
+  },
+  {
+   "id": "no_mem_limit",
+   "name": "memory limit missing",
+   "dirs": [
+    "resources-memory-limits"
+   ]
+  },
+  {
+   "id": "no_cpu_req",
+   "name": "cpu request missing",
+   "dirs": [
+    "resources-cpu-requests"
+   ]
+  },
+  {
+   "id": "no_mem_req",
+   "name": "memory request missing",
+   "dirs": [
+    "resources-memory-requests"
+   ]
+  },
+  {
+   "id": "cp_anonymous_auth",
+   "name": "api-server anonymous-auth",
+   "dirs": [
+    "ensure-that-the-api-server-anonymous-auth-argument-is-set-to-false"
+   ]
+  },
+  {
+   "id": "cp_secure_port",
+   "name": "api-server secure-port not 0",
+   "dirs": [
+    "ensure-that-the-api-server-secure-port-argument-is-not-set-to-0"
+   ]
+  },
+  {
+   "id": "cp_insecure_port0",
+   "name": "api-server insecure-port=0",
+   "dirs": [
+    "ensure-that-the-apiserver-insecure-port-argument-is-set-to-0",
+    "insecure-port-flag"
+   ]
+  },
+  {
+   "id": "cp_insecure_bind",
+   "name": "insecure-bind-address absent",
+   "dirs": [
+    "ensure-that-the-apiserver-insecure-bind-address-argument-is-not-set"
+   ]
+  },
+  {
+   "id": "cp_sa_lookup",
+   "name": "service-account-lookup=true",
+   "dirs": [
+    "ensure-that-the-api-server-service-account-lookup-argument-is-set-to-true"
+   ]
+  },
+  {
+   "id": "cp_token_auth_file",
+   "name": "token-auth-file absent",
+   "dirs": [
+    "ensure-that-the-api-server-token-auth-file-parameter-is-not-set"
+   ]
+  },
+  {
+   "id": "cp_basic_auth_file",
+   "name": "basic-auth-file absent",
+   "dirs": [
+    "ensure-that-the-apiserver-basic-auth-file-argument-is-not-set"
+   ]
+  },
+  {
+   "id": "cp_client_ca",
+   "name": "client-ca-file set",
+   "dirs": [
+    "ensure-that-the-api-server-client-ca-file-argument-is-set-as-appropriate"
+   ]
+  },
+  {
+   "id": "cp_etcd_cafile",
+   "name": "etcd-cafile set",
+   "dirs": [
+    "ensure-that-the-api-server-etcd-cafile-argument-is-set-as-appropriate"
+   ]
+  },
+  {
+   "id": "cp_kubelet_ca",
+   "name": "kubelet-certificate-authority set",
+   "dirs": [
+    "ensure-that-the-api-server-kubelet-certificate-authority-argument-is-set-as-appropriate"
+   ]
+  },
+  {
+   "id": "cp_sa_key_file",
+   "name": "service-account-key-file is private key",
+   "dirs": [
+    "ensure-that-the-api-server-service-account-key-file-argument-is-set-as-appropriate"
+   ]
+  },
+  {
+   "id": "cp_tls_cert",
+   "name": "tls-cert-file set",
+   "dirs": [
+    "ensure-that-the-api-server-tls-cert-file-and-tls-private-key-file-arguments-are-set-as-appropriate"
+   ]
+  },
+  {
+   "id": "cp_tls_key",
+   "name": "tls-private-key-file set",
+   "dirs": [
+    "ensure-that-the-api-server-tls-cert-file-and-tls-private-key-file-arguments-are-set-as-appropriate"
+   ]
+  },
+  {
+   "id": "cp_profiling_api",
+   "name": "api-server profiling=false",
+   "dirs": [
+    "ensure-that-the-api-server-profiling-argument-is-set-to-false"
+   ]
+  },
+  {
+   "id": "cp_profiling_cm",
+   "name": "controller-manager profiling=false",
+   "dirs": [
+    "ensure-that-the-controller-manager-profiling-argument-is-set-to-false"
+   ]
+  },
+  {
+   "id": "cp_profiling_sched",
+   "name": "scheduler profiling=false",
+   "dirs": [
+    "ensure-that-the-scheduler-profiling-argument-is-set-to-false"
+   ]
+  },
+  {
+   "id": "cp_cm_bind",
+   "name": "controller-manager bind 127.0.0.1",
+   "dirs": [
+    "ensure-that-the-controller-manager-bind-address-argument-is-set-to-127.0.0.1"
+   ]
+  },
+  {
+   "id": "cp_sched_bind",
+   "name": "scheduler bind 127.0.0.1",
+   "dirs": [
+    "ensure-that-the-scheduler-bind-address-argument-is-set-to-127.0.0.1"
+   ]
+  },
+  {
+   "id": "cp_cm_root_ca",
+   "name": "controller-manager root-ca-file",
+   "dirs": [
+    "ensure-that-the-controller-manager-root-ca-file-argument-is-set-as-appropriate"
+   ]
+  },
+  {
+   "id": "cp_cm_sa_key",
+   "name": "controller-manager sa private key",
+   "dirs": [
+    "ensure-that-the-controller-manager-service-account-private-key-file-argument-is-set-as-appropriate"
+   ]
+  },
+  {
+   "id": "cp_cm_sa_creds",
+   "name": "use-service-account-credentials=true",
+   "dirs": [
+    "ensure-that-the-controller-manager-use-service-account-credentials-argument-is-set-to-true"
+   ]
+  },
+  {
+   "id": "cp_rotate_cert",
+   "name": "RotateKubeletServerCertificate=true",
+   "dirs": [
+    "ensure-that-the-controller-manager-RotateKubeletServerCertificate-argument-is-set-to-true"
+   ]
+  },
+  {
+   "id": "cp_podgc",
+   "name": "terminated-pod-gc-threshold set",
+   "dirs": [
+    "ensure-that-the-controller-manager-terminated-pod-gc-threshold-argument-is-set-as-appropriate"
+   ]
+  },
+  {
+   "id": "cp_request_timeout",
+   "name": "request-timeout set-as-appropriate",
+   "dirs": [
+    "ensure-that-the-api-server-request-timeout-argument-is-set-as-appropriate"
+   ]
+  },
+  {
+   "id": "cp_encryption",
+   "name": "encryption-provider-config set",
+   "dirs": [
+    "ensure-that-the-api-server-encryption-provider-config-argument-is-set-as-appropriate"
+   ]
+  },
+  {
+   "id": "cp_strong_ciphers",
+   "name": "tls-cipher-suites strong",
+   "dirs": [
+    "ensure-that-the-API-Server-only-makes-use-of-Strong-Cryptographic-Ciphers"
+   ]
+  },
+  {
+   "id": "cp_etcd_cert",
+   "name": "etcd certfile set",
+   "dirs": [
+    "ensure-that-the-api-server-etcd-certfile-and-etcd-keyfile-arguments-are-set-as-appropriate"
+   ]
+  },
+  {
+   "id": "cp_etcd_key",
+   "name": "etcd keyfile set",
+   "dirs": [
+    "ensure-that-the-api-server-etcd-certfile-and-etcd-keyfile-arguments-are-set-as-appropriate"
+   ]
+  },
+  {
+   "id": "cp_kubelet_cert",
+   "name": "kubelet client certificate set",
+   "dirs": [
+    "ensure-that-the-api-server-kubelet-client-certificate-and-kubelet-client-key-arguments-are-set-as-appropriate"
+   ]
+  },
+  {
+   "id": "cp_kubelet_key",
+   "name": "kubelet client key set",
+   "dirs": [
+    "ensure-that-the-api-server-kubelet-client-certificate-and-kubelet-client-key-arguments-are-set-as-appropriate"
+   ]
+  },
+  {
+   "id": "cp_kubelet_https",
+   "name": "kubelet-https not false",
+   "dirs": [
+    "apiserver-opt-kubelet-https"
+   ]
+  },
+  {
+   "id": "etcd_auto_tls",
+   "name": "etcd auto-tls disabled",
+   "dirs": [
+    "etcd-auto-tls-disabled"
+   ]
+  },
+  {
+   "id": "etcd_peer_auto_tls",
+   "name": "etcd peer auto-tls disabled",
+   "dirs": [
+    "etcd-peer-auto-tls-disabled"
+   ]
+  },
+  {
+   "id": "etcd_client_auth",
+   "name": "etcd client-cert-auth",
+   "dirs": [
+    "etcd-client-auth-cert"
+   ]
+  },
+  {
+   "id": "etcd_peer_client_auth",
+   "name": "etcd peer client-cert-auth",
+   "dirs": [
+    "etcd-peer-client-auth-cert"
+   ]
+  },
+  {
+   "id": "etcd_tls_cert",
+   "name": "etcd cert-file set",
+   "dirs": [
+    "etcd-tls-enabled"
+   ]
+  },
+  {
+   "id": "etcd_key_file",
+   "name": "etcd key-file set",
+   "dirs": [
+    "etcd-tls-enabled"
+   ]
+  },
+  {
+   "id": "etcd_peer_tls",
+   "name": "etcd peer cert-file set",
+   "dirs": [
+    "etcd-peer-tls-enabled"
+   ]
+  },
+  {
+   "id": "etcd_peer_key",
+   "name": "etcd peer key-file set",
+   "dirs": [
+    "etcd-peer-tls-enabled"
+   ]
+  },
+  {
+   "id": "etcd_trusted_ca",
+   "name": "etcd trusted-ca-file set",
+   "dirs": [
+    "etcd-unique-ca"
+   ]
+  },
+  {
+   "id": "cp_audit_path",
+   "name": "audit-log-path set",
+   "dirs": [
+    "ensure-that-the-api-server-audit-log-path-argument-is-set",
+    "k8s-audit-logs-enabled-native-cis"
+   ]
+  },
+  {
+   "id": "cp_audit_maxage",
+   "name": "audit-log-maxage",
+   "dirs": [
+    "ensure-that-the-api-server-audit-log-maxage-argument-is-set-to-30-or-as-appropriate"
+   ]
+  },
+  {
+   "id": "cp_audit_maxbackup",
+   "name": "audit-log-maxbackup",
+   "dirs": [
+    "ensure-that-the-api-server-audit-log-maxbackup-argument-is-set-to-10-or-as-appropriate"
+   ]
+  },
+  {
+   "id": "cp_audit_maxsize",
+   "name": "audit-log-maxsize",
+   "dirs": [
+    "ensure-that-the-api-server-audit-log-maxsize-argument-is-set-to-100-or-as-appropriate"
+   ]
+  },
+  {
+   "id": "auth_mode_node",
+   "name": "authorization-mode includes Node",
+   "dirs": [
+    "ensure-that-the-api-server-authorization-mode-argument-includes-Node"
+   ]
+  },
+  {
+   "id": "auth_mode_rbac",
+   "name": "authorization-mode includes RBAC",
+   "dirs": [
+    "ensure-that-the-api-server-authorization-mode-argument-includes-RBAC"
+   ]
+  },
+  {
+   "id": "auth_mode_no_alwaysallow",
+   "name": "authorization-mode not AlwaysAllow",
+   "dirs": [
+    "ensure-that-the-api-server-authorization-mode-argument-is-not-set-to-AlwaysAllow"
+   ]
+  },
+  {
+   "id": "plugin_noderestriction",
+   "name": "plugin_noderestriction",
+   "dirs": [
+    "ensure-that-the-admission-control-plugin-NodeRestriction-is-set"
+   ]
+  },
+  {
+   "id": "plugin_psp",
+   "name": "plugin_psp",
+   "dirs": [
+    "ensure-that-the-admission-control-plugin-PodSecurityPolicy-is-set"
+   ]
+  },
+  {
+   "id": "plugin_sa",
+   "name": "plugin_sa",
+   "dirs": [
+    "ensure-that-the-admission-control-plugin-ServiceAccount-is-set"
+   ]
+  },
+  {
+   "id": "plugin_alwayspull",
+   "name": "plugin_alwayspull",
+   "dirs": [
+    "ensure-that-the-admission-control-plugin-AlwaysPullImages-is-set"
+   ]
+  },
+  {
+   "id": "plugin_eventrate",
+   "name": "plugin_eventrate",
+   "dirs": [
+    "ensure-that-the-admission-control-plugin-EventRateLimit-is-set"
+   ]
+  },
+  {
+   "id": "plugin_nslifecycle",
+   "name": "plugin_nslifecycle",
+   "dirs": [
+    "ensure-that-the-admission-control-plugin-NamespaceLifecycle-is-set"
+   ]
+  },
+  {
+   "id": "plugin_scdeny",
+   "name": "plugin_scdeny",
+   "dirs": [
+    "ensure-that-the-admission-control-plugin-SecurityContextDeny-is-set-if-PodSecurityPolicy-is-not-used"
+   ]
+  },
+  {
+   "id": "plugin_denyextip_set",
+   "name": "plugin_denyextip_set",
+   "dirs": [
+    "ensure-that-the-api-server-DenyServiceExternalIPs-is-set"
+   ]
+  },
+  {
+   "id": "plugin_denyextip_unset",
+   "name": "plugin_denyextip_unset",
+   "dirs": [
+    "ensure-that-the-api-server-DenyServiceExternalIPs-is-not-set"
+   ]
+  },
+  {
+   "id": "plugin_alwaysadmit_absent",
+   "name": "plugin_alwaysadmit_absent",
+   "dirs": [
+    "ensure-that-the-admission-control-plugin-AlwaysAdmit-is-not-set"
+   ]
+  },
+  {
+   "id": "psp_privileged",
+   "name": "PSP allows privileged",
+   "dirs": [
+    "psp-deny-privileged-container"
+   ]
+  },
+  {
+   "id": "psp_hostpid",
+   "name": "PSP allows hostPID",
+   "dirs": [
+    "psp-deny-hostpid"
+   ]
+  },
+  {
+   "id": "psp_hostipc",
+   "name": "PSP allows hostIPC",
+   "dirs": [
+    "psp-deny-hostipc"
+   ]
+  },
+  {
+   "id": "psp_hostnetwork",
+   "name": "PSP allows hostNetwork",
+   "dirs": [
+    "psp-deny-hostnetwork"
+   ]
+  },
+  {
+   "id": "psp_ape",
+   "name": "PSP allows privilege escalation",
+   "dirs": [
+    "psp-deny-allowprivilegeescalation"
+   ]
+  },
+  {
+   "id": "psp_root",
+   "name": "PSP allows root",
+   "dirs": [
+    "psp-deny-root-container"
+   ]
+  },
+  {
+   "id": "psp_netraw",
+   "name": "PSP does not require NET_RAW drop",
+   "dirs": [
+    "psp-drop-capability-net-raw"
+   ]
+  },
+  {
+   "id": "psp_drop",
+   "name": "PSP requires no drop capabilities",
+   "dirs": [
+    "psp-required-drop-capabilities"
+   ]
+  },
+  {
+   "id": "psp_seccomp",
+   "name": "PSP without seccomp restriction",
+   "dirs": [
+    "psp-set-seccompProfile"
+   ]
+  },
+  {
+   "id": "psp_allowedcaps",
+   "name": "PSP allows dangerous capabilities",
+   "dirs": [
+    "psp-deny-allowed-capabilities"
+   ]
+  },
+  {
+   "id": "psp_fsgroup",
+   "name": "PSP fsGroup RunAsAny",
+   "dirs": [
+    "set-fsgroup-value",
+    "set-fsgroupchangepolicy-value"
+   ]
+  },
+  {
+   "id": "psp_suppgroups",
+   "name": "PSP supplementalGroups RunAsAny",
+   "dirs": [
+    "set-supplementalgroups-values"
+   ]
+  },
+  {
+   "id": "psp_selinux",
+   "name": "PSP seLinux RunAsAny",
+   "dirs": [
+    "set-seLinuxOptions"
+   ]
+  },
+  {
+   "id": "psp_sysctls",
+   "name": "PSP allows unsafe sysctls",
+   "dirs": [
+    "set-sysctls-params"
+   ]
+  },
+  {
+   "id": "use_high_uid",
+   "name": "uid below 10000",
+   "dirs": [
+    "use-high-uid"
+   ]
+  },
+  {
+   "id": "psp_high_uid",
+   "name": "PSP allows low uid",
+   "dirs": [
+    "use-high-uid"
+   ]
+  }
+ ]
+}

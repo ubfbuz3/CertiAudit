@@ -1,0 +1,24 @@
+{
+ "n_files": 4109,
+ "blind_file_verdicts": {
+  "VIOLATING": 2877,
+  "COMPLIANT": 0,
+  "INSUFFICIENT_EVIDENCE": 1232
+ },
+ "scoped_file_verdicts": {
+  "VIOLATING": 931,
+  "COMPLIANT": 147,
+  "INSUFFICIENT_EVIDENCE": 3031
+ },
+ "blind_recall_file_level_pct": 70.0,
+ "scoped_recall_file_level_pct": 22.7,
+ "blind_rule_verdicts": {
+  "VIOLATING": 55515,
+  "COMPLIANT": 54536,
+  "INSUFFICIENT_EVIDENCE": 354266
+ },
+ "attribution_in_policy_pct": 1.7,
+ "attribution_out_of_policy_pct": 98.3,
+ "blind_firing_decisions": 55515,
+ "elapsed_s": 16.8
+}

@@ -1,0 +1,32 @@
+{
+ "missing_certificate": 1.0,
+ "missing_rule_in_certificate": 1.0,
+ "added_unknown_rule": 1.0,
+ "duplicate_rule": 0.0,
+ "input_file_altered": 1.0,
+ "verdict_record_altered": 1.0,
+ "illegal_verdict_value": 1.0,
+ "consistent_wrong_verdict": 0.0,
+ "unused_registered_rule": 1.0,
+ "catalog_digest_inconsistency": 1.0,
+ "v3_sampling": {
+  "N": 400,
+  "m": 20,
+  "expected_detection": {
+   "0.01": 0.1879,
+   "0.05": 0.6505,
+   "0.1": 0.8779,
+   "0.25": 0.9973,
+   "0.5": 1.0,
+   "1.0": 1.0
+  },
+  "empirical_detection": {
+   "0.01": 0.24,
+   "0.05": 0.645,
+   "0.1": 0.905,
+   "0.25": 1.0,
+   "0.5": 1.0,
+   "1.0": 1.0
+  }
+ }
+}

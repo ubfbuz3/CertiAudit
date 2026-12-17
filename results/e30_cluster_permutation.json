@@ -1,0 +1,51 @@
+{
+ "B": 10000,
+ "unit": "policy directory",
+ "tests": {
+  "trivy": {
+   "b": 389,
+   "c": 105,
+   "n_dirs": 68,
+   "z_obs": 12.78,
+   "p_cluster_perm": 0.011498850114988501,
+   "note": null,
+   "p_holm": 0.011498850114988501
+  },
+  "checkov": {
+   "b": 641,
+   "c": 29,
+   "n_dirs": 94,
+   "z_obs": 23.64,
+   "p_cluster_perm": 9.999000099990002e-05,
+   "note": null,
+   "p_holm": 0.0004999500049995
+  },
+  "kubescape": {
+   "b": 331,
+   "c": 81,
+   "n_dirs": 89,
+   "z_obs": 12.32,
+   "p_cluster_perm": 9.999000099990002e-05,
+   "note": null,
+   "p_holm": 0.0004999500049995
+  },
+  "kube_score": {
+   "b": 931,
+   "c": 0,
+   "n_dirs": 102,
+   "z_obs": 30.51,
+   "p_cluster_perm": 9.999000099990002e-05,
+   "note": null,
+   "p_holm": 0.0004999500049995
+  },
+  "kube_linter": {
+   "b": 931,
+   "c": 0,
+   "n_dirs": 102,
+   "z_obs": 30.51,
+   "p_cluster_perm": 9.999000099990002e-05,
+   "note": null,
+   "p_holm": 0.0004999500049995
+  }
+ }
+}

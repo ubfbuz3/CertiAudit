@@ -1,0 +1,16 @@
+{
+ "n_corpus": 323,
+ "trivy": {
+  "flagged_files": 0,
+  "fpr_pct": 0.0
+ },
+ "kubescape": {
+  "flagged_files": 0,
+  "fpr_pct": 0.0
+ },
+ "checkov": {
+  "flagged_files": 113,
+  "fpr_pct": 34.98
+ },
+ "elapsed_s": 76.4
+}

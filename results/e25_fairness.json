@@ -1,0 +1,348 @@
+{
+ "n_full_pairs": 4109,
+ "n_envelope": 1155,
+ "e25a_per_category": {
+  "trivy": {
+   "per_category": {
+    "confidential": {
+     "detected": 97,
+     "pairs": 356,
+     "recall": 0.2725
+    },
+    "isolation": {
+     "detected": 254,
+     "pairs": 702,
+     "recall": 0.3618
+    },
+    "authorization": {
+     "detected": 924,
+     "pairs": 1796,
+     "recall": 0.5145
+    },
+    "operating": {
+     "detected": 50,
+     "pairs": 846,
+     "recall": 0.0591
+    },
+    "authentication": {
+     "detected": 51,
+     "pairs": 313,
+     "recall": 0.1629
+    },
+    "validation": {
+     "detected": 20,
+     "pairs": 82,
+     "recall": 0.2439
+    },
+    "logging": {
+     "detected": 0,
+     "pairs": 14,
+     "recall": 0.0
+    }
+   },
+   "micro_recall": 0.3397,
+   "macro_recall": 0.2307,
+   "categories_with_detection": 6,
+   "median_category_recall": 0.2439
+  },
+  "kube-linter": {
+   "per_category": {
+    "confidential": {
+     "detected": 14,
+     "pairs": 356,
+     "recall": 0.0393
+    },
+    "isolation": {
+     "detected": 35,
+     "pairs": 702,
+     "recall": 0.0499
+    },
+    "authorization": {
+     "detected": 91,
+     "pairs": 1796,
+     "recall": 0.0507
+    },
+    "operating": {
+     "detected": 142,
+     "pairs": 846,
+     "recall": 0.1678
+    },
+    "authentication": {
+     "detected": 0,
+     "pairs": 313,
+     "recall": 0.0
+    },
+    "validation": {
+     "detected": 16,
+     "pairs": 82,
+     "recall": 0.1951
+    },
+    "logging": {
+     "detected": 0,
+     "pairs": 14,
+     "recall": 0.0
+    }
+   },
+   "micro_recall": 0.0725,
+   "macro_recall": 0.0718,
+   "categories_with_detection": 5,
+   "median_category_recall": 0.0499
+  },
+  "checkov": {
+   "per_category": {
+    "confidential": {
+     "detected": 0,
+     "pairs": 356,
+     "recall": 0.0
+    },
+    "isolation": {
+     "detected": 111,
+     "pairs": 702,
+     "recall": 0.1581
+    },
+    "authorization": {
+     "detected": 294,
+     "pairs": 1796,
+     "recall": 0.1637
+    },
+    "operating": {
+     "detected": 25,
+     "pairs": 846,
+     "recall": 0.0296
+    },
+    "authentication": {
+     "detected": 0,
+     "pairs": 313,
+     "recall": 0.0
+    },
+    "validation": {
+     "detected": 0,
+     "pairs": 82,
+     "recall": 0.0
+    },
+    "logging": {
+     "detected": 0,
+     "pairs": 14,
+     "recall": 0.0
+    }
+   },
+   "micro_recall": 0.1046,
+   "macro_recall": 0.0502,
+   "categories_with_detection": 3,
+   "median_category_recall": 0.0
+  },
+  "kube-score": {
+   "per_category": {
+    "confidential": {
+     "detected": 0,
+     "pairs": 356,
+     "recall": 0.0
+    },
+    "isolation": {
+     "detected": 54,
+     "pairs": 702,
+     "recall": 0.0769
+    },
+    "authorization": {
+     "detected": 66,
+     "pairs": 1796,
+     "recall": 0.0367
+    },
+    "operating": {
+     "detected": 147,
+     "pairs": 846,
+     "recall": 0.1738
+    },
+    "authentication": {
+     "detected": 0,
+     "pairs": 313,
+     "recall": 0.0
+    },
+    "validation": {
+     "detected": 48,
+     "pairs": 82,
+     "recall": 0.5854
+    },
+    "logging": {
+     "detected": 0,
+     "pairs": 14,
+     "recall": 0.0
+    }
+   },
+   "micro_recall": 0.0767,
+   "macro_recall": 0.1247,
+   "categories_with_detection": 4,
+   "median_category_recall": 0.0367
+  },
+  "kubescape": {
+   "per_category": {
+    "confidential": {
+     "detected": 219,
+     "pairs": 356,
+     "recall": 0.6152
+    },
+    "isolation": {
+     "detected": 244,
+     "pairs": 702,
+     "recall": 0.3476
+    },
+    "authorization": {
+     "detected": 299,
+     "pairs": 1796,
+     "recall": 0.1665
+    },
+    "operating": {
+     "detected": 144,
+     "pairs": 846,
+     "recall": 0.1702
+    },
+    "authentication": {
+     "detected": 245,
+     "pairs": 313,
+     "recall": 0.7827
+    },
+    "validation": {
+     "detected": 35,
+     "pairs": 82,
+     "recall": 0.4268
+    },
+    "logging": {
+     "detected": 0,
+     "pairs": 14,
+     "recall": 0.0
+    }
+   },
+   "micro_recall": 0.2886,
+   "macro_recall": 0.3584,
+   "categories_with_detection": 6,
+   "median_category_recall": 0.3476
+  },
+  "oracle": {
+   "per_category": {
+    "confidential": {
+     "detected": 163,
+     "pairs": 356,
+     "recall": 0.4579
+    },
+    "isolation": {
+     "detected": 110,
+     "pairs": 702,
+     "recall": 0.1567
+    },
+    "authorization": {
+     "detected": 421,
+     "pairs": 1796,
+     "recall": 0.2344
+    },
+    "operating": {
+     "detected": 72,
+     "pairs": 846,
+     "recall": 0.0851
+    },
+    "authentication": {
+     "detected": 80,
+     "pairs": 313,
+     "recall": 0.2556
+    },
+    "validation": {
+     "detected": 76,
+     "pairs": 82,
+     "recall": 0.9268
+    },
+    "logging": {
+     "detected": 9,
+     "pairs": 14,
+     "recall": 0.6429
+    }
+   },
+   "micro_recall": 0.2266,
+   "macro_recall": 0.3942,
+   "categories_with_detection": 7,
+   "median_category_recall": 0.2556
+  }
+ },
+ "e25a_oracle_envelope_conditional": {
+  "confidential": {
+   "detected": 163,
+   "pairs": 270,
+   "recall": 0.6037
+  },
+  "isolation": {
+   "detected": 110,
+   "pairs": 124,
+   "recall": 0.8871
+  },
+  "authorization": {
+   "detected": 421,
+   "pairs": 484,
+   "recall": 0.8698
+  },
+  "operating": {
+   "detected": 72,
+   "pairs": 82,
+   "recall": 0.878
+  },
+  "authentication": {
+   "detected": 80,
+   "pairs": 103,
+   "recall": 0.7767
+  },
+  "validation": {
+   "detected": 76,
+   "pairs": 78,
+   "recall": 0.9744
+  },
+  "logging": {
+   "detected": 9,
+   "pairs": 14,
+   "recall": 0.6429
+  }
+ },
+ "e25a_oracle_envelope_macro": 0.8047,
+ "e25b_common_subset": {
+  "dirs_5tools": [
+   "immutable-container-filesystem"
+  ],
+  "dirs_all6": [
+   "immutable-container-filesystem"
+  ],
+  "pairs_all6": 14,
+  "tools": {
+   "trivy": {
+    "detected": 14,
+    "pairs": 14,
+    "recall": 1.0
+   },
+   "kube-linter": {
+    "detected": 14,
+    "pairs": 14,
+    "recall": 1.0
+   },
+   "checkov": {
+    "detected": 14,
+    "pairs": 14,
+    "recall": 1.0
+   },
+   "kube-score": {
+    "detected": 12,
+    "pairs": 14,
+    "recall": 0.8571
+   },
+   "kubescape": {
+    "detected": 14,
+    "pairs": 14,
+    "recall": 1.0
+   },
+   "oracle": {
+    "detected": 14,
+    "pairs": 14,
+    "recall": 1.0
+   }
+  },
+  "oracle_envelope_conditional": {
+   "detected": 14,
+   "pairs": 14,
+   "recall": 1.0
+  }
+ }
+}

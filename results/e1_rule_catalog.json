@@ -1,0 +1,51 @@
+{
+ "benchmark": {
+  "policy_dirs": 230,
+  "files": 4042
+ },
+ "canonical_rules": {
+  "total": 113,
+  "scopes": {
+   "static": 113
+  },
+  "mapped_dirs": 107,
+  "mapped_dir_fraction": 0.465
+ },
+ "rule_verdicts_total": 113,
+ "scanners": {
+  "trivy": {
+   "checks_seen": null,
+   "mapped_checks": 72,
+   "covered_dirs": 66,
+   "uncovered_dirs": 164,
+   "catalog_entries": 111
+  },
+  "kube-linter": {
+   "checks_seen": null,
+   "mapped_checks": 23,
+   "covered_dirs": 24,
+   "uncovered_dirs": 206,
+   "catalog_entries": 36
+  },
+  "checkov": {
+   "checks_seen": null,
+   "mapped_checks": 14,
+   "covered_dirs": 13,
+   "uncovered_dirs": 217,
+   "catalog_entries": 47
+  },
+  "kube-score": {
+   "checks_seen": null,
+   "mapped_checks": 20,
+   "covered_dirs": 25,
+   "uncovered_dirs": 205,
+   "catalog_entries": 37
+  },
+  "kubescape": {
+   "checks_seen": null,
+   "mapped_checks": 45,
+   "covered_dirs": 44,
+   "uncovered_dirs": 186
+  }
+ }
+}

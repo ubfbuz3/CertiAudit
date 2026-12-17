@@ -1,0 +1,6360 @@
+{
+ "mapping": {
+  "trivy": {
+   "KCV-0001": {
+    "ensure-that-the-api-server-anonymous-auth-argument-is-set-to-false": 0.8
+   },
+   "KCV-0005": {
+    "ensure-that-the-api-server-kubelet-client-certificate-and-kubelet-client-key-arguments-are-set-as-appropriate": 1.0
+   },
+   "KCV-0008": {
+    "ensure-that-the-api-server-authorization-mode-argument-includes-Node": 1.0
+   },
+   "KCV-0009": {
+    "ensure-that-the-api-server-authorization-mode-argument-includes-RBAC": 1.0
+   },
+   "KCV-0010": {
+    "ensure-that-the-admission-control-plugin-EventRateLimit-is-set": 1.0
+   },
+   "KCV-0012": {
+    "ensure-that-the-admission-control-plugin-AlwaysPullImages-is-set": 1.0
+   },
+   "KCV-0016": {
+    "ensure-that-the-admission-control-plugin-NodeRestriction-is-set": 1.0
+   },
+   "KCV-0018": {
+    "ensure-that-the-api-server-profiling-argument-is-set-to-false": 1.0
+   },
+   "KCV-0024": {
+    "ensure-that-the-api-server-service-account-lookup-argument-is-set-to-true": 0.75
+   },
+   "KCV-0026": {
+    "ensure-that-the-api-server-etcd-certfile-and-etcd-keyfile-arguments-are-set-as-appropriate": 0.833
+   },
+   "KCV-0027": {
+    "ensure-that-the-api-server-tls-cert-file-and-tls-private-key-file-arguments-are-set-as-appropriate": 1.0
+   },
+   "KCV-0035": {
+    "ensure-that-the-controller-manager-use-service-account-credentials-argument-is-set-to-true": 1.0
+   },
+   "KCV-0039": {
+    "ensure-that-the-controller-manager-bind-address-argument-is-set-to-127.0.0.1": 1.0
+   },
+   "KCV-0042": {
+    "etcd-tls-enabled": 1.0
+   },
+   "KCV-0043": {
+    "etcd-client-auth-cert": 1.0
+   },
+   "KCV-0045": {
+    "etcd-peer-tls-enabled": 1.0
+   },
+   "KSV-0001": {
+    "rule-allow-privilege-escalation": 1.0
+   },
+   "KSV-0003": {
+    "set-drop-any-capability": 1.0
+   },
+   "KSV-0004": {
+    "set-drop-any-capability": 1.0
+   },
+   "KSV-0005": {
+    "insecure-capabilities": 0.077
+   },
+   "KSV-0006": {
+    "containers-mounting-docker-socket": 0.25
+   },
+   "KSV-0007": {
+    "no-hostAliases": 1.0
+   },
+   "KSV-0008": {
+    "host-ipc-privileges": 1.0
+   },
+   "KSV-0009": {
+    "host-network-access": 1.0
+   },
+   "KSV-0010": {
+    "host-pid-privileges": 1.0
+   },
+   "KSV-0011": {
+    "resources-cpu-limits": 0.889
+   },
+   "KSV-0012": {
+    "non-root-containers": 0.8
+   },
+   "KSV-0013": {
+    "used-unspecific-image-tags": 0.889
+   },
+   "KSV-0014": {
+    "immutable-container-filesystem": 1.0
+   },
+   "KSV-0015": {
+    "resources-cpu-requests": 0.889
+   },
+   "KSV-0016": {
+    "resources-memory-requests": 0.889
+   },
+   "KSV-0018": {
+    "resources-memory-limits": 0.889
+   },
+   "KSV-0020": {
+    "use-high-uid": 1.0
+   },
+   "KSV-0021": {
+    "use-high-gid": 1.0
+   },
+   "KSV-0022": {
+    "insecure-capabilities": 1.0
+   },
+   "KSV-0023": {
+    "alert-any-hostpath": 1.0
+   },
+   "KSV-0024": {
+    "container-hostPort": 1.0,
+    "no-privilege-port-binding": 1.0
+   },
+   "KSV-0025": {
+    "set-seLinuxOptions": 0.857
+   },
+   "KSV-0026": {
+    "set-sysctls-params": 0.75
+   },
+   "KSV-0027": {
+    "set-procmount-default": 1.0
+   },
+   "KSV-0028": {
+    "no-non-ephemeral-volumes": 1.0
+   },
+   "KSV-0030": {
+    "set-seccomp-profile": 1.0,
+    "set-seccomp-profile-RuntimeDefault": 1.0
+   },
+   "KSV-0036": {
+    "serviceaccount-token-mount": 0.086,
+    "automount-service-account": 0.267
+   },
+   "KSV-0037": {
+    "protect_core_components_namespaces": 0.636
+   },
+   "KSV-0038": {
+    "Selector-usage-in-networkPolicy": 0.75
+   },
+   "KSV-0039": {
+    "use_limit_range": 1.0
+   },
+   "KSV-0040": {
+    "use_resource_quota": 1.0
+   },
+   "KSV-0041": {
+    "rule-can-list-get-secrets-v1": 0.306
+   },
+   "KSV-0042": {
+    "no-delete-pod-logs": 1.0
+   },
+   "KSV-0046": {
+    "workload-with-administrative-roles": 0.5
+   },
+   "KSV-0047": {
+    "rule-can-access-proxy-subresource": 0.467
+   },
+   "KSV-0048": {
+    "rule-can-create-pod": 0.945
+   },
+   "KSV-0049": {
+    "rule-can-update-configmap-v1": 0.619
+   },
+   "KSV-0050": {
+    "rule-can-escalate": 0.37
+   },
+   "KSV-0051": {
+    "rule-can-bind": 0.171
+   },
+   "KSV-0053": {
+    "exec-into-container-v1": 0.66
+   },
+   "KSV-0103": {
+    "no-hostprocess-containers": 1.0
+   },
+   "KSV-0104": {
+    "set-seccomp-profile": 1.0
+   },
+   "KSV-0105": {
+    "non-root-containers": 0.8
+   },
+   "KSV-0106": {
+    "insecure-capabilities": 1.0
+   },
+   "KSV-0109": {
+    "rule-credentials-configmap": 0.39
+   },
+   "KSV-01010": {
+    "rule-credentials-configmap": 0.909
+   },
+   "KSV-0110": {
+    "used-default-namespace": 0.348
+   },
+   "KSV-0113": {
+    "rule-can-list-get-secrets-v1": 0.306
+   },
+   "KSV-0114": {
+    "rule-can-modify-admission-webhooks": 0.792
+   },
+   "KSV-0117": {
+    "no-privilege-port-binding": 1.0
+   },
+   "KSV-0118": {
+    "no-default-security-context": 1.0
+   },
+   "KSV-0119": {
+    "drop-capability-netraw": 0.5
+   },
+   "KSV-0120": {
+    "insecure-capabilities": 0.077
+   },
+   "KSV-0121": {
+    "no-k8s-with-disallowed-volumes": 0.639
+   },
+   "KSV-0045": {
+    "rule-excessive-delete-rights-v1": 0.132
+   },
+   "KSV-0056": {
+    "no-manage-networking-resources": 1.0
+   }
+  },
+  "kube-linter": {
+   "no-read-only-root-fs": {
+    "immutable-container-filesystem": 1.0
+   },
+   "run-as-non-root": {
+    "non-root-containers": 0.8
+   },
+   "latest-tag": {
+    "used-unspecific-image-tags": 0.889
+   },
+   "non-existent-service-account": {
+    "non-existent-service-account": 1.0
+   },
+   "drop-net-raw-capability": {
+    "drop-capability-netraw": 0.5
+   },
+   "unset-cpu-requirements": {
+    "resources-cpu-requests": 0.889
+   },
+   "no-anti-affinity": {
+    "Ensure-multiple-replicas-run-on-different-nodes": 0.82,
+    "no-node-affinity": 0.214
+   },
+   "liveness-port": {
+    "liveness-port": 1.0
+   },
+   "startup-port": {
+    "startup-port": 1.0
+   },
+   "readiness-port": {
+    "readiness-port": 1.0
+   },
+   "privilege-escalation-container": {
+    "rule-allow-privilege-escalation": 0.5
+   },
+   "invalid-target-ports": {
+    "invalid-target-ports": 1.0
+   },
+   "unsafe-sysctls": {
+    "set-sysctls-params": 0.75
+   },
+   "dangling-service": {
+    "dangling-service": 1.0
+   },
+   "env-var-secret": {
+    "rule-credentials-in-env-var": 0.098
+   },
+   "docker-sock": {
+    "containers-mounting-docker-socket": 0.125
+   },
+   "host-ipc": {
+    "host-ipc-privileges": 1.0
+   },
+   "host-network": {
+    "host-network-access": 1.0
+   },
+   "host-pid": {
+    "host-pid-privileges": 1.0
+   },
+   "ssh-port": {
+    "rule-can-ssh-to-pod-v1": 0.2
+   },
+   "deprecated-service-account-field": {
+    "deprecated-service-account-field": 1.0
+   },
+   "duplicate-env-var": {
+    "duplicate-env-var": 1.0
+   },
+   "mismatching-selector": {
+    "mismatching-selector": 0.8
+   }
+  },
+  "checkov": {
+   "CKV_K8S_14": {
+    "immutable-container-filesystem": 1.0
+   },
+   "CKV_K8S_20": {
+    "rule-allow-privilege-escalation": 1.0
+   },
+   "CKV_K8S_22": {
+    "no-k8s-with-disallowed-volumes": 1.0
+   },
+   "CKV_K8S_23": {
+    "resources-cpu-requests": 0.889
+   },
+   "CKV_K8S_26": {
+    "use-high-gid": 1.0
+   },
+   "CKV_K8S_28": {
+    "use-high-uid": 1.0
+   },
+   "CKV_K8S_29": {
+    "host-network-access": 1.0
+   },
+   "CKV_K8S_30": {
+    "host-pid-privileges": 1.0
+   },
+   "CKV_K8S_31": {
+    "insecure-capabilities": 1.0
+   },
+   "CKV_K8S_35": {
+    "set-sysctls-params": 0.929
+   },
+   "CKV_K8S_37": {
+    "set-sysctls-params": 1.0
+   },
+   "CKV_K8S_38": {
+    "set-seccomp-profile": 1.0,
+    "set-seccomp-profile-RuntimeDefault": 1.0
+   },
+   "CKV_K8S_40": {
+    "set-sysctls-params": 1.0
+   },
+   "CKV_K8S_43": {
+    "configured-liveness-probe": 1.0
+   }
+  },
+  "kube-score": {
+   "container-security-context-readonlyrootfilesystem": {
+    "immutable-container-filesystem": 0.857
+   },
+   "container-security-context-user-group-id": {
+    "non-root-containers": 0.857,
+    "use-high-uid": 0.857,
+    "use-high-gid": 0.857
+   },
+   "container-ephemeral-storage-request-and-limit": {
+    "container-ephemeral-storage-request-and-limit": 0.429
+   },
+   "pod-networkpolicy": {
+    "ingress-and-egress-blocked": 0.514,
+    "ensure_network_policy_configured_in_labels": 0.643
+   },
+   "container-image-tag": {
+    "used-unspecific-image-tags": 0.667
+   },
+   "pod-probes-identical": {
+    "pod-probes-identical": 0.8
+   },
+   "deployment-strategy": {
+    "no-rolling-update-strategy": 0.333
+   },
+   "container-image-pull-policy": {
+    "image-pull-policy-is-not-set-to-always": 0.857
+   },
+   "container-resources": {
+    "resources-cpu-limits": 0.667,
+    "resources-memory-limits": 0.667
+   },
+   "container-resource-requests-equal-limits": {
+    "Ensure-container-cpu-and-memory-request-and-memory-limit-are-equal": 0.857
+   },
+   "service-targets-pod": {
+    "dangling-service": 1.0
+   },
+   "networkpolicy-targets-pod": {
+    "dangling-networkpolicy": 1.0
+   },
+   "container-cpu-requests-equal-limits": {
+    "Ensure-container-cpu-request-and-memory-limit-are-equal": 0.857,
+    "Ensure-container-cpu-and-memory-request-and-memory-limit-are-equal": 0.857
+   },
+   "container-memory-requests-equal-limits": {
+    "Ensure-container-memory-request-and-memory-limit-are-equal": 0.857,
+    "Ensure-container-cpu-and-memory-request-and-memory-limit-are-equal": 0.857
+   },
+   "pod-topology-spread-constraints": {
+    "pod-topology-spread-constraints": 0.857
+   },
+   "container-ports-check": {
+    "container-ports-check": 0.857
+   },
+   "label-values": {
+    "Ensure-workload-has-valid-label-values": 0.857
+   },
+   "pod-probes": {
+    "configured-liveness-probe": 0.235,
+    "configured-readiness-probe": 0.235
+   },
+   "environment-variable-key-duplication": {
+    "duplicate-env-var": 0.857
+   },
+   "container-ephemeral-storage-request-equals-limit": {
+    "Ensure-container-ephemeral-storage-request-and-memory-limit-are-equal": 0.857
+   }
+  },
+  "kubescape": {
+   "C-0004": {
+    "resources-memory-limits": 0.778,
+    "resources-memory-requests": 0.778
+   },
+   "C-0009": {
+    "resources-cpu-limits": 0.778,
+    "resources-memory-limits": 0.778
+   },
+   "C-0012": {
+    "rule-credentials-configmap": 0.299
+   },
+   "C-0013": {
+    "non-root-containers": 1.0
+   },
+   "C-0014": {
+    "rule-access-dashboard-wl-v1": 0.2
+   },
+   "C-0016": {
+    "rule-allow-privilege-escalation": 1.0
+   },
+   "C-0017": {
+    "immutable-container-filesystem": 1.0
+   },
+   "C-0018": {
+    "configured-readiness-probe": 0.824
+   },
+   "C-0030": {
+    "ingress-and-egress-blocked": 1.0
+   },
+   "C-0034": {
+    "automount-default-service-account": 0.778,
+    "automount-service-account": 0.933
+   },
+   "C-0038": {
+    "host-pid-privileges": 1.0,
+    "host-ipc-privileges": 1.0
+   },
+   "C-0041": {
+    "host-network-access": 1.0
+   },
+   "C-0044": {
+    "container-hostPort": 0.875,
+    "no-privilege-port-binding": 1.0
+   },
+   "C-0045": {
+    "alert-rw-hostpath": 1.0
+   },
+   "C-0046": {
+    "insecure-capabilities": 1.0
+   },
+   "C-0048": {
+    "alert-any-hostpath": 1.0,
+    "no-k8s-with-disallowed-volumes": 1.0
+   },
+   "C-0050": {
+    "resources-cpu-limits": 0.778,
+    "resources-cpu-requests": 0.778
+   },
+   "C-0056": {
+    "configured-liveness-probe": 0.824
+   },
+   "C-0062": {
+    "sudo-in-container-entrypoint": 1.0
+   },
+   "C-0074": {
+    "containers-mounting-docker-socket": 1.0
+   },
+   "C-0075": {
+    "image-pull-policy-is-not-set-to-always": 0.667
+   },
+   "C-0076": {
+    "label-usage-for-resources": 0.211
+   },
+   "C-0077": {
+    "k8s-common-labels-usage": 1.0
+   },
+   "C-0190": {
+    "serviceaccount-token-mount": 1.0,
+    "automount-service-account": 0.933
+   },
+   "C-0207": {
+    "rule-secrets-in-env-var": 1.0
+   },
+   "C-0210": {
+    "set-seccomp-profile": 1.0,
+    "set-seccomp-profile-RuntimeDefault": 1.0
+   },
+   "C-0211": {
+    "no-default-security-context": 1.0
+   },
+   "C-0253": {
+    "rule-identify-old-k8s-registry": 1.0
+   },
+   "C-0255": {
+    "workload-mounted-secrets": 1.0
+   },
+   "C-0258": {
+    "workload-mounted-configmap": 1.0
+   },
+   "C-0259": {
+    "rule-credentials-in-env-var": 0.881
+   },
+   "C-0261": {
+    "serviceaccount-token-mount": 1.0
+   },
+   "C-0262": {
+    "anonymous-access-enabled": 1.0
+   },
+   "C-0268": {
+    "resources-cpu-requests": 0.778
+   },
+   "C-0269": {
+    "resources-memory-requests": 0.778
+   },
+   "C-0270": {
+    "resources-cpu-limits": 0.778
+   },
+   "C-0271": {
+    "resources-memory-limits": 0.778
+   },
+   "C-0275": {
+    "host-pid-privileges": 1.0
+   },
+   "C-0276": {
+    "host-ipc-privileges": 1.0
+   },
+   "C-0293": {
+    "dangling-service": 1.0
+   },
+   "C-0294": {
+    "deprecated-service-account-field": 1.0
+   },
+   "C-0295": {
+    "duplicate-env-var": 1.0
+   },
+   "C-0298": {
+    "dangling-ingress": 0.429
+   },
+   "C-0299": {
+    "dangling-networkpolicy": 0.875
+   },
+   "C-0307": {
+    "non-existent-service-account": 1.0
+   }
+  }
+ },
+ "results": {
+  "trivy": {
+   "recall_pair": 0.3397,
+   "n_pairs": 4109,
+   "n_dirs_detected": 66,
+   "n_dirs_total": 230,
+   "per_dir": {
+    "automount-default-service-account": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "automount-service-account": {
+     "files": 30,
+     "detected_files": 8,
+     "recall_file": 0.267
+    },
+    "ensure-that-the-api-server-anonymous-auth-argument-is-set-to-false": {
+     "files": 5,
+     "detected_files": 4,
+     "recall_file": 0.8
+    },
+    "ensure-that-the-api-server-client-ca-file-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-etcd-cafile-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-kubelet-certificate-authority-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-secure-port-argument-is-not-set-to-0": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-service-account-key-file-argument-is-set-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-service-account-lookup-argument-is-set-to-true": {
+     "files": 4,
+     "detected_files": 3,
+     "recall_file": 0.75
+    },
+    "ensure-that-the-api-server-tls-cert-file-and-tls-private-key-file-arguments-are-set-as-appropriate": {
+     "files": 6,
+     "detected_files": 6,
+     "recall_file": 1.0
+    },
+    "ensure-that-the-api-server-token-auth-file-parameter-is-not-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-apiserver-basic-auth-file-argument-is-not-set": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-apiserver-insecure-bind-address-argument-is-not-set": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-apiserver-insecure-port-argument-is-set-to-0": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-bind-address-argument-is-set-to-127.0.0.1": {
+     "files": 4,
+     "detected_files": 4,
+     "recall_file": 1.0
+    },
+    "ensure-that-the-controller-manager-root-ca-file-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-RotateKubeletServerCertificate-argument-is-set-to-true": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-service-account-private-key-file-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-use-service-account-credentials-argument-is-set-to-true": {
+     "files": 4,
+     "detected_files": 4,
+     "recall_file": 1.0
+    },
+    "ensure-that-the-scheduler-bind-address-argument-is-set-to-127.0.0.1": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-auto-tls-disabled": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-client-auth-cert": {
+     "files": 4,
+     "detected_files": 4,
+     "recall_file": 1.0
+    },
+    "etcd-peer-auto-tls-disabled": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-peer-client-auth-cert": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-unique-ca": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "insecure-port-flag": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "namespace-without-service-account": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "serviceaccount-token-mount": {
+     "files": 210,
+     "detected_files": 18,
+     "recall_file": 0.086
+    },
+    "access-container-service-account-v1": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "allowing_users_rolebinding_add_other_users_rolebindings": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "anonymous-access-enabled": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "attaching_pod_view_logs_realtime": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "cluster-admin-role": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "default-service-account": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "drop-capability-netraw": {
+     "files": 14,
+     "detected_files": 7,
+     "recall_file": 0.5
+    },
+    "drop-caps-add-bind-svc-and-allowed-secure-capabilities": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-default-service-accounts-has-only-default-roles": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-AlwaysAdmit-is-not-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-NodeRestriction-is-set": {
+     "files": 4,
+     "detected_files": 4,
+     "recall_file": 1.0
+    },
+    "ensure-that-the-admission-control-plugin-PodSecurityPolicy-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-SecurityContextDeny-is-set-if-PodSecurityPolicy-is-not-used": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-ServiceAccount-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-authorization-mode-argument-includes-Node": {
+     "files": 4,
+     "detected_files": 4,
+     "recall_file": 1.0
+    },
+    "ensure-that-the-api-server-authorization-mode-argument-includes-RBAC": {
+     "files": 4,
+     "detected_files": 4,
+     "recall_file": 1.0
+    },
+    "ensure-that-the-api-server-authorization-mode-argument-is-not-set-to-AlwaysAllow": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "exec-into-container-v1": {
+     "files": 47,
+     "detected_files": 31,
+     "recall_file": 0.66
+    },
+    "hardening": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "immutable-container-filesystem": {
+     "files": 14,
+     "detected_files": 14,
+     "recall_file": 1.0
+    },
+    "insecure-capabilities": {
+     "files": 91,
+     "detected_files": 91,
+     "recall_file": 1.0
+    },
+    "no-default-security-context": {
+     "files": 8,
+     "detected_files": 8,
+     "recall_file": 1.0
+    },
+    "no-delete-pod-logs": {
+     "files": 6,
+     "detected_files": 6,
+     "recall_file": 1.0
+    },
+    "no-hostprocess-containers": {
+     "files": 14,
+     "detected_files": 14,
+     "recall_file": 1.0
+    },
+    "no-manage-networking-resources": {
+     "files": 70,
+     "detected_files": 70,
+     "recall_file": 1.0
+    },
+    "no-manage-rbac-resources": {
+     "files": 24,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-system-masters-group-bind": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "non-root-containers": {
+     "files": 35,
+     "detected_files": 35,
+     "recall_file": 1.0
+    },
+    "pod-security-admission-applied-1": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-security-admission-baseline-applied-1": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-security-admission-restricted-applied-1": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-allowed-capabilities": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-allowprivilegeescalation": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-hostipc": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-hostnetwork": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-hostpid": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-privileged-container": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-root-container": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-drop-capability-net-raw": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-required-drop-capabilities": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-set-seccompProfile": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rolebinding-should-not-allow-privilege-escalation-to-a-ServiceAccount-or-Node-on-other-roleBinding": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-access-dashboard-subject-v1": {
+     "files": 5,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-access-dashboard-wl-v1": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-allow-privilege-escalation": {
+     "files": 42,
+     "detected_files": 42,
+     "recall_file": 1.0
+    },
+    "rule-can-access-proxy-subresource": {
+     "files": 45,
+     "detected_files": 21,
+     "recall_file": 0.467
+    },
+    "rule-can-approve-cert-signing-request": {
+     "files": 18,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-bind": {
+     "files": 35,
+     "detected_files": 6,
+     "recall_file": 0.171
+    },
+    "rule-can-create-pod": {
+     "files": 145,
+     "detected_files": 137,
+     "recall_file": 0.945
+    },
+    "rule-can-create-pv": {
+     "files": 17,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-create-service-account-token": {
+     "files": 17,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-delete-k8s-events-v1": {
+     "files": 25,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-escalate": {
+     "files": 27,
+     "detected_files": 10,
+     "recall_file": 0.37
+    },
+    "rule-can-impersonate-users-groups-v1": {
+     "files": 59,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-list-get-secrets-v1": {
+     "files": 85,
+     "detected_files": 52,
+     "recall_file": 0.612
+    },
+    "rule-can-modify-admission-webhooks": {
+     "files": 77,
+     "detected_files": 61,
+     "recall_file": 0.792
+    },
+    "rule-can-portforward-v1": {
+     "files": 25,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-update-configmap-v1": {
+     "files": 63,
+     "detected_files": 39,
+     "recall_file": 0.619
+    },
+    "rule-excessive-delete-rights-v1": {
+     "files": 121,
+     "detected_files": 16,
+     "recall_file": 0.132
+    },
+    "rule-list-all-cluster-admins-v1": {
+     "files": 58,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-privilege-escalation": {
+     "files": 21,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-drop-any-capability": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "set-fsgroup-value": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-fsgroupchangepolicy-value": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-procmount-default": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "set-seccomp-profile": {
+     "files": 56,
+     "detected_files": 56,
+     "recall_file": 1.0
+    },
+    "set-seccomp-profile-RuntimeDefault": {
+     "files": 35,
+     "detected_files": 35,
+     "recall_file": 1.0
+    },
+    "set-seLinuxOptions": {
+     "files": 49,
+     "detected_files": 42,
+     "recall_file": 0.857
+    },
+    "set-supplementalgroups-values": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-sysctls-params": {
+     "files": 28,
+     "detected_files": 21,
+     "recall_file": 0.75
+    },
+    "sudo-in-container-entrypoint": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "system-authenticated-allowed-to-take-over-cluster": {
+     "files": 24,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use-high-gid": {
+     "files": 14,
+     "detected_files": 14,
+     "recall_file": 1.0
+    },
+    "use-high-uid": {
+     "files": 14,
+     "detected_files": 14,
+     "recall_file": 1.0
+    },
+    "workload-with-administrative-roles": {
+     "files": 112,
+     "detected_files": 56,
+     "recall_file": 0.5
+    },
+    "workload-with-cluster-takeover-roles": {
+     "files": 56,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "apiserver-opt-kubelet-https": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-encryption-provider-config-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-etcd-certfile-and-etcd-keyfile-arguments-are-set-as-appropriate": {
+     "files": 6,
+     "detected_files": 5,
+     "recall_file": 0.833
+    },
+    "ensure-that-the-api-server-kubelet-client-certificate-and-kubelet-client-key-arguments-are-set-as-appropriate": {
+     "files": 6,
+     "detected_files": 6,
+     "recall_file": 1.0
+    },
+    "ensure-that-the-API-Server-only-makes-use-of-Strong-Cryptographic-Ciphers": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-profiling-argument-is-set-to-false": {
+     "files": 4,
+     "detected_files": 4,
+     "recall_file": 1.0
+    },
+    "ensure-that-the-controller-manager-profiling-argument-is-set-to-false": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-scheduler-profiling-argument-is-set-to-false": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-peer-tls-enabled": {
+     "files": 6,
+     "detected_files": 6,
+     "recall_file": 1.0
+    },
+    "etcd-tls-enabled": {
+     "files": 6,
+     "detected_files": 6,
+     "recall_file": 1.0
+    },
+    "ingress-no-tls": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Insecure-HTTP": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-credentials-configmap": {
+     "files": 77,
+     "detected_files": 70,
+     "recall_file": 0.909
+    },
+    "rule-credentials-in-env-var": {
+     "files": 143,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-secrets-in-env-var": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-mounted-configmap": {
+     "files": 28,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-mounted-pvc": {
+     "files": 28,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-mounted-secrets": {
+     "files": 28,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "alert-any-hostpath": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "alert-rw-hostpath": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "container-hostPort": {
+     "files": 8,
+     "detected_files": 8,
+     "recall_file": 1.0
+    },
+    "containers-mounting-docker-socket": {
+     "files": 56,
+     "detected_files": 14,
+     "recall_file": 0.25
+    },
+    "ensure-that-the-api-server-DenyServiceExternalIPs-is-not-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-DenyServiceExternalIPs-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure_network_policy_configured_in_labels": {
+     "files": 56,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "exposed-sensitive-interfaces-v1": {
+     "files": 84,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "exposure-to-internet": {
+     "files": 88,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "host-ipc-privileges": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "host-network-access": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "host-pid-privileges": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "ingress-and-egress-blocked": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "internal-networking": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "list-all-namespaces": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-hostAliases": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "no-k8s-with-disallowed-volumes": {
+     "files": 97,
+     "detected_files": 62,
+     "recall_file": 0.639
+    },
+    "no-non-ephemeral-volumes": {
+     "files": 98,
+     "detected_files": 98,
+     "recall_file": 1.0
+    },
+    "no-privilege-port-binding": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "no_svc_with_extip": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "protect_core_components_namespaces": {
+     "files": 22,
+     "detected_files": 14,
+     "recall_file": 0.636
+    },
+    "rule-can-ssh-to-pod-v1": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "used-default-namespace": {
+     "files": 46,
+     "detected_files": 16,
+     "recall_file": 0.348
+    },
+    "ensure-that-the-api-server-audit-log-maxage-argument-is-set-to-30-or-as-appropriate": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-maxbackup-argument-is-set-to-10-or-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-maxsize-argument-is-set-to-100-or-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-path-argument-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "k8s-audit-logs-enabled-native-cis": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "configured-liveness-probe": {
+     "files": 17,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "configured-readiness-probe": {
+     "files": 17,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "container-ephemeral-storage-request-and-limit": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "container-ports-check": {
+     "files": 21,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-horizontalpodautoscaler": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-ingress": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-networkpolicy": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-networkpolicypeer-podselector": {
+     "files": 16,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-service": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "deployment-targeted-by-hpa-does-not-have-replicas-configured": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "deprecated-service-account-field": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dnsconfig-options": {
+     "files": 21,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "duplicate-env-var": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-container-cpu-and-memory-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-container-cpu-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-container-ephemeral-storage-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-container-memory-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-CronJob-has-a-configured-deadline": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-CronJob-scheduler-is-valid": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-Deployment-has-more-than-one-replica-configured": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-deployment-like-resource-is-using-a-valid-restart-policy": {
+     "files": 16,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-each-container-fully-utilizes-CPU-with-no-limitations": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-each-container-has-a-configured-pre-stop-hook": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-each-container-probe-has-an-initial-delay-configured": {
+     "files": 27,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-HPA-has-maximum-replicas-configured": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-HPA-has-minimum-replicas-configured": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-multiple-replicas-run-on-different-nodes": {
+     "files": 50,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-failureThreshold": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-frequency": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-successthreshold": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-timeout": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-valid-configured-name": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-EventRateLimit-is-set": {
+     "files": 4,
+     "detected_files": 4,
+     "recall_file": 1.0
+    },
+    "ensure-that-the-admission-control-plugin-NamespaceLifecycle-is-set": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-request-timeout-argument-is-set-as-appropriate": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-terminated-pod-gc-threshold-argument-is-set-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-workload-has-valid-label-values": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "has-poddisruptionbudget": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "horizontalpodautoscaler-replicas": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ingress-targets-service": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "invalid-target-ports": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "k8s-common-labels-usage": {
+     "files": 34,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "label-usage-for-resources": {
+     "files": 38,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "liveness-port": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "minimum-three-replicas": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "mismatching-selector": {
+     "files": 5,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "naked-pods": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-node-affinity": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-rolling-update-strategy": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "non-existent-service-account": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pdb-max-unavailable": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pdb-min-available": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pdb-unhealthy-pod-eviction-policy": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-probes-identical": {
+     "files": 15,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-topology-spread-constraints": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "poddisruptionbudget-has-policy": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Prevent-Ingress-from-forwarding-all-traffic-to-a-single-container": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Prevent-pods-from-becoming-unschedulable": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "readiness-port": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "required-annotation-email": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "resources-cpu-limits": {
+     "files": 9,
+     "detected_files": 8,
+     "recall_file": 0.889
+    },
+    "resources-cpu-requests": {
+     "files": 9,
+     "detected_files": 8,
+     "recall_file": 0.889
+    },
+    "resources-memory-limits": {
+     "files": 9,
+     "detected_files": 8,
+     "recall_file": 0.889
+    },
+    "resources-memory-requests": {
+     "files": 9,
+     "detected_files": 8,
+     "recall_file": 0.889
+    },
+    "Selector-usage-in-networkPolicy": {
+     "files": 4,
+     "detected_files": 3,
+     "recall_file": 0.75
+    },
+    "set-VolumeClaimAccessMode-ReadWriteOnce": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-VolumeClaimRequestsStorage": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "startup-port": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "statefulset-has-servicename": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use_limit_range": {
+     "files": 6,
+     "detected_files": 6,
+     "recall_file": 1.0
+    },
+    "use_resource_quota": {
+     "files": 5,
+     "detected_files": 5,
+     "recall_file": 1.0
+    },
+    "ensure-that-the-admission-control-plugin-AlwaysPullImages-is-set": {
+     "files": 4,
+     "detected_files": 4,
+     "recall_file": 1.0
+    },
+    "evaluate-k8s-deprecated-removed-apis": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "image-pull-policy-is-not-set-to-always": {
+     "files": 42,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "list-all-mutating-webhooks": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "list-all-validating-webhooks": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-deny-cronjobs": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-identify-old-k8s-registry": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use-image-digest": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "used-unspecific-image-tags": {
+     "files": 18,
+     "detected_files": 16,
+     "recall_file": 0.889
+    }
+   }
+  },
+  "kube-linter": {
+   "recall_pair": 0.0725,
+   "n_pairs": 4109,
+   "n_dirs_detected": 24,
+   "n_dirs_total": 230,
+   "per_dir": {
+    "automount-default-service-account": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "automount-service-account": {
+     "files": 30,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-anonymous-auth-argument-is-set-to-false": {
+     "files": 5,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-client-ca-file-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-etcd-cafile-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-kubelet-certificate-authority-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-secure-port-argument-is-not-set-to-0": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-service-account-key-file-argument-is-set-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-service-account-lookup-argument-is-set-to-true": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-tls-cert-file-and-tls-private-key-file-arguments-are-set-as-appropriate": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-token-auth-file-parameter-is-not-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-apiserver-basic-auth-file-argument-is-not-set": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-apiserver-insecure-bind-address-argument-is-not-set": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-apiserver-insecure-port-argument-is-set-to-0": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-bind-address-argument-is-set-to-127.0.0.1": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-root-ca-file-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-RotateKubeletServerCertificate-argument-is-set-to-true": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-service-account-private-key-file-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-use-service-account-credentials-argument-is-set-to-true": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-scheduler-bind-address-argument-is-set-to-127.0.0.1": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-auto-tls-disabled": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-client-auth-cert": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-peer-auto-tls-disabled": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-peer-client-auth-cert": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-unique-ca": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "insecure-port-flag": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "namespace-without-service-account": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "serviceaccount-token-mount": {
+     "files": 210,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "access-container-service-account-v1": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "allowing_users_rolebinding_add_other_users_rolebindings": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "anonymous-access-enabled": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "attaching_pod_view_logs_realtime": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "cluster-admin-role": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "default-service-account": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "drop-capability-netraw": {
+     "files": 14,
+     "detected_files": 7,
+     "recall_file": 0.5
+    },
+    "drop-caps-add-bind-svc-and-allowed-secure-capabilities": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-default-service-accounts-has-only-default-roles": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-AlwaysAdmit-is-not-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-NodeRestriction-is-set": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-PodSecurityPolicy-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-SecurityContextDeny-is-set-if-PodSecurityPolicy-is-not-used": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-ServiceAccount-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-authorization-mode-argument-includes-Node": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-authorization-mode-argument-includes-RBAC": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-authorization-mode-argument-is-not-set-to-AlwaysAllow": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "exec-into-container-v1": {
+     "files": 47,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "hardening": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "immutable-container-filesystem": {
+     "files": 14,
+     "detected_files": 14,
+     "recall_file": 1.0
+    },
+    "insecure-capabilities": {
+     "files": 91,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-default-security-context": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-delete-pod-logs": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-hostprocess-containers": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-manage-networking-resources": {
+     "files": 70,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-manage-rbac-resources": {
+     "files": 24,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-system-masters-group-bind": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "non-root-containers": {
+     "files": 35,
+     "detected_files": 28,
+     "recall_file": 0.8
+    },
+    "pod-security-admission-applied-1": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-security-admission-baseline-applied-1": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-security-admission-restricted-applied-1": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-allowed-capabilities": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-allowprivilegeescalation": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-hostipc": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-hostnetwork": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-hostpid": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-privileged-container": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-root-container": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-drop-capability-net-raw": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-required-drop-capabilities": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-set-seccompProfile": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rolebinding-should-not-allow-privilege-escalation-to-a-ServiceAccount-or-Node-on-other-roleBinding": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-access-dashboard-subject-v1": {
+     "files": 5,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-access-dashboard-wl-v1": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-allow-privilege-escalation": {
+     "files": 42,
+     "detected_files": 21,
+     "recall_file": 0.5
+    },
+    "rule-can-access-proxy-subresource": {
+     "files": 45,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-approve-cert-signing-request": {
+     "files": 18,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-bind": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-create-pod": {
+     "files": 145,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-create-pv": {
+     "files": 17,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-create-service-account-token": {
+     "files": 17,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-delete-k8s-events-v1": {
+     "files": 25,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-escalate": {
+     "files": 27,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-impersonate-users-groups-v1": {
+     "files": 59,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-list-get-secrets-v1": {
+     "files": 85,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-modify-admission-webhooks": {
+     "files": 77,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-portforward-v1": {
+     "files": 25,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-update-configmap-v1": {
+     "files": 63,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-excessive-delete-rights-v1": {
+     "files": 121,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-list-all-cluster-admins-v1": {
+     "files": 58,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-privilege-escalation": {
+     "files": 21,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-drop-any-capability": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-fsgroup-value": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-fsgroupchangepolicy-value": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-procmount-default": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-seccomp-profile": {
+     "files": 56,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-seccomp-profile-RuntimeDefault": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-seLinuxOptions": {
+     "files": 49,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-supplementalgroups-values": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-sysctls-params": {
+     "files": 28,
+     "detected_files": 21,
+     "recall_file": 0.75
+    },
+    "sudo-in-container-entrypoint": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "system-authenticated-allowed-to-take-over-cluster": {
+     "files": 24,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use-high-gid": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use-high-uid": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-with-administrative-roles": {
+     "files": 112,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-with-cluster-takeover-roles": {
+     "files": 56,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "apiserver-opt-kubelet-https": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-encryption-provider-config-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-etcd-certfile-and-etcd-keyfile-arguments-are-set-as-appropriate": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-kubelet-client-certificate-and-kubelet-client-key-arguments-are-set-as-appropriate": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-API-Server-only-makes-use-of-Strong-Cryptographic-Ciphers": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-profiling-argument-is-set-to-false": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-profiling-argument-is-set-to-false": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-scheduler-profiling-argument-is-set-to-false": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-peer-tls-enabled": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-tls-enabled": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ingress-no-tls": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Insecure-HTTP": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-credentials-configmap": {
+     "files": 77,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-credentials-in-env-var": {
+     "files": 143,
+     "detected_files": 14,
+     "recall_file": 0.098
+    },
+    "rule-secrets-in-env-var": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-mounted-configmap": {
+     "files": 28,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-mounted-pvc": {
+     "files": 28,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-mounted-secrets": {
+     "files": 28,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "alert-any-hostpath": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "alert-rw-hostpath": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "container-hostPort": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "containers-mounting-docker-socket": {
+     "files": 56,
+     "detected_files": 7,
+     "recall_file": 0.125
+    },
+    "ensure-that-the-api-server-DenyServiceExternalIPs-is-not-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-DenyServiceExternalIPs-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure_network_policy_configured_in_labels": {
+     "files": 56,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "exposed-sensitive-interfaces-v1": {
+     "files": 84,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "exposure-to-internet": {
+     "files": 88,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "host-ipc-privileges": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "host-network-access": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "host-pid-privileges": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "ingress-and-egress-blocked": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "internal-networking": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "list-all-namespaces": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-hostAliases": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-k8s-with-disallowed-volumes": {
+     "files": 97,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-non-ephemeral-volumes": {
+     "files": 98,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-privilege-port-binding": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no_svc_with_extip": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "protect_core_components_namespaces": {
+     "files": 22,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-ssh-to-pod-v1": {
+     "files": 35,
+     "detected_files": 7,
+     "recall_file": 0.2
+    },
+    "used-default-namespace": {
+     "files": 46,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-maxage-argument-is-set-to-30-or-as-appropriate": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-maxbackup-argument-is-set-to-10-or-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-maxsize-argument-is-set-to-100-or-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-path-argument-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "k8s-audit-logs-enabled-native-cis": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "configured-liveness-probe": {
+     "files": 17,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "configured-readiness-probe": {
+     "files": 17,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "container-ephemeral-storage-request-and-limit": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "container-ports-check": {
+     "files": 21,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-horizontalpodautoscaler": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-ingress": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-networkpolicy": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-networkpolicypeer-podselector": {
+     "files": 16,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-service": {
+     "files": 8,
+     "detected_files": 8,
+     "recall_file": 1.0
+    },
+    "deployment-targeted-by-hpa-does-not-have-replicas-configured": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "deprecated-service-account-field": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "dnsconfig-options": {
+     "files": 21,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "duplicate-env-var": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "Ensure-container-cpu-and-memory-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-container-cpu-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-container-ephemeral-storage-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-container-memory-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-CronJob-has-a-configured-deadline": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-CronJob-scheduler-is-valid": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-Deployment-has-more-than-one-replica-configured": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-deployment-like-resource-is-using-a-valid-restart-policy": {
+     "files": 16,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-each-container-fully-utilizes-CPU-with-no-limitations": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-each-container-has-a-configured-pre-stop-hook": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-each-container-probe-has-an-initial-delay-configured": {
+     "files": 27,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-HPA-has-maximum-replicas-configured": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-HPA-has-minimum-replicas-configured": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-multiple-replicas-run-on-different-nodes": {
+     "files": 50,
+     "detected_files": 41,
+     "recall_file": 0.82
+    },
+    "Ensure-resource-has-a-configured-failureThreshold": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-frequency": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-successthreshold": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-timeout": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-valid-configured-name": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-EventRateLimit-is-set": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-NamespaceLifecycle-is-set": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-request-timeout-argument-is-set-as-appropriate": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-terminated-pod-gc-threshold-argument-is-set-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-workload-has-valid-label-values": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "has-poddisruptionbudget": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "horizontalpodautoscaler-replicas": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ingress-targets-service": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "invalid-target-ports": {
+     "files": 8,
+     "detected_files": 8,
+     "recall_file": 1.0
+    },
+    "k8s-common-labels-usage": {
+     "files": 34,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "label-usage-for-resources": {
+     "files": 38,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "liveness-port": {
+     "files": 14,
+     "detected_files": 14,
+     "recall_file": 1.0
+    },
+    "minimum-three-replicas": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "mismatching-selector": {
+     "files": 5,
+     "detected_files": 4,
+     "recall_file": 0.8
+    },
+    "naked-pods": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-node-affinity": {
+     "files": 14,
+     "detected_files": 3,
+     "recall_file": 0.214
+    },
+    "no-rolling-update-strategy": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "non-existent-service-account": {
+     "files": 14,
+     "detected_files": 14,
+     "recall_file": 1.0
+    },
+    "pdb-max-unavailable": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pdb-min-available": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pdb-unhealthy-pod-eviction-policy": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-probes-identical": {
+     "files": 15,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-topology-spread-constraints": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "poddisruptionbudget-has-policy": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Prevent-Ingress-from-forwarding-all-traffic-to-a-single-container": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Prevent-pods-from-becoming-unschedulable": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "readiness-port": {
+     "files": 14,
+     "detected_files": 14,
+     "recall_file": 1.0
+    },
+    "required-annotation-email": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "resources-cpu-limits": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "resources-cpu-requests": {
+     "files": 9,
+     "detected_files": 8,
+     "recall_file": 0.889
+    },
+    "resources-memory-limits": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "resources-memory-requests": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Selector-usage-in-networkPolicy": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-VolumeClaimAccessMode-ReadWriteOnce": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-VolumeClaimRequestsStorage": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "startup-port": {
+     "files": 14,
+     "detected_files": 14,
+     "recall_file": 1.0
+    },
+    "statefulset-has-servicename": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use_limit_range": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use_resource_quota": {
+     "files": 5,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-AlwaysPullImages-is-set": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "evaluate-k8s-deprecated-removed-apis": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "image-pull-policy-is-not-set-to-always": {
+     "files": 42,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "list-all-mutating-webhooks": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "list-all-validating-webhooks": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-deny-cronjobs": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-identify-old-k8s-registry": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use-image-digest": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "used-unspecific-image-tags": {
+     "files": 18,
+     "detected_files": 16,
+     "recall_file": 0.889
+    }
+   }
+  },
+  "checkov": {
+   "recall_pair": 0.1046,
+   "n_pairs": 4109,
+   "n_dirs_detected": 13,
+   "n_dirs_total": 230,
+   "per_dir": {
+    "automount-default-service-account": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "automount-service-account": {
+     "files": 30,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-anonymous-auth-argument-is-set-to-false": {
+     "files": 5,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-client-ca-file-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-etcd-cafile-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-kubelet-certificate-authority-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-secure-port-argument-is-not-set-to-0": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-service-account-key-file-argument-is-set-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-service-account-lookup-argument-is-set-to-true": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-tls-cert-file-and-tls-private-key-file-arguments-are-set-as-appropriate": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-token-auth-file-parameter-is-not-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-apiserver-basic-auth-file-argument-is-not-set": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-apiserver-insecure-bind-address-argument-is-not-set": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-apiserver-insecure-port-argument-is-set-to-0": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-bind-address-argument-is-set-to-127.0.0.1": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-root-ca-file-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-RotateKubeletServerCertificate-argument-is-set-to-true": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-service-account-private-key-file-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-use-service-account-credentials-argument-is-set-to-true": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-scheduler-bind-address-argument-is-set-to-127.0.0.1": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-auto-tls-disabled": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-client-auth-cert": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-peer-auto-tls-disabled": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-peer-client-auth-cert": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-unique-ca": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "insecure-port-flag": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "namespace-without-service-account": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "serviceaccount-token-mount": {
+     "files": 210,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "access-container-service-account-v1": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "allowing_users_rolebinding_add_other_users_rolebindings": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "anonymous-access-enabled": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "attaching_pod_view_logs_realtime": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "cluster-admin-role": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "default-service-account": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "drop-capability-netraw": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "drop-caps-add-bind-svc-and-allowed-secure-capabilities": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-default-service-accounts-has-only-default-roles": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-AlwaysAdmit-is-not-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-NodeRestriction-is-set": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-PodSecurityPolicy-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-SecurityContextDeny-is-set-if-PodSecurityPolicy-is-not-used": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-ServiceAccount-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-authorization-mode-argument-includes-Node": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-authorization-mode-argument-includes-RBAC": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-authorization-mode-argument-is-not-set-to-AlwaysAllow": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "exec-into-container-v1": {
+     "files": 47,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "hardening": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "immutable-container-filesystem": {
+     "files": 14,
+     "detected_files": 14,
+     "recall_file": 1.0
+    },
+    "insecure-capabilities": {
+     "files": 91,
+     "detected_files": 91,
+     "recall_file": 1.0
+    },
+    "no-default-security-context": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-delete-pod-logs": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-hostprocess-containers": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-manage-networking-resources": {
+     "files": 70,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-manage-rbac-resources": {
+     "files": 24,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-system-masters-group-bind": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "non-root-containers": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-security-admission-applied-1": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-security-admission-baseline-applied-1": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-security-admission-restricted-applied-1": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-allowed-capabilities": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-allowprivilegeescalation": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-hostipc": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-hostnetwork": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-hostpid": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-privileged-container": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-root-container": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-drop-capability-net-raw": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-required-drop-capabilities": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-set-seccompProfile": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rolebinding-should-not-allow-privilege-escalation-to-a-ServiceAccount-or-Node-on-other-roleBinding": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-access-dashboard-subject-v1": {
+     "files": 5,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-access-dashboard-wl-v1": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-allow-privilege-escalation": {
+     "files": 42,
+     "detected_files": 42,
+     "recall_file": 1.0
+    },
+    "rule-can-access-proxy-subresource": {
+     "files": 45,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-approve-cert-signing-request": {
+     "files": 18,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-bind": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-create-pod": {
+     "files": 145,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-create-pv": {
+     "files": 17,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-create-service-account-token": {
+     "files": 17,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-delete-k8s-events-v1": {
+     "files": 25,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-escalate": {
+     "files": 27,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-impersonate-users-groups-v1": {
+     "files": 59,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-list-get-secrets-v1": {
+     "files": 85,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-modify-admission-webhooks": {
+     "files": 77,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-portforward-v1": {
+     "files": 25,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-update-configmap-v1": {
+     "files": 63,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-excessive-delete-rights-v1": {
+     "files": 121,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-list-all-cluster-admins-v1": {
+     "files": 58,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-privilege-escalation": {
+     "files": 21,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-drop-any-capability": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-fsgroup-value": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-fsgroupchangepolicy-value": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-procmount-default": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-seccomp-profile": {
+     "files": 56,
+     "detected_files": 56,
+     "recall_file": 1.0
+    },
+    "set-seccomp-profile-RuntimeDefault": {
+     "files": 35,
+     "detected_files": 35,
+     "recall_file": 1.0
+    },
+    "set-seLinuxOptions": {
+     "files": 49,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-supplementalgroups-values": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-sysctls-params": {
+     "files": 28,
+     "detected_files": 28,
+     "recall_file": 1.0
+    },
+    "sudo-in-container-entrypoint": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "system-authenticated-allowed-to-take-over-cluster": {
+     "files": 24,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use-high-gid": {
+     "files": 14,
+     "detected_files": 14,
+     "recall_file": 1.0
+    },
+    "use-high-uid": {
+     "files": 14,
+     "detected_files": 14,
+     "recall_file": 1.0
+    },
+    "workload-with-administrative-roles": {
+     "files": 112,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-with-cluster-takeover-roles": {
+     "files": 56,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "apiserver-opt-kubelet-https": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-encryption-provider-config-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-etcd-certfile-and-etcd-keyfile-arguments-are-set-as-appropriate": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-kubelet-client-certificate-and-kubelet-client-key-arguments-are-set-as-appropriate": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-API-Server-only-makes-use-of-Strong-Cryptographic-Ciphers": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-profiling-argument-is-set-to-false": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-profiling-argument-is-set-to-false": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-scheduler-profiling-argument-is-set-to-false": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-peer-tls-enabled": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-tls-enabled": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ingress-no-tls": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Insecure-HTTP": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-credentials-configmap": {
+     "files": 77,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-credentials-in-env-var": {
+     "files": 143,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-secrets-in-env-var": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-mounted-configmap": {
+     "files": 28,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-mounted-pvc": {
+     "files": 28,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-mounted-secrets": {
+     "files": 28,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "alert-any-hostpath": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "alert-rw-hostpath": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "container-hostPort": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "containers-mounting-docker-socket": {
+     "files": 56,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-DenyServiceExternalIPs-is-not-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-DenyServiceExternalIPs-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure_network_policy_configured_in_labels": {
+     "files": 56,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "exposed-sensitive-interfaces-v1": {
+     "files": 84,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "exposure-to-internet": {
+     "files": 88,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "host-ipc-privileges": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "host-network-access": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "host-pid-privileges": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "ingress-and-egress-blocked": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "internal-networking": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "list-all-namespaces": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-hostAliases": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-k8s-with-disallowed-volumes": {
+     "files": 97,
+     "detected_files": 97,
+     "recall_file": 1.0
+    },
+    "no-non-ephemeral-volumes": {
+     "files": 98,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-privilege-port-binding": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no_svc_with_extip": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "protect_core_components_namespaces": {
+     "files": 22,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-ssh-to-pod-v1": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "used-default-namespace": {
+     "files": 46,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-maxage-argument-is-set-to-30-or-as-appropriate": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-maxbackup-argument-is-set-to-10-or-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-maxsize-argument-is-set-to-100-or-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-path-argument-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "k8s-audit-logs-enabled-native-cis": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "configured-liveness-probe": {
+     "files": 17,
+     "detected_files": 17,
+     "recall_file": 1.0
+    },
+    "configured-readiness-probe": {
+     "files": 17,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "container-ephemeral-storage-request-and-limit": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "container-ports-check": {
+     "files": 21,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-horizontalpodautoscaler": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-ingress": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-networkpolicy": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-networkpolicypeer-podselector": {
+     "files": 16,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-service": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "deployment-targeted-by-hpa-does-not-have-replicas-configured": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "deprecated-service-account-field": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dnsconfig-options": {
+     "files": 21,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "duplicate-env-var": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-container-cpu-and-memory-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-container-cpu-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-container-ephemeral-storage-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-container-memory-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-CronJob-has-a-configured-deadline": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-CronJob-scheduler-is-valid": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-Deployment-has-more-than-one-replica-configured": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-deployment-like-resource-is-using-a-valid-restart-policy": {
+     "files": 16,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-each-container-fully-utilizes-CPU-with-no-limitations": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-each-container-has-a-configured-pre-stop-hook": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-each-container-probe-has-an-initial-delay-configured": {
+     "files": 27,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-HPA-has-maximum-replicas-configured": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-HPA-has-minimum-replicas-configured": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-multiple-replicas-run-on-different-nodes": {
+     "files": 50,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-failureThreshold": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-frequency": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-successthreshold": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-timeout": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-valid-configured-name": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-EventRateLimit-is-set": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-NamespaceLifecycle-is-set": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-request-timeout-argument-is-set-as-appropriate": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-terminated-pod-gc-threshold-argument-is-set-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-workload-has-valid-label-values": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "has-poddisruptionbudget": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "horizontalpodautoscaler-replicas": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ingress-targets-service": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "invalid-target-ports": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "k8s-common-labels-usage": {
+     "files": 34,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "label-usage-for-resources": {
+     "files": 38,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "liveness-port": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "minimum-three-replicas": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "mismatching-selector": {
+     "files": 5,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "naked-pods": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-node-affinity": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-rolling-update-strategy": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "non-existent-service-account": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pdb-max-unavailable": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pdb-min-available": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pdb-unhealthy-pod-eviction-policy": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-probes-identical": {
+     "files": 15,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-topology-spread-constraints": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "poddisruptionbudget-has-policy": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Prevent-Ingress-from-forwarding-all-traffic-to-a-single-container": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Prevent-pods-from-becoming-unschedulable": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "readiness-port": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "required-annotation-email": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "resources-cpu-limits": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "resources-cpu-requests": {
+     "files": 9,
+     "detected_files": 8,
+     "recall_file": 0.889
+    },
+    "resources-memory-limits": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "resources-memory-requests": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Selector-usage-in-networkPolicy": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-VolumeClaimAccessMode-ReadWriteOnce": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-VolumeClaimRequestsStorage": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "startup-port": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "statefulset-has-servicename": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use_limit_range": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use_resource_quota": {
+     "files": 5,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-AlwaysPullImages-is-set": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "evaluate-k8s-deprecated-removed-apis": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "image-pull-policy-is-not-set-to-always": {
+     "files": 42,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "list-all-mutating-webhooks": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "list-all-validating-webhooks": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-deny-cronjobs": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-identify-old-k8s-registry": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use-image-digest": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "used-unspecific-image-tags": {
+     "files": 18,
+     "detected_files": 0,
+     "recall_file": 0.0
+    }
+   }
+  },
+  "kube-score": {
+   "recall_pair": 0.0767,
+   "n_pairs": 4109,
+   "n_dirs_detected": 25,
+   "n_dirs_total": 230,
+   "per_dir": {
+    "automount-default-service-account": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "automount-service-account": {
+     "files": 30,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-anonymous-auth-argument-is-set-to-false": {
+     "files": 5,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-client-ca-file-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-etcd-cafile-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-kubelet-certificate-authority-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-secure-port-argument-is-not-set-to-0": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-service-account-key-file-argument-is-set-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-service-account-lookup-argument-is-set-to-true": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-tls-cert-file-and-tls-private-key-file-arguments-are-set-as-appropriate": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-token-auth-file-parameter-is-not-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-apiserver-basic-auth-file-argument-is-not-set": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-apiserver-insecure-bind-address-argument-is-not-set": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-apiserver-insecure-port-argument-is-set-to-0": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-bind-address-argument-is-set-to-127.0.0.1": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-root-ca-file-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-RotateKubeletServerCertificate-argument-is-set-to-true": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-service-account-private-key-file-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-use-service-account-credentials-argument-is-set-to-true": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-scheduler-bind-address-argument-is-set-to-127.0.0.1": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-auto-tls-disabled": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-client-auth-cert": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-peer-auto-tls-disabled": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-peer-client-auth-cert": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-unique-ca": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "insecure-port-flag": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "namespace-without-service-account": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "serviceaccount-token-mount": {
+     "files": 210,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "access-container-service-account-v1": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "allowing_users_rolebinding_add_other_users_rolebindings": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "anonymous-access-enabled": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "attaching_pod_view_logs_realtime": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "cluster-admin-role": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "default-service-account": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "drop-capability-netraw": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "drop-caps-add-bind-svc-and-allowed-secure-capabilities": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-default-service-accounts-has-only-default-roles": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-AlwaysAdmit-is-not-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-NodeRestriction-is-set": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-PodSecurityPolicy-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-SecurityContextDeny-is-set-if-PodSecurityPolicy-is-not-used": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-ServiceAccount-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-authorization-mode-argument-includes-Node": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-authorization-mode-argument-includes-RBAC": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-authorization-mode-argument-is-not-set-to-AlwaysAllow": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "exec-into-container-v1": {
+     "files": 47,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "hardening": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "immutable-container-filesystem": {
+     "files": 14,
+     "detected_files": 12,
+     "recall_file": 0.857
+    },
+    "insecure-capabilities": {
+     "files": 91,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-default-security-context": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-delete-pod-logs": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-hostprocess-containers": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-manage-networking-resources": {
+     "files": 70,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-manage-rbac-resources": {
+     "files": 24,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-system-masters-group-bind": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "non-root-containers": {
+     "files": 35,
+     "detected_files": 30,
+     "recall_file": 0.857
+    },
+    "pod-security-admission-applied-1": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-security-admission-baseline-applied-1": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-security-admission-restricted-applied-1": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-allowed-capabilities": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-allowprivilegeescalation": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-hostipc": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-hostnetwork": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-hostpid": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-privileged-container": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-root-container": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-drop-capability-net-raw": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-required-drop-capabilities": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-set-seccompProfile": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rolebinding-should-not-allow-privilege-escalation-to-a-ServiceAccount-or-Node-on-other-roleBinding": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-access-dashboard-subject-v1": {
+     "files": 5,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-access-dashboard-wl-v1": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-allow-privilege-escalation": {
+     "files": 42,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-access-proxy-subresource": {
+     "files": 45,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-approve-cert-signing-request": {
+     "files": 18,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-bind": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-create-pod": {
+     "files": 145,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-create-pv": {
+     "files": 17,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-create-service-account-token": {
+     "files": 17,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-delete-k8s-events-v1": {
+     "files": 25,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-escalate": {
+     "files": 27,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-impersonate-users-groups-v1": {
+     "files": 59,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-list-get-secrets-v1": {
+     "files": 85,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-modify-admission-webhooks": {
+     "files": 77,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-portforward-v1": {
+     "files": 25,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-update-configmap-v1": {
+     "files": 63,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-excessive-delete-rights-v1": {
+     "files": 121,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-list-all-cluster-admins-v1": {
+     "files": 58,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-privilege-escalation": {
+     "files": 21,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-drop-any-capability": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-fsgroup-value": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-fsgroupchangepolicy-value": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-procmount-default": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-seccomp-profile": {
+     "files": 56,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-seccomp-profile-RuntimeDefault": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-seLinuxOptions": {
+     "files": 49,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-supplementalgroups-values": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-sysctls-params": {
+     "files": 28,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "sudo-in-container-entrypoint": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "system-authenticated-allowed-to-take-over-cluster": {
+     "files": 24,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use-high-gid": {
+     "files": 14,
+     "detected_files": 12,
+     "recall_file": 0.857
+    },
+    "use-high-uid": {
+     "files": 14,
+     "detected_files": 12,
+     "recall_file": 0.857
+    },
+    "workload-with-administrative-roles": {
+     "files": 112,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-with-cluster-takeover-roles": {
+     "files": 56,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "apiserver-opt-kubelet-https": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-encryption-provider-config-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-etcd-certfile-and-etcd-keyfile-arguments-are-set-as-appropriate": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-kubelet-client-certificate-and-kubelet-client-key-arguments-are-set-as-appropriate": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-API-Server-only-makes-use-of-Strong-Cryptographic-Ciphers": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-profiling-argument-is-set-to-false": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-profiling-argument-is-set-to-false": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-scheduler-profiling-argument-is-set-to-false": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-peer-tls-enabled": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-tls-enabled": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ingress-no-tls": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Insecure-HTTP": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-credentials-configmap": {
+     "files": 77,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-credentials-in-env-var": {
+     "files": 143,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-secrets-in-env-var": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-mounted-configmap": {
+     "files": 28,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-mounted-pvc": {
+     "files": 28,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-mounted-secrets": {
+     "files": 28,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "alert-any-hostpath": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "alert-rw-hostpath": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "container-hostPort": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "containers-mounting-docker-socket": {
+     "files": 56,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-DenyServiceExternalIPs-is-not-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-DenyServiceExternalIPs-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure_network_policy_configured_in_labels": {
+     "files": 56,
+     "detected_files": 36,
+     "recall_file": 0.643
+    },
+    "exposed-sensitive-interfaces-v1": {
+     "files": 84,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "exposure-to-internet": {
+     "files": 88,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "host-ipc-privileges": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "host-network-access": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "host-pid-privileges": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ingress-and-egress-blocked": {
+     "files": 35,
+     "detected_files": 18,
+     "recall_file": 0.514
+    },
+    "internal-networking": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "list-all-namespaces": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-hostAliases": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-k8s-with-disallowed-volumes": {
+     "files": 97,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-non-ephemeral-volumes": {
+     "files": 98,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-privilege-port-binding": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no_svc_with_extip": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "protect_core_components_namespaces": {
+     "files": 22,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-ssh-to-pod-v1": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "used-default-namespace": {
+     "files": 46,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-maxage-argument-is-set-to-30-or-as-appropriate": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-maxbackup-argument-is-set-to-10-or-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-maxsize-argument-is-set-to-100-or-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-path-argument-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "k8s-audit-logs-enabled-native-cis": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "configured-liveness-probe": {
+     "files": 17,
+     "detected_files": 4,
+     "recall_file": 0.235
+    },
+    "configured-readiness-probe": {
+     "files": 17,
+     "detected_files": 4,
+     "recall_file": 0.235
+    },
+    "container-ephemeral-storage-request-and-limit": {
+     "files": 14,
+     "detected_files": 6,
+     "recall_file": 0.429
+    },
+    "container-ports-check": {
+     "files": 21,
+     "detected_files": 18,
+     "recall_file": 0.857
+    },
+    "dangling-horizontalpodautoscaler": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-ingress": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-networkpolicy": {
+     "files": 8,
+     "detected_files": 8,
+     "recall_file": 1.0
+    },
+    "dangling-networkpolicypeer-podselector": {
+     "files": 16,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-service": {
+     "files": 8,
+     "detected_files": 8,
+     "recall_file": 1.0
+    },
+    "deployment-targeted-by-hpa-does-not-have-replicas-configured": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "deprecated-service-account-field": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dnsconfig-options": {
+     "files": 21,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "duplicate-env-var": {
+     "files": 7,
+     "detected_files": 6,
+     "recall_file": 0.857
+    },
+    "Ensure-container-cpu-and-memory-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 6,
+     "recall_file": 0.857
+    },
+    "Ensure-container-cpu-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 6,
+     "recall_file": 0.857
+    },
+    "Ensure-container-ephemeral-storage-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 6,
+     "recall_file": 0.857
+    },
+    "Ensure-container-memory-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 6,
+     "recall_file": 0.857
+    },
+    "Ensure-CronJob-has-a-configured-deadline": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-CronJob-scheduler-is-valid": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-Deployment-has-more-than-one-replica-configured": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-deployment-like-resource-is-using-a-valid-restart-policy": {
+     "files": 16,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-each-container-fully-utilizes-CPU-with-no-limitations": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-each-container-has-a-configured-pre-stop-hook": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-each-container-probe-has-an-initial-delay-configured": {
+     "files": 27,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-HPA-has-maximum-replicas-configured": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-HPA-has-minimum-replicas-configured": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-multiple-replicas-run-on-different-nodes": {
+     "files": 50,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-failureThreshold": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-frequency": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-successthreshold": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-timeout": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-valid-configured-name": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-EventRateLimit-is-set": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-NamespaceLifecycle-is-set": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-request-timeout-argument-is-set-as-appropriate": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-terminated-pod-gc-threshold-argument-is-set-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-workload-has-valid-label-values": {
+     "files": 14,
+     "detected_files": 12,
+     "recall_file": 0.857
+    },
+    "has-poddisruptionbudget": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "horizontalpodautoscaler-replicas": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ingress-targets-service": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "invalid-target-ports": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "k8s-common-labels-usage": {
+     "files": 34,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "label-usage-for-resources": {
+     "files": 38,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "liveness-port": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "minimum-three-replicas": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "mismatching-selector": {
+     "files": 5,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "naked-pods": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-node-affinity": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-rolling-update-strategy": {
+     "files": 9,
+     "detected_files": 3,
+     "recall_file": 0.333
+    },
+    "non-existent-service-account": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pdb-max-unavailable": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pdb-min-available": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pdb-unhealthy-pod-eviction-policy": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-probes-identical": {
+     "files": 15,
+     "detected_files": 12,
+     "recall_file": 0.8
+    },
+    "pod-topology-spread-constraints": {
+     "files": 35,
+     "detected_files": 30,
+     "recall_file": 0.857
+    },
+    "poddisruptionbudget-has-policy": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Prevent-Ingress-from-forwarding-all-traffic-to-a-single-container": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Prevent-pods-from-becoming-unschedulable": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "readiness-port": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "required-annotation-email": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "resources-cpu-limits": {
+     "files": 9,
+     "detected_files": 6,
+     "recall_file": 0.667
+    },
+    "resources-cpu-requests": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "resources-memory-limits": {
+     "files": 9,
+     "detected_files": 6,
+     "recall_file": 0.667
+    },
+    "resources-memory-requests": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Selector-usage-in-networkPolicy": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-VolumeClaimAccessMode-ReadWriteOnce": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-VolumeClaimRequestsStorage": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "startup-port": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "statefulset-has-servicename": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use_limit_range": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use_resource_quota": {
+     "files": 5,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-AlwaysPullImages-is-set": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "evaluate-k8s-deprecated-removed-apis": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "image-pull-policy-is-not-set-to-always": {
+     "files": 42,
+     "detected_files": 36,
+     "recall_file": 0.857
+    },
+    "list-all-mutating-webhooks": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "list-all-validating-webhooks": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-deny-cronjobs": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-identify-old-k8s-registry": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use-image-digest": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "used-unspecific-image-tags": {
+     "files": 18,
+     "detected_files": 12,
+     "recall_file": 0.667
+    }
+   }
+  },
+  "kubescape": {
+   "recall_pair": 0.2886,
+   "n_pairs": 4109,
+   "n_dirs_detected": 44,
+   "n_dirs_total": 230,
+   "per_dir": {
+    "automount-default-service-account": {
+     "files": 9,
+     "detected_files": 7,
+     "recall_file": 0.778
+    },
+    "automount-service-account": {
+     "files": 30,
+     "detected_files": 28,
+     "recall_file": 0.933
+    },
+    "ensure-that-the-api-server-anonymous-auth-argument-is-set-to-false": {
+     "files": 5,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-client-ca-file-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-etcd-cafile-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-kubelet-certificate-authority-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-secure-port-argument-is-not-set-to-0": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-service-account-key-file-argument-is-set-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-service-account-lookup-argument-is-set-to-true": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-tls-cert-file-and-tls-private-key-file-arguments-are-set-as-appropriate": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-token-auth-file-parameter-is-not-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-apiserver-basic-auth-file-argument-is-not-set": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-apiserver-insecure-bind-address-argument-is-not-set": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-apiserver-insecure-port-argument-is-set-to-0": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-bind-address-argument-is-set-to-127.0.0.1": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-root-ca-file-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-RotateKubeletServerCertificate-argument-is-set-to-true": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-service-account-private-key-file-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-use-service-account-credentials-argument-is-set-to-true": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-scheduler-bind-address-argument-is-set-to-127.0.0.1": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-auto-tls-disabled": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-client-auth-cert": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-peer-auto-tls-disabled": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-peer-client-auth-cert": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-unique-ca": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "insecure-port-flag": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "namespace-without-service-account": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "serviceaccount-token-mount": {
+     "files": 210,
+     "detected_files": 210,
+     "recall_file": 1.0
+    },
+    "access-container-service-account-v1": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "allowing_users_rolebinding_add_other_users_rolebindings": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "anonymous-access-enabled": {
+     "files": 4,
+     "detected_files": 4,
+     "recall_file": 1.0
+    },
+    "attaching_pod_view_logs_realtime": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "cluster-admin-role": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "default-service-account": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "drop-capability-netraw": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "drop-caps-add-bind-svc-and-allowed-secure-capabilities": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-default-service-accounts-has-only-default-roles": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-AlwaysAdmit-is-not-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-NodeRestriction-is-set": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-PodSecurityPolicy-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-SecurityContextDeny-is-set-if-PodSecurityPolicy-is-not-used": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-ServiceAccount-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-authorization-mode-argument-includes-Node": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-authorization-mode-argument-includes-RBAC": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-authorization-mode-argument-is-not-set-to-AlwaysAllow": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "exec-into-container-v1": {
+     "files": 47,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "hardening": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "immutable-container-filesystem": {
+     "files": 14,
+     "detected_files": 14,
+     "recall_file": 1.0
+    },
+    "insecure-capabilities": {
+     "files": 91,
+     "detected_files": 91,
+     "recall_file": 1.0
+    },
+    "no-default-security-context": {
+     "files": 8,
+     "detected_files": 8,
+     "recall_file": 1.0
+    },
+    "no-delete-pod-logs": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-hostprocess-containers": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-manage-networking-resources": {
+     "files": 70,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-manage-rbac-resources": {
+     "files": 24,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-system-masters-group-bind": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "non-root-containers": {
+     "files": 35,
+     "detected_files": 35,
+     "recall_file": 1.0
+    },
+    "pod-security-admission-applied-1": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-security-admission-baseline-applied-1": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-security-admission-restricted-applied-1": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-allowed-capabilities": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-allowprivilegeescalation": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-hostipc": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-hostnetwork": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-hostpid": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-privileged-container": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-deny-root-container": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-drop-capability-net-raw": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-required-drop-capabilities": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "psp-set-seccompProfile": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rolebinding-should-not-allow-privilege-escalation-to-a-ServiceAccount-or-Node-on-other-roleBinding": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-access-dashboard-subject-v1": {
+     "files": 5,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-access-dashboard-wl-v1": {
+     "files": 35,
+     "detected_files": 7,
+     "recall_file": 0.2
+    },
+    "rule-allow-privilege-escalation": {
+     "files": 42,
+     "detected_files": 42,
+     "recall_file": 1.0
+    },
+    "rule-can-access-proxy-subresource": {
+     "files": 45,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-approve-cert-signing-request": {
+     "files": 18,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-bind": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-create-pod": {
+     "files": 145,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-create-pv": {
+     "files": 17,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-create-service-account-token": {
+     "files": 17,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-delete-k8s-events-v1": {
+     "files": 25,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-escalate": {
+     "files": 27,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-impersonate-users-groups-v1": {
+     "files": 59,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-list-get-secrets-v1": {
+     "files": 85,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-modify-admission-webhooks": {
+     "files": 77,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-portforward-v1": {
+     "files": 25,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-update-configmap-v1": {
+     "files": 63,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-excessive-delete-rights-v1": {
+     "files": 121,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-list-all-cluster-admins-v1": {
+     "files": 58,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-privilege-escalation": {
+     "files": 21,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-drop-any-capability": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-fsgroup-value": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-fsgroupchangepolicy-value": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-procmount-default": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-seccomp-profile": {
+     "files": 56,
+     "detected_files": 56,
+     "recall_file": 1.0
+    },
+    "set-seccomp-profile-RuntimeDefault": {
+     "files": 35,
+     "detected_files": 35,
+     "recall_file": 1.0
+    },
+    "set-seLinuxOptions": {
+     "files": 49,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-supplementalgroups-values": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-sysctls-params": {
+     "files": 28,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "sudo-in-container-entrypoint": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "system-authenticated-allowed-to-take-over-cluster": {
+     "files": 24,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use-high-gid": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use-high-uid": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-with-administrative-roles": {
+     "files": 112,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-with-cluster-takeover-roles": {
+     "files": 56,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "apiserver-opt-kubelet-https": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-encryption-provider-config-argument-is-set-as-appropriate": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-etcd-certfile-and-etcd-keyfile-arguments-are-set-as-appropriate": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-kubelet-client-certificate-and-kubelet-client-key-arguments-are-set-as-appropriate": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-API-Server-only-makes-use-of-Strong-Cryptographic-Ciphers": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-profiling-argument-is-set-to-false": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-profiling-argument-is-set-to-false": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-scheduler-profiling-argument-is-set-to-false": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-peer-tls-enabled": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "etcd-tls-enabled": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ingress-no-tls": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Insecure-HTTP": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-credentials-configmap": {
+     "files": 77,
+     "detected_files": 23,
+     "recall_file": 0.299
+    },
+    "rule-credentials-in-env-var": {
+     "files": 143,
+     "detected_files": 126,
+     "recall_file": 0.881
+    },
+    "rule-secrets-in-env-var": {
+     "files": 14,
+     "detected_files": 14,
+     "recall_file": 1.0
+    },
+    "workload-mounted-configmap": {
+     "files": 28,
+     "detected_files": 28,
+     "recall_file": 1.0
+    },
+    "workload-mounted-pvc": {
+     "files": 28,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "workload-mounted-secrets": {
+     "files": 28,
+     "detected_files": 28,
+     "recall_file": 1.0
+    },
+    "alert-any-hostpath": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "alert-rw-hostpath": {
+     "files": 14,
+     "detected_files": 14,
+     "recall_file": 1.0
+    },
+    "container-hostPort": {
+     "files": 8,
+     "detected_files": 7,
+     "recall_file": 0.875
+    },
+    "containers-mounting-docker-socket": {
+     "files": 56,
+     "detected_files": 56,
+     "recall_file": 1.0
+    },
+    "ensure-that-the-api-server-DenyServiceExternalIPs-is-not-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-DenyServiceExternalIPs-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure_network_policy_configured_in_labels": {
+     "files": 56,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "exposed-sensitive-interfaces-v1": {
+     "files": 84,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "exposure-to-internet": {
+     "files": 88,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "host-ipc-privileges": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "host-network-access": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "host-pid-privileges": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "ingress-and-egress-blocked": {
+     "files": 35,
+     "detected_files": 35,
+     "recall_file": 1.0
+    },
+    "internal-networking": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "list-all-namespaces": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-hostAliases": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-k8s-with-disallowed-volumes": {
+     "files": 97,
+     "detected_files": 97,
+     "recall_file": 1.0
+    },
+    "no-non-ephemeral-volumes": {
+     "files": 98,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-privilege-port-binding": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "no_svc_with_extip": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "protect_core_components_namespaces": {
+     "files": 22,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-can-ssh-to-pod-v1": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "used-default-namespace": {
+     "files": 46,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-maxage-argument-is-set-to-30-or-as-appropriate": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-maxbackup-argument-is-set-to-10-or-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-maxsize-argument-is-set-to-100-or-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-audit-log-path-argument-is-set": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "k8s-audit-logs-enabled-native-cis": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "configured-liveness-probe": {
+     "files": 17,
+     "detected_files": 14,
+     "recall_file": 0.824
+    },
+    "configured-readiness-probe": {
+     "files": 17,
+     "detected_files": 14,
+     "recall_file": 0.824
+    },
+    "container-ephemeral-storage-request-and-limit": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "container-ports-check": {
+     "files": 21,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-horizontalpodautoscaler": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-ingress": {
+     "files": 7,
+     "detected_files": 3,
+     "recall_file": 0.429
+    },
+    "dangling-networkpolicy": {
+     "files": 8,
+     "detected_files": 7,
+     "recall_file": 0.875
+    },
+    "dangling-networkpolicypeer-podselector": {
+     "files": 16,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "dangling-service": {
+     "files": 8,
+     "detected_files": 8,
+     "recall_file": 1.0
+    },
+    "deployment-targeted-by-hpa-does-not-have-replicas-configured": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "deprecated-service-account-field": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "dnsconfig-options": {
+     "files": 21,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "duplicate-env-var": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "Ensure-container-cpu-and-memory-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-container-cpu-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-container-ephemeral-storage-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-container-memory-request-and-memory-limit-are-equal": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-CronJob-has-a-configured-deadline": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-CronJob-scheduler-is-valid": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-Deployment-has-more-than-one-replica-configured": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-deployment-like-resource-is-using-a-valid-restart-policy": {
+     "files": 16,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-each-container-fully-utilizes-CPU-with-no-limitations": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-each-container-has-a-configured-pre-stop-hook": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-each-container-probe-has-an-initial-delay-configured": {
+     "files": 27,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-HPA-has-maximum-replicas-configured": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-HPA-has-minimum-replicas-configured": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-multiple-replicas-run-on-different-nodes": {
+     "files": 50,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-failureThreshold": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-frequency": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-successthreshold": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-configured-timeout": {
+     "files": 54,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-resource-has-a-valid-configured-name": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-EventRateLimit-is-set": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-NamespaceLifecycle-is-set": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-api-server-request-timeout-argument-is-set-as-appropriate": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-controller-manager-terminated-pod-gc-threshold-argument-is-set-as-appropriate": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Ensure-workload-has-valid-label-values": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "has-poddisruptionbudget": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "horizontalpodautoscaler-replicas": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ingress-targets-service": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "invalid-target-ports": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "k8s-common-labels-usage": {
+     "files": 34,
+     "detected_files": 34,
+     "recall_file": 1.0
+    },
+    "label-usage-for-resources": {
+     "files": 38,
+     "detected_files": 8,
+     "recall_file": 0.211
+    },
+    "liveness-port": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "minimum-three-replicas": {
+     "files": 8,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "mismatching-selector": {
+     "files": 5,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "naked-pods": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-node-affinity": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "no-rolling-update-strategy": {
+     "files": 9,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "non-existent-service-account": {
+     "files": 14,
+     "detected_files": 14,
+     "recall_file": 1.0
+    },
+    "pdb-max-unavailable": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pdb-min-available": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pdb-unhealthy-pod-eviction-policy": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-probes-identical": {
+     "files": 15,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "pod-topology-spread-constraints": {
+     "files": 35,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "poddisruptionbudget-has-policy": {
+     "files": 3,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Prevent-Ingress-from-forwarding-all-traffic-to-a-single-container": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "Prevent-pods-from-becoming-unschedulable": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "readiness-port": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "required-annotation-email": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "resources-cpu-limits": {
+     "files": 9,
+     "detected_files": 7,
+     "recall_file": 0.778
+    },
+    "resources-cpu-requests": {
+     "files": 9,
+     "detected_files": 7,
+     "recall_file": 0.778
+    },
+    "resources-memory-limits": {
+     "files": 9,
+     "detected_files": 7,
+     "recall_file": 0.778
+    },
+    "resources-memory-requests": {
+     "files": 9,
+     "detected_files": 7,
+     "recall_file": 0.778
+    },
+    "Selector-usage-in-networkPolicy": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-VolumeClaimAccessMode-ReadWriteOnce": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "set-VolumeClaimRequestsStorage": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "startup-port": {
+     "files": 14,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "statefulset-has-servicename": {
+     "files": 2,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use_limit_range": {
+     "files": 6,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "use_resource_quota": {
+     "files": 5,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "ensure-that-the-admission-control-plugin-AlwaysPullImages-is-set": {
+     "files": 4,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "evaluate-k8s-deprecated-removed-apis": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "image-pull-policy-is-not-set-to-always": {
+     "files": 42,
+     "detected_files": 28,
+     "recall_file": 0.667
+    },
+    "list-all-mutating-webhooks": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "list-all-validating-webhooks": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-deny-cronjobs": {
+     "files": 1,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "rule-identify-old-k8s-registry": {
+     "files": 7,
+     "detected_files": 7,
+     "recall_file": 1.0
+    },
+    "use-image-digest": {
+     "files": 7,
+     "detected_files": 0,
+     "recall_file": 0.0
+    },
+    "used-unspecific-image-tags": {
+     "files": 18,
+     "detected_files": 0,
+     "recall_file": 0.0
+    }
+   }
+  }
+ },
+ "divergence": {
+  "pairs": 4109,
+  "any": 2375,
+  "unanimous_pos": 12,
+  "divergent": 2363
+ },
+ "oracle_pair": {
+  "INSUFFICIENT_EVIDENCE": 77,
+  "VIOLATING": 931,
+  "COMPLIANT": 147
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "violating_pairs": 941,
+ "auditable_dirs": 107,
+ "total_dirs": 230,
+ "uncovered_files": 2887,
+ "sampling": {
+  "10": {
+   "checked_pairs": 127,
+   "missed_violations": 842,
+   "false_assurance_rate_pct": 89.48,
+   "certificate_catch_rate_pct": 100.0
+  },
+  "30": {
+   "checked_pairs": 371,
+   "missed_violations": 666,
+   "false_assurance_rate_pct": 70.78,
+   "certificate_catch_rate_pct": 100.0
+  },
+  "50": {
+   "checked_pairs": 635,
+   "missed_violations": 488,
+   "false_assurance_rate_pct": 51.86,
+   "certificate_catch_rate_pct": 100.0
+  },
+  "100": {
+   "checked_pairs": 1307,
+   "missed_violations": 0,
+   "false_assurance_rate_pct": 0.0,
+   "certificate_catch_rate_pct": 100.0
+  }
+ },
+ "scanner_zero_coverage": {
+  "trivy": {
+   "dirs_zero_coverage": 164,
+   "dirs_total": 230
+  },
+  "kube-linter": {
+   "dirs_zero_coverage": 206,
+   "dirs_total": 230
+  },
+  "checkov": {
+   "dirs_zero_coverage": 217,
+   "dirs_total": 230
+  },
+  "kube-score": {
+   "dirs_zero_coverage": 205,
+   "dirs_total": 230
+  },
+  "kubescape": {
+   "dirs_zero_coverage": 186,
+   "dirs_total": 230
+  }
+ }
+}

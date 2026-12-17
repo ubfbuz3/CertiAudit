@@ -1,0 +1,73 @@
+{
+ "n_files": 1895,
+ "n_objects": 2631,
+ "n_repos": 7,
+ "per_repo": {
+  "nginxinc": 1089,
+  "kubernetes": 236,
+  "rook": 158,
+  "jaegertracing": 157,
+  "fluxcd": 140,
+  "prometheus-operator": 105,
+  "grafana": 10
+ },
+ "elapsed_harvest_s": 22.7,
+ "benchmark_content_overlap": 0,
+ "A_content_driven": {
+  "n_rules": 113,
+  "n_rule_verdicts": 214135,
+  "rule_verdicts": {
+   "INSUFFICIENT_EVIDENCE": 203343,
+   "VIOLATING": 5605,
+   "COMPLIANT": 5187
+  },
+  "file_outcome": {
+   "VIOLATING": 318,
+   "INSUFFICIENT_EVIDENCE": 1507,
+   "PARTIAL": 70
+  },
+  "top_firing_rules": {
+   "fsgroupchangepolicy": 284,
+   "supplemental_groups": 284,
+   "sysctls": 284,
+   "sa_token_pod": 283,
+   "fsgroup": 281,
+   "selinux": 266,
+   "img_digest": 263,
+   "img_pull_policy": 260,
+   "ro_rootfs": 252,
+   "seccomp": 252,
+   "no_default_sa": 250,
+   "no_liveness": 248
+  }
+ },
+ "B_analyst_scoped": {
+  "n_rules": 16,
+  "n_rule_verdicts": 30320,
+  "rule_verdicts": {
+   "INSUFFICIENT_EVIDENCE": 26114,
+   "COMPLIANT": 3472,
+   "VIOLATING": 734
+  },
+  "file_outcome": {
+   "INSUFFICIENT_EVIDENCE": 1542,
+   "PARTIAL": 81,
+   "VIOLATING": 272
+  },
+  "top_firing_rules": {
+   "img_digest": 263,
+   "img_pull_policy": 260,
+   "img_unspec": 90,
+   "priv_port": 36,
+   "cred_env": 19,
+   "privileged": 12,
+   "host_port": 11,
+   "hostpath": 9,
+   "hostpath_rw": 9,
+   "host_network": 8,
+   "cred_configmap": 6,
+   "host_pid": 5
+  }
+ },
+ "elapsed_s": 48.3
+}

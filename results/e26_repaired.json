@@ -1,0 +1,222 @@
+{
+ "original": {
+  "pair": {
+   "pairs": 1155,
+   "violating_pairs": 931,
+   "recall": 0.8061,
+   "pair_verdict_class": {
+    "INSUFFICIENT_EVIDENCE": 157,
+    "VIOLATING": 931,
+    "COMPLIANT": 209
+   }
+  },
+  "fpr_dev": {
+   "files": 323,
+   "fp_files": 10,
+   "fpr_pct": 3.1,
+   "fp_list": [
+    "controlplane\\apiserver-a.yaml",
+    "controlplane\\apiserver-b.yaml",
+    "..\\negative_set_heldout\\apiserver\\api-0.yaml",
+    "..\\negative_set_heldout\\apiserver\\api-1.yaml",
+    "..\\negative_set_heldout\\apiserver\\api-2.yaml",
+    "..\\negative_set_heldout\\apiserver\\api-3.yaml",
+    "..\\negative_set_heldout\\apiserver\\api-4.yaml",
+    "..\\negative_set_heldout\\apiserver\\api-5.yaml",
+    "..\\negative_set_heldout\\apiserver\\api-6.yaml",
+    "..\\negative_set_heldout\\apiserver\\api-7.yaml"
+   ]
+  },
+  "fpr_heldout": {
+   "files": 224,
+   "fp_files": 8,
+   "fpr_pct": 3.57,
+   "fp_list": [
+    "apiserver\\api-0.yaml",
+    "apiserver\\api-1.yaml",
+    "apiserver\\api-2.yaml",
+    "apiserver\\api-3.yaml",
+    "apiserver\\api-4.yaml",
+    "apiserver\\api-5.yaml",
+    "apiserver\\api-6.yaml",
+    "apiserver\\api-7.yaml"
+   ]
+  }
+ },
+ "repaired": {
+  "pair": {
+   "pairs": 1155,
+   "violating_pairs": 964,
+   "recall": 0.8346,
+   "pair_verdict_class": {
+    "INSUFFICIENT_EVIDENCE": 257,
+    "VIOLATING": 964,
+    "COMPLIANT": 76
+   }
+  },
+  "fpr_dev": {
+   "files": 323,
+   "fp_files": 10,
+   "fpr_pct": 3.1,
+   "fp_list": [
+    "controlplane\\apiserver-a.yaml",
+    "controlplane\\apiserver-b.yaml",
+    "..\\negative_set_heldout\\apiserver\\api-0.yaml",
+    "..\\negative_set_heldout\\apiserver\\api-1.yaml",
+    "..\\negative_set_heldout\\apiserver\\api-2.yaml",
+    "..\\negative_set_heldout\\apiserver\\api-3.yaml",
+    "..\\negative_set_heldout\\apiserver\\api-4.yaml",
+    "..\\negative_set_heldout\\apiserver\\api-5.yaml",
+    "..\\negative_set_heldout\\apiserver\\api-6.yaml",
+    "..\\negative_set_heldout\\apiserver\\api-7.yaml"
+   ]
+  },
+  "fpr_heldout": {
+   "files": 224,
+   "fp_files": 8,
+   "fpr_pct": 3.57,
+   "fp_list": [
+    "apiserver\\api-0.yaml",
+    "apiserver\\api-1.yaml",
+    "apiserver\\api-2.yaml",
+    "apiserver\\api-3.yaml",
+    "apiserver\\api-4.yaml",
+    "apiserver\\api-5.yaml",
+    "apiserver\\api-6.yaml",
+    "apiserver\\api-7.yaml"
+   ]
+  }
+ },
+ "fresh_negatives": {
+  "n": 60,
+  "fpr_original": {
+   "files": 60,
+   "fp_files": 0,
+   "fpr_pct": 0.0,
+   "fp_list": []
+  },
+  "fpr_repaired": {
+   "files": 60,
+   "fp_files": 0,
+   "fpr_pct": 0.0,
+   "fp_list": []
+  }
+ },
+ "e17_pair_migration": {
+  "COMPLIANT -> COMPLIANT": 14,
+  "COMPLIANT -> VIOLATING": 33,
+  "COMPLIANT -> IE": 100
+ },
+ "label_disputes": {
+  "n": 14,
+  "pairs": [
+   {
+    "dir": "ensure-that-the-api-server-service-account-lookup-argument-is-set-to-true",
+    "file": "output_3.yaml"
+   },
+   {
+    "dir": "ensure-that-the-controller-manager-root-ca-file-argument-is-set-as-appropriate",
+    "file": "output_2.yaml"
+   },
+   {
+    "dir": "ensure-that-the-controller-manager-service-account-private-key-file-argument-is-set-as-appropriate",
+    "file": "output_2.yaml"
+   },
+   {
+    "dir": "etcd-peer-client-auth-cert",
+    "file": "output_3.yaml"
+   },
+   {
+    "dir": "etcd-unique-ca",
+    "file": "output_1.yaml"
+   },
+   {
+    "dir": "non-root-containers",
+    "file": "output_23.yaml"
+   },
+   {
+    "dir": "non-root-containers",
+    "file": "output_25.yaml"
+   },
+   {
+    "dir": "non-root-containers",
+    "file": "output_27.yaml"
+   },
+   {
+    "dir": "non-root-containers",
+    "file": "output_29.yaml"
+   },
+   {
+    "dir": "non-root-containers",
+    "file": "output_31.yaml"
+   },
+   {
+    "dir": "non-root-containers",
+    "file": "output_33.yaml"
+   },
+   {
+    "dir": "non-root-containers",
+    "file": "output_35.yaml"
+   },
+   {
+    "dir": "ensure-that-the-controller-manager-terminated-pod-gc-threshold-argument-is-set-as-appropriate",
+    "file": "output_2.yaml"
+   },
+   {
+    "dir": "ensure-that-the-controller-manager-terminated-pod-gc-threshold-argument-is-set-as-appropriate",
+    "file": "output_4.yaml"
+   }
+  ]
+ },
+ "rule_level_movement": {
+  "non_root": {
+   "V": 0,
+   "C": 0,
+   "IE": 0,
+   "C->V": 7
+  },
+  "sock_mount": {
+   "V": 0,
+   "C": 0,
+   "IE": 0,
+   "C->V": 14
+  },
+  "drop_net_raw": {
+   "V": 0,
+   "C": 0,
+   "IE": 0,
+   "C->V": 7
+  },
+  "cred_env": {
+   "V": 0,
+   "C": 0,
+   "IE": 0,
+   "C->I": 52
+  },
+  "cred_configmap": {
+   "V": 0,
+   "C": 0,
+   "IE": 0,
+   "C->I": 48
+  },
+  "cp_audit_maxage": {
+   "V": 0,
+   "C": 0,
+   "IE": 0,
+   "C->V": 1
+  },
+  "cp_audit_maxbackup": {
+   "V": 0,
+   "C": 0,
+   "IE": 0,
+   "C->V": 2
+  },
+  "cp_audit_maxsize": {
+   "V": 0,
+   "C": 0,
+   "IE": 0,
+   "C->V": 2
+  }
+ },
+ "runtime_s": 20.5
+}

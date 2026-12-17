@@ -1,0 +1,28 @@
+{
+ "sample": 300,
+ "runs": {
+  "oracle": [
+   "23eb7ed0c39a2f6cb9cc51fd473e9a3bb9e7ba527f5c5dfde1b25f09714c19cf",
+   "23eb7ed0c39a2f6cb9cc51fd473e9a3bb9e7ba527f5c5dfde1b25f09714c19cf"
+  ],
+  "trivy": [
+   "ecf1313ce462a8789e8f76cae36c5c9b88d3308767f4f19b06ac9d9f08e50af1",
+   "ecf1313ce462a8789e8f76cae36c5c9b88d3308767f4f19b06ac9d9f08e50af1"
+  ],
+  "kube-score": [
+   "1f59dbfd7addf933b8a61257e08bd2e21625da7ea7000954c32e0191b4139fc6",
+   "1f59dbfd7addf933b8a61257e08bd2e21625da7ea7000954c32e0191b4139fc6"
+  ],
+  "kube-linter": [
+   "4a4e33c67f022e37e54175a184e44502a96f239839220d37e9d39139c78dfba0",
+   "4a4e33c67f022e37e54175a184e44502a96f239839220d37e9d39139c78dfba0"
+  ]
+ },
+ "oracle_deterministic_full": true,
+ "reproducibility": {
+  "oracle": true,
+  "trivy": true,
+  "kube-score": true,
+  "kube-linter": true
+ }
+}

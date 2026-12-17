@@ -1,0 +1,27 @@
+{
+ "checkov": {
+  "total_findings": 47761,
+  "out_of_policy": 47277,
+  "rate_pct": 99.0
+ },
+ "kube-linter": {
+  "total_findings": 9949,
+  "out_of_policy": 9643,
+  "rate_pct": 96.9
+ },
+ "kube-score": {
+  "total_findings": 16455,
+  "out_of_policy": 16128,
+  "rate_pct": 98.0
+ },
+ "kubescape": {
+  "total_findings": 42653,
+  "out_of_policy": 41173,
+  "rate_pct": 96.5
+ },
+ "trivy": {
+  "total_findings": 47430,
+  "out_of_policy": 45801,
+  "rate_pct": 96.6
+ }
+}

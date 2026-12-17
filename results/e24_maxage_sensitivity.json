@@ -1,0 +1,55 @@
+{
+ "rule": "cp_audit_maxage",
+ "gap": "presence-only compilation under-approximates 'set to 30 or as appropriate'",
+ "tightened_semantics": {
+  "absent": "INSUFFICIENT_EVIDENCE",
+  "value<30": "VIOLATING",
+  "value>=30": "COMPLIANT",
+  "non_integer": "INSUFFICIENT_EVIDENCE"
+ },
+ "pairs_adjudicated": 3,
+ "pre_distribution": {
+  "VIOLATING": 2,
+  "COMPLIANT": 1
+ },
+ "post_distribution": {
+  "INSUFFICIENT_EVIDENCE": 2,
+  "VIOLATING": 1
+ },
+ "transitions": {
+  "VIOLATING->INSUFFICIENT_EVIDENCE": 2,
+  "COMPLIANT->VIOLATING": 1
+ },
+ "flips": [
+  {
+   "file": "eom26-benchmark/manifest/logging/ensure-that-the-api-server-audit-log-maxage-argument-is-set-to-30-or-as-appropriate/output_1.yaml",
+   "pre": "VIOLATING",
+   "post": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "file": "eom26-benchmark/manifest/logging/ensure-that-the-api-server-audit-log-maxage-argument-is-set-to-30-or-as-appropriate/output_2.yaml",
+   "pre": "COMPLIANT",
+   "post": "VIOLATING"
+  },
+  {
+   "file": "eom26-benchmark/manifest/logging/ensure-that-the-api-server-audit-log-maxage-argument-is-set-to-30-or-as-appropriate/output_3.yaml",
+   "pre": "VIOLATING",
+   "post": "INSUFFICIENT_EVIDENCE"
+  }
+ ],
+ "rule_verdict_totals_pre": {
+  "VIOLATING": 941,
+  "COMPLIANT": 209,
+  "INSUFFICIENT_EVIDENCE": 157
+ },
+ "rule_verdict_totals_post": {
+  "VIOLATING": 940,
+  "COMPLIANT": 208,
+  "INSUFFICIENT_EVIDENCE": 159
+ },
+ "negatives_scanned": 323,
+ "negatives_post_distribution": {
+  "INSUFFICIENT_EVIDENCE": 313,
+  "COMPLIANT": 10
+ }
+}

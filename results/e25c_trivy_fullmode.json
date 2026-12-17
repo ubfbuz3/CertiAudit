@@ -1,0 +1,12 @@
+{
+ "fullmode_report_mb": 559.5,
+ "files_with_records": 4109,
+ "fail_files_default": 3784,
+ "fail_files_fullmode": 3784,
+ "fail_mismatch_default_only": 0,
+ "fail_mismatch_fullmode_only": 0,
+ "envelope_files": 1155,
+ "mean_expected_control_coverage": 0.6364,
+ "files_zero_coverage": 420,
+ "mean_trivy_records_per_file": 94.8
+}

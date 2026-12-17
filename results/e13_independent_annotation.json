@@ -1,0 +1,162 @@
+{
+ "n_controls": 12,
+ "n_pairs": 116,
+ "per_control": {
+  "privileged": {
+   "files": 1,
+   "agree": 1,
+   "agreement_pct": 100.0,
+   "confusion": {
+    "INSUFFICIENT_EVIDENCE": {
+     "INSUFFICIENT_EVIDENCE": 1
+    }
+   }
+  },
+  "host_pid": {
+   "files": 7,
+   "agree": 7,
+   "agreement_pct": 100.0,
+   "confusion": {
+    "VIOLATING": {
+     "VIOLATING": 7
+    }
+   }
+  },
+  "non_root": {
+   "files": 35,
+   "agree": 35,
+   "agreement_pct": 100.0,
+   "confusion": {
+    "VIOLATING": {
+     "VIOLATING": 21
+    },
+    "COMPLIANT": {
+     "COMPLIANT": 14
+    }
+   }
+  },
+  "sa_token_pod": {
+   "files": 9,
+   "agree": 9,
+   "agreement_pct": 100.0,
+   "confusion": {
+    "INSUFFICIENT_EVIDENCE": {
+     "INSUFFICIENT_EVIDENCE": 2
+    },
+    "VIOLATING": {
+     "VIOLATING": 7
+    }
+   }
+  },
+  "hostpath": {
+   "files": 7,
+   "agree": 7,
+   "agreement_pct": 100.0,
+   "confusion": {
+    "VIOLATING": {
+     "VIOLATING": 7
+    }
+   }
+  },
+  "no_liveness": {
+   "files": 17,
+   "agree": 15,
+   "agreement_pct": 88.2,
+   "confusion": {
+    "VIOLATING": {
+     "VIOLATING": 14,
+     "INSUFFICIENT_EVIDENCE": 2
+    },
+    "INSUFFICIENT_EVIDENCE": {
+     "INSUFFICIENT_EVIDENCE": 1
+    }
+   }
+  },
+  "no_cpu_limit": {
+   "files": 9,
+   "agree": 8,
+   "agreement_pct": 88.9,
+   "confusion": {
+    "VIOLATING": {
+     "VIOLATING": 7,
+     "INSUFFICIENT_EVIDENCE": 1
+    },
+    "INSUFFICIENT_EVIDENCE": {
+     "INSUFFICIENT_EVIDENCE": 1
+    }
+   }
+  },
+  "img_unspec": {
+   "files": 18,
+   "agree": 16,
+   "agreement_pct": 88.9,
+   "confusion": {
+    "VIOLATING": {
+     "VIOLATING": 14,
+     "INSUFFICIENT_EVIDENCE": 2
+    },
+    "INSUFFICIENT_EVIDENCE": {
+     "INSUFFICIENT_EVIDENCE": 2
+    }
+   }
+  },
+  "cp_anonymous_auth": {
+   "files": 5,
+   "agree": 5,
+   "agreement_pct": 100.0,
+   "confusion": {
+    "VIOLATING": {
+     "VIOLATING": 5
+    }
+   }
+  },
+  "cp_audit_maxage": {
+   "files": 3,
+   "agree": 0,
+   "agreement_pct": 0.0,
+   "confusion": {
+    "VIOLATING": {
+     "INSUFFICIENT_EVIDENCE": 2
+    },
+    "COMPLIANT": {
+     "VIOLATING": 1
+    }
+   }
+  },
+  "etcd_client_auth": {
+   "files": 4,
+   "agree": 4,
+   "agreement_pct": 100.0,
+   "confusion": {
+    "VIOLATING": {
+     "VIOLATING": 4
+    }
+   }
+  },
+  "psp_privileged": {
+   "files": 1,
+   "agree": 1,
+   "agreement_pct": 100.0,
+   "confusion": {
+    "VIOLATING": {
+     "VIOLATING": 1
+    }
+   }
+  }
+ },
+ "pooled_agreement_pct": 93.1,
+ "pooled_cohens_kappa": 0.8097,
+ "confusion_gold_x_independent": {
+  "INSUFFICIENT_EVIDENCE": {
+   "INSUFFICIENT_EVIDENCE": 7
+  },
+  "VIOLATING": {
+   "VIOLATING": 87,
+   "INSUFFICIENT_EVIDENCE": 7
+  },
+  "COMPLIANT": {
+   "COMPLIANT": 14,
+   "VIOLATING": 1
+  }
+ }
+}

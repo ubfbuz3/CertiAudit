@@ -1,0 +1,753 @@
+{
+ "protocol": "label-free stratified blind re-adjudication of external corpus",
+ "n_corpus": 1895,
+ "n_evaluable": 1895,
+ "n_oracle_violating_pairs": 734,
+ "n_sampled": 120,
+ "rules_sampled": [
+  "cred_configmap",
+  "cred_env",
+  "host_network",
+  "host_pid",
+  "host_port",
+  "hostpath",
+  "hostpath_rw",
+  "img_digest",
+  "img_pull_policy",
+  "img_unspec",
+  "priv_port",
+  "privileged"
+ ],
+ "violating_precision_pct": 97.5,
+ "agreement_pct": 97.5,
+ "cohens_kappa": 0.0,
+ "confusion": {
+  "VIOLATING": {
+   "INSUFFICIENT_EVIDENCE": 3,
+   "VIOLATING": 117
+  }
+ },
+ "indep_violating_to_IE_note": "cred_* independent predicates demote unmatched files to IE by construction (under-approximation)",
+ "records": [
+  {
+   "rule": "cred_configmap",
+   "file": "fluxcd__077d8f5a85.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "img_digest",
+   "file": "kubernetes__d26a5e395b.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "cred_env",
+   "file": "rook__1b325c596c.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "hostpath",
+   "file": "kubernetes__858b762e75.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "priv_port",
+   "file": "nginxinc__7b3cf9f3c7.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_digest",
+   "file": "kubernetes__8ec705b0c7.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "privileged",
+   "file": "rook__66cbfde20e.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_digest",
+   "file": "kubernetes__0940f0de56.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "privileged",
+   "file": "kubernetes__d86904c79e.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "cred_env",
+   "file": "nginxinc__9a4611ac1f.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_network",
+   "file": "rook__f5e9d623ab.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "cred_env",
+   "file": "rook__15945b86aa.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_pull_policy",
+   "file": "kubernetes__3cee63aff4.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_port",
+   "file": "kubernetes__d26a5e395b.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_pull_policy",
+   "file": "jaegertracin__1a120ebded.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_port",
+   "file": "nginxinc__85a9cdf6c5.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "cred_env",
+   "file": "kubernetes__b00b51c0f5.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "hostpath",
+   "file": "kubernetes__d339cfd284.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_digest",
+   "file": "kubernetes__9f845bb89d.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_network",
+   "file": "kubernetes__d86904c79e.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_unspec",
+   "file": "kubernetes__4427d899ab.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_pid",
+   "file": "kubernetes__47d062e7ed.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_unspec",
+   "file": "jaegertracin__6344102ab1.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_network",
+   "file": "prometheus-o__b0b18af495.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "cred_env",
+   "file": "nginxinc__189dd35ff3.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "hostpath",
+   "file": "rook__f5e9d623ab.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_digest",
+   "file": "kubernetes__c1cd49fa81.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "cred_configmap",
+   "file": "nginxinc__c86feb1576.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "priv_port",
+   "file": "nginxinc__72127a4a78.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_pull_policy",
+   "file": "kubernetes__7b58813117.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "privileged",
+   "file": "kubernetes__fe82f97c4d.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_network",
+   "file": "rook__66cbfde20e.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "cred_configmap",
+   "file": "fluxcd__8f7c7aa35c.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "img_unspec",
+   "file": "kubernetes__7be834e2ad.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_port",
+   "file": "kubernetes__885cba25ae.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "cred_env",
+   "file": "nginxinc__78dd43c745.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_port",
+   "file": "kubernetes__ee08718a9a.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_unspec",
+   "file": "rook__8f28774f27.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "cred_env",
+   "file": "nginxinc__7920740c45.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "cred_env",
+   "file": "rook__6c2f89f7a0.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_unspec",
+   "file": "kubernetes__533a7886f8.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "hostpath_rw",
+   "file": "kubernetes__858b762e75.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "hostpath",
+   "file": "prometheus-o__b0b18af495.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_port",
+   "file": "kubernetes__533a7886f8.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "hostpath_rw",
+   "file": "kubernetes__d339cfd284.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_digest",
+   "file": "kubernetes__8e37b14a7f.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "priv_port",
+   "file": "nginxinc__f70e475eb5.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_unspec",
+   "file": "kubernetes__4fbb2d60a3.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_unspec",
+   "file": "jaegertracin__35694a4915.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_unspec",
+   "file": "kubernetes__b79ebc45dd.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_port",
+   "file": "nginxinc__d8aa194032.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_pid",
+   "file": "kubernetes__e44bf861cf.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "privileged",
+   "file": "kubernetes__d339cfd284.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_port",
+   "file": "prometheus-o__b0b18af495.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "priv_port",
+   "file": "kubernetes__885cba25ae.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "hostpath_rw",
+   "file": "rook__61045acb86.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_pull_policy",
+   "file": "nginxinc__1b1c7fd805.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "hostpath_rw",
+   "file": "kubernetes__d86904c79e.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_pid",
+   "file": "kubernetes__858b762e75.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "cred_env",
+   "file": "kubernetes__cf0b9767d1.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_digest",
+   "file": "nginxinc__68398d408d.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_digest",
+   "file": "nginxinc__fd6426ca7e.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "priv_port",
+   "file": "nginxinc__a63b058aa8.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_network",
+   "file": "kubernetes__47d062e7ed.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "hostpath",
+   "file": "prometheus-o__990c31e503.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_digest",
+   "file": "kubernetes__32c6b41eec.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "privileged",
+   "file": "prometheus-o__990c31e503.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "privileged",
+   "file": "rook__f5e9d623ab.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_pull_policy",
+   "file": "kubernetes__594967d79b.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_unspec",
+   "file": "kubernetes__fe82f97c4d.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "priv_port",
+   "file": "kubernetes__92af516041.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "privileged",
+   "file": "kubernetes__858b762e75.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "cred_configmap",
+   "file": "nginxinc__a3324e3217.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "privileged",
+   "file": "kubernetes__47d062e7ed.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "cred_configmap",
+   "file": "fluxcd__8718681da4.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "kubernetes__32c6b41eec.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "hostpath_rw",
+   "file": "rook__f5e9d623ab.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_pull_policy",
+   "file": "jaegertracin__35694a4915.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_network",
+   "file": "kubernetes__858b762e75.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_unspec",
+   "file": "rook__f7e65e0b19.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_unspec",
+   "file": "kubernetes__d339cfd284.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_pull_policy",
+   "file": "kubernetes__f4d86253ff.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "hostpath_rw",
+   "file": "prometheus-o__990c31e503.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_pid",
+   "file": "prometheus-o__b0b18af495.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "hostpath",
+   "file": "kubernetes__d86904c79e.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "priv_port",
+   "file": "nginxinc__b6ee1c4329.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "cred_configmap",
+   "file": "nginxinc__c1457040d7.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "priv_port",
+   "file": "rook__e18ed50807.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "privileged",
+   "file": "kubernetes__c9a5526ab3.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_pull_policy",
+   "file": "nginxinc__97303ed773.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "hostpath",
+   "file": "kubernetes__e44bf861cf.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_pull_policy",
+   "file": "kubernetes__0b41359f12.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "hostpath",
+   "file": "kubernetes__47d062e7ed.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "hostpath_rw",
+   "file": "prometheus-o__b0b18af495.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "privileged",
+   "file": "kubernetes__18c97e7f61.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_network",
+   "file": "kubernetes__e44bf861cf.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "cred_env",
+   "file": "nginxinc__9175befff7.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_pid",
+   "file": "kubernetes__d86904c79e.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_port",
+   "file": "kubernetes__cc1c20ffa6.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_port",
+   "file": "kubernetes__f1e49ebea0.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_digest",
+   "file": "kubernetes__4af4ea6e0f.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_pull_policy",
+   "file": "nginxinc__0399b8bd13.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "privileged",
+   "file": "rook__61045acb86.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "cred_env",
+   "file": "kubernetes__c04401ea52.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "hostpath",
+   "file": "rook__61045acb86.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_digest",
+   "file": "nginxinc__72127a4a78.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "privileged",
+   "file": "kubernetes__e44bf861cf.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "hostpath_rw",
+   "file": "kubernetes__47d062e7ed.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_unspec",
+   "file": "nginxinc__7b3cf9f3c7.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_port",
+   "file": "kubernetes__cf0b9767d1.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_pull_policy",
+   "file": "nginxinc__26069195eb.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_port",
+   "file": "kubernetes__e44bf861cf.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "priv_port",
+   "file": "nginxinc__019086375a.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "priv_port",
+   "file": "kubernetes__c28012fdb2.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "priv_port",
+   "file": "kubernetes__18c97e7f61.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_digest",
+   "file": "jaegertracin__35694a4915.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "priv_port",
+   "file": "kubernetes__29895e91e7.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "img_pull_policy",
+   "file": "kubernetes__e12e7e3a66.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_network",
+   "file": "prometheus-o__990c31e503.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "hostpath_rw",
+   "file": "kubernetes__e44bf861cf.yaml",
+   "oracle": "VIOLATING",
+   "independent": "VIOLATING"
+  }
+ ]
+}

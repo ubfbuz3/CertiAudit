@@ -1,0 +1,190 @@
+{
+ "n_subset": 1155,
+ "n_oracle_viol": 931,
+ "mcnemar": {
+  "trivy": {
+   "table": {
+    "oracle_only": 389,
+    "scanner_only": 105,
+    "both": 542,
+    "neither": 119
+   },
+   "p_raw": 2.2667963570485447e-39,
+   "p_holm": 4.5335927140970894e-39
+  },
+  "kube-linter": {
+   "table": {
+    "oracle_only": 809,
+    "scanner_only": 35,
+    "both": 122,
+    "neither": 189
+   },
+   "p_raw": 2.2294474528980924e-192,
+   "p_holm": 8.91778981159237e-192
+  },
+  "checkov": {
+   "table": {
+    "oracle_only": 641,
+    "scanner_only": 29,
+    "both": 290,
+    "neither": 195
+   },
+   "p_raw": 2.363853969138497e-151,
+   "p_holm": 7.091561907415491e-151
+  },
+  "kube-score": {
+   "table": {
+    "oracle_only": 827,
+    "scanner_only": 18,
+    "both": 104,
+    "neither": 206
+   },
+   "p_raw": 5.471576628870862e-218,
+   "p_holm": 2.735788314435431e-217
+  },
+  "kubescape": {
+   "table": {
+    "oracle_only": 331,
+    "scanner_only": 81,
+    "both": 600,
+    "neither": 143
+   },
+   "p_raw": 6.004663407453762e-37,
+   "p_holm": 6.004663407453762e-37
+  }
+ },
+ "bootstrap": {
+  "trivy": {
+   "delta": 0.2459,
+   "ci95": [
+    0.2113,
+    0.2797
+   ]
+  },
+  "kube-linter": {
+   "delta": 0.6701,
+   "ci95": [
+    0.639,
+    0.7004
+   ]
+  },
+  "checkov": {
+   "delta": 0.5299,
+   "ci95": [
+    0.497,
+    0.561
+   ]
+  },
+  "kube-score": {
+   "delta": 0.7004,
+   "ci95": [
+    0.671,
+    0.7281
+   ]
+  },
+  "kubescape": {
+   "delta": 0.2165,
+   "ci95": [
+    0.1844,
+    0.2485
+   ]
+  }
+ },
+ "cluster_bootstrap": {
+  "trivy": {
+   "ci95": [
+    0.3992,
+    0.5873
+   ]
+  },
+  "kube-linter": {
+   "ci95": [
+    0.7186,
+    0.8594
+   ]
+  },
+  "checkov": {
+   "ci95": [
+    0.6907,
+    0.8433
+   ]
+  },
+  "kube-score": {
+   "ci95": [
+    0.7508,
+    0.8767
+   ]
+  },
+  "kubescape": {
+   "ci95": [
+    0.5438,
+    0.7247
+   ]
+  }
+ },
+ "macro_recall": {
+  "oracle": 0.8726,
+  "trivy": 0.3772,
+  "kube-linter": 0.0799,
+  "checkov": 0.1018,
+  "kube-score": 0.0551,
+  "kubescape": 0.2354
+ },
+ "fpr_wilson": {
+  "oracle_heldout": {
+   "k": 8,
+   "n": 224,
+   "ci95": [
+    1.82,
+    6.89
+   ]
+  },
+  "oracle_heldout_excl_conflict": {
+   "k": 0,
+   "n": 224,
+   "ci95": [
+    0.0,
+    1.69
+   ]
+  },
+  "oracle_dev99": {
+   "k": 2,
+   "n": 99,
+   "ci95": [
+    0.56,
+    7.07
+   ]
+  },
+  "trivy": {
+   "k": 0,
+   "n": 323,
+   "ci95": [
+    0.0,
+    1.18
+   ]
+  },
+  "kubescape": {
+   "k": 0,
+   "n": 323,
+   "ci95": [
+    0.0,
+    1.18
+   ]
+  },
+  "checkov": {
+   "k": 113,
+   "n": 323,
+   "ci95": [
+    29.99,
+    40.33
+   ]
+  }
+ },
+ "kappa_e13": {
+  "point": 0.81,
+  "ci95": [
+   0.666,
+   0.924
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "n_full_pairs": 4109,
+ "n_subset_pairs": 1155,
+ "oracle_violating_pairs": 931,
+ "oracle_subset_recall": 0.8061,
+ "oracle_fullset_equiv_recall": 0.2266,
+ "scanners": {
+  "trivy": {
+   "full_recall": 0.3397,
+   "subset_recall": 0.5602,
+   "subset_detected": 647
+  },
+  "kube-linter": {
+   "full_recall": 0.0725,
+   "subset_recall": 0.1359,
+   "subset_detected": 157
+  },
+  "checkov": {
+   "full_recall": 0.1046,
+   "subset_recall": 0.2762,
+   "subset_detected": 319
+  },
+  "kube-score": {
+   "full_recall": 0.0767,
+   "subset_recall": 0.1056,
+   "subset_detected": 122
+  },
+  "kubescape": {
+   "full_recall": 0.2886,
+   "subset_recall": 0.5896,
+   "subset_detected": 681
+  }
+ }
+}

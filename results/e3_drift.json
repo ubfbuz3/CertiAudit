@@ -1,0 +1,18 @@
+{
+ "version_flip_pairs": [
+  {
+   "set": "ensure-that-the-api-server-DenyServiceExternalIPs-is-set",
+   "not_set": "ensure-that-the-api-server-DenyServiceExternalIPs-is-not-set",
+   "evidence": "CIS Kubernetes Benchmark: recommendation reversed across versions; both variants exist as separate benchmark dirs (4 files each)",
+   "trivy_pinned": "KCV-0003 title pins CIS older recommendation (--DenyServiceExternalIPs is not set)"
+  }
+ ],
+ "dual_source_duplicates": [
+  {
+   "native_cis": "k8s-audit-logs-enabled-native-cis",
+   "cis_flag_dir": "ensure-that-the-api-server-audit-log-path-argument-is-set",
+   "note": "same audit-logging policy from two provenance sources"
+  }
+ ],
+ "implication": "rule bases must be version-pinned; coverage certificates must record the pinned standard version"
+}

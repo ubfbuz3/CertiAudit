@@ -1,0 +1,18 @@
+{
+ "n_pairs": 497,
+ "agreement_pct": 94.0,
+ "cohens_kappa": 0.747,
+ "confusion": {
+  "INSUFFICIENT_EVIDENCE": {
+   "INSUFFICIENT_EVIDENCE": 37
+  },
+  "VIOLATING": {
+   "VIOLATING": 416,
+   "COMPLIANT": 7,
+   "INSUFFICIENT_EVIDENCE": 23
+  },
+  "COMPLIANT": {
+   "COMPLIANT": 14
+  }
+ }
+}

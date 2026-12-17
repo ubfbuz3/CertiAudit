@@ -1,0 +1,420 @@
+{
+ "n_controls": 29,
+ "n_pairs": 497,
+ "agreement_pct": 90.1,
+ "cohens_kappa": 0.646,
+ "confusion": {
+  "INSUFFICIENT_EVIDENCE": {
+   "INSUFFICIENT_EVIDENCE": 28
+  },
+  "VIOLATING": {
+   "VIOLATING": 399,
+   "INSUFFICIENT_EVIDENCE": 23
+  },
+  "COMPLIANT": {
+   "COMPLIANT": 21,
+   "VIOLATING": 17,
+   "INSUFFICIENT_EVIDENCE": 9
+  }
+ },
+ "per_control": {
+  "allow_privilege_escalation": {
+   "V->V": 40
+  },
+  "caps_added": {
+   "V->V": 40
+  },
+  "cp_anonymous_auth": {
+   "V->V": 5
+  },
+  "cp_audit_maxage": {
+   "V->I": 2,
+   "C->V": 1
+  },
+  "cred_env": {
+   "V->V": 16,
+   "C->I": 9,
+   "V->I": 15
+  },
+  "drop_net_raw": {
+   "V->V": 7,
+   "C->V": 7
+  },
+  "etcd_auto_tls": {
+   "V->V": 2
+  },
+  "etcd_client_auth": {
+   "V->V": 4
+  },
+  "fsgroup": {
+   "V->V": 7,
+   "C->C": 7
+  },
+  "host_network": {
+   "V->V": 7
+  },
+  "host_pid": {
+   "V->V": 7
+  },
+  "host_port": {
+   "V->I": 1,
+   "V->V": 7
+  },
+  "hostpath": {
+   "V->V": 7
+  },
+  "img_digest": {
+   "V->V": 7
+  },
+  "img_pull_policy": {
+   "V->V": 40
+  },
+  "img_unspec": {
+   "I->I": 2,
+   "V->V": 14,
+   "V->I": 2
+  },
+  "no_cpu_limit": {
+   "V->V": 7,
+   "I->I": 1,
+   "V->I": 1
+  },
+  "no_liveness": {
+   "V->V": 14,
+   "I->I": 1,
+   "V->I": 2
+  },
+  "non_root": {
+   "C->C": 14,
+   "V->V": 21
+  },
+  "privileged": {
+   "I->I": 1
+  },
+  "procmount": {
+   "V->V": 7
+  },
+  "psp_fsgroup": {
+   "I->I": 21
+  },
+  "psp_privileged": {
+   "V->V": 1
+  },
+  "ro_rootfs": {
+   "V->V": 14
+  },
+  "sa_token_pod": {
+   "V->V": 7,
+   "I->I": 2
+  },
+  "seccomp": {
+   "V->V": 40
+  },
+  "selinux": {
+   "V->V": 40
+  },
+  "sock_mount": {
+   "V->V": 31,
+   "C->V": 9
+  },
+  "sudo_entrypoint": {
+   "V->V": 7
+  }
+ },
+ "disagreements": [
+  {
+   "rule": "no_liveness",
+   "file": "output_9.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "no_liveness",
+   "file": "output_17.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "no_cpu_limit",
+   "file": "output_8.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "img_unspec",
+   "file": "output_17.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "img_unspec",
+   "file": "output_8.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cp_audit_maxage",
+   "file": "output_3.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cp_audit_maxage",
+   "file": "output_1.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cp_audit_maxage",
+   "file": "output_2.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "host_port",
+   "file": "output_8.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_88.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_23.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_59.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_5.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_89.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_67.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_41.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_121.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_8.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_15.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_13.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_111.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_140.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_20.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_107.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_77.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_103.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_2.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_10.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_62.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_61.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_6.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_139.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "cred_env",
+   "file": "output_69.yaml",
+   "oracle": "VIOLATING",
+   "independent": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+   "rule": "sock_mount",
+   "file": "output_11.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "sock_mount",
+   "file": "output_31.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "sock_mount",
+   "file": "output_47.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "sock_mount",
+   "file": "output_7.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "sock_mount",
+   "file": "output_55.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "sock_mount",
+   "file": "output_15.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "sock_mount",
+   "file": "output_19.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "sock_mount",
+   "file": "output_39.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "sock_mount",
+   "file": "output_51.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "drop_net_raw",
+   "file": "output_2.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "drop_net_raw",
+   "file": "output_6.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "drop_net_raw",
+   "file": "output_14.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "drop_net_raw",
+   "file": "output_12.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "drop_net_raw",
+   "file": "output_10.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "drop_net_raw",
+   "file": "output_4.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "VIOLATING"
+  },
+  {
+   "rule": "drop_net_raw",
+   "file": "output_8.yaml",
+   "oracle": "COMPLIANT",
+   "independent": "VIOLATING"
+  }
+ ]
+}
