@@ -11,20 +11,12 @@
    }
   },
   "fpr_dev": {
-   "files": 323,
-   "fp_files": 10,
-   "fpr_pct": 3.1,
+   "files": 99,
+   "fp_files": 2,
+   "fpr_pct": 2.02,
    "fp_list": [
     "controlplane\\apiserver-a.yaml",
-    "controlplane\\apiserver-b.yaml",
-    "..\\negative_set_heldout\\apiserver\\api-0.yaml",
-    "..\\negative_set_heldout\\apiserver\\api-1.yaml",
-    "..\\negative_set_heldout\\apiserver\\api-2.yaml",
-    "..\\negative_set_heldout\\apiserver\\api-3.yaml",
-    "..\\negative_set_heldout\\apiserver\\api-4.yaml",
-    "..\\negative_set_heldout\\apiserver\\api-5.yaml",
-    "..\\negative_set_heldout\\apiserver\\api-6.yaml",
-    "..\\negative_set_heldout\\apiserver\\api-7.yaml"
+    "controlplane\\apiserver-b.yaml"
    ]
   },
   "fpr_heldout": {
@@ -55,20 +47,12 @@
    }
   },
   "fpr_dev": {
-   "files": 323,
-   "fp_files": 10,
-   "fpr_pct": 3.1,
+   "files": 99,
+   "fp_files": 2,
+   "fpr_pct": 2.02,
    "fp_list": [
     "controlplane\\apiserver-a.yaml",
-    "controlplane\\apiserver-b.yaml",
-    "..\\negative_set_heldout\\apiserver\\api-0.yaml",
-    "..\\negative_set_heldout\\apiserver\\api-1.yaml",
-    "..\\negative_set_heldout\\apiserver\\api-2.yaml",
-    "..\\negative_set_heldout\\apiserver\\api-3.yaml",
-    "..\\negative_set_heldout\\apiserver\\api-4.yaml",
-    "..\\negative_set_heldout\\apiserver\\api-5.yaml",
-    "..\\negative_set_heldout\\apiserver\\api-6.yaml",
-    "..\\negative_set_heldout\\apiserver\\api-7.yaml"
+    "controlplane\\apiserver-b.yaml"
    ]
   },
   "fpr_heldout": {
@@ -218,5 +202,6 @@
    "C->V": 2
   }
  },
- "runtime_s": 20.5
+ "runtime_s": 20.5,
+ "note": "fpr_dev fixed to dev-only (99 files); prefix bug previously merged held-out 224 into dev (323)."
 }

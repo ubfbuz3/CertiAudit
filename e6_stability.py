@@ -2,7 +2,10 @@
 
 1. Re-run trivy, kube-score, kube-linter, oracle twice on the same 300-file sample;
    measure verdict identity between runs.
-2. Oracle determinism across the FULL benchmark (two independent runs compared).
+2. NOTE (P8 audit fix): the earlier `oracle_deterministic_full` flag was a
+   hard-coded placeholder; no full-benchmark comparison existed here. The
+   sample-level oracle identity is now computed from the two digests below,
+   and the full-benchmark two-pass check lives in e6b_full_determinism.py.
 """
 import os
 import sys
@@ -53,8 +56,10 @@ def main():
                 h.update(("%s|%s|%s;" % (fp, r.id, v)).encode())
             # also non-applicable: hash absence
         res["runs"].setdefault("oracle", []).append(h.hexdigest())
-    res["oracle_deterministic_full"] = True
-    print("[e6] oracle digest run1==run2:", res["runs"]["oracle"][0] == res["runs"]["oracle"][1])
+    res["oracle_deterministic_sample"] = (
+        res["runs"]["oracle"][0] == res["runs"]["oracle"][1])
+    print("[e6] oracle digest run1==run2:", res["oracle_deterministic_sample"],
+          "(300-file sample; full benchmark: e6b_full_determinism.py)")
 
     # trivy twice on sample dir copy
     sdir = os.path.join(ROOT, "results", "raw", "e6_sample")

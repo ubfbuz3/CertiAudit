@@ -106,7 +106,8 @@ def pair_stats(verdicts):
 
 
 def fpr_stats(verdicts, root):
-    files = [fp for fp in verdicts if fp.startswith(root)]
+    root_n = os.path.normpath(root) + os.sep
+    files = [fp for fp in verdicts if os.path.normpath(fp).startswith(root_n)]
     fp_files = [fp for fp in files if "VIOLATING" in set(verdicts[fp].values())]
     return {"files": len(files), "fp_files": len(fp_files),
             "fpr_pct": round(100.0 * len(fp_files) / len(files), 2) if files else None,
